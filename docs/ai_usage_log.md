@@ -62,3 +62,45 @@ The generated outputs were subsequently reviewed with AI assistance. Additional 
 The analysis supports the design of the cancellation prediction model, simulated hotel environment and evolutionary optimization methodology.
 
 Proposed feature treatments, revenue assumptions and capacity configurations remain subject to further validation. Output-level verification does not replace source-level testing or independent evaluation of the final system.
+
+
+
+## Stage 05 – Data Cleaning and Preprocessing
+
+**Date:** 22 December 2026
+
+**AI tool:** ChatGPT (https://chatgpt.com/)
+
+### Purpose of AI Assistance
+
+- Planning justified preprocessing procedures based on exploratory analysis findings.
+- Generating the initial Python preprocessing implementation.
+- Designing separate predictive and operational eligibility rules.
+- Developing data quality checks and preprocessing audit reports.
+- Identifying potential temporal and feature-related leakage.
+- Reviewing generated datasets, audit CSV files and terminal output.
+- Suggesting a minor pandas warning correction.
+- Identifying outstanding methodological requirements.
+- Drafting preprocessing findings and development documentation.
+
+### Verification
+
+The generated Python implementation was syntax-checked and executed locally.
+
+The initial processed datasets and audit tables were reviewed with AI assistance.
+
+Following the warning correction, the preprocessing implementation was rerun successfully. The terminal output reported all 21 validation checks passing, three processed datasets generated and ten audit tables generated.
+
+The reported dataset sizes, cancellation distributions and eligibility counts remained unchanged.
+
+The raw dataset SHA-256 integrity check passed.
+
+The final rerun was verified using its terminal output rather than an additional independent record-level comparison of the regenerated CSV files.
+
+### Use in Coursework
+
+The preprocessing implementation supports reproducible data preparation, cancellation probability prediction and multi-period evolutionary optimization.
+
+AI assistance was also used to identify limitations requiring further investigation, including booking-time feature availability, extreme ADR values, zero-rate reservations and operational simulation assumptions.
+
+These recommendations remain subject to implementation, experimental validation and critical evaluation during subsequent coursework stages.

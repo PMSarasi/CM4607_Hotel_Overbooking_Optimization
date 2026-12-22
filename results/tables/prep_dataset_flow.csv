@@ -1,0 +1,6 @@
+﻿dataset,records,columns,cancelled_or_no_show,non_cancelled,cancellation_rate_pct
+Original dataset,119390,32,44224,75166,37.0416
+City Hotel selection,79330,33,33102,46228,41.727
+Cleaned City Hotel,79330,66,33102,46228,41.727
+ML preparation dataset,79330,66,33102,46228,41.727
+Optimization preparation dataset,75770,66,32077,43693,42.3347

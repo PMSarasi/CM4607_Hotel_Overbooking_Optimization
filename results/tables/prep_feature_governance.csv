@@ -1,0 +1,67 @@
+﻿feature,preliminary_role,data_type,missing_values
+record_id,Metadata or operational use,str,0
+hotel,Metadata or operational use,str,0
+is_canceled,Prediction target,int64,0
+lead_time,Candidate - requires availability assessment,int64,0
+arrival_date_year,Candidate - requires availability assessment,int64,0
+arrival_date_month,Candidate - requires availability assessment,str,0
+arrival_date_week_number,Candidate - requires availability assessment,int64,0
+arrival_date_day_of_month,Candidate - requires availability assessment,int64,0
+stays_in_weekend_nights,Candidate - requires availability assessment,int64,0
+stays_in_week_nights,Candidate - requires availability assessment,int64,0
+adults,Candidate - requires availability assessment,int64,0
+children,Candidate - requires availability assessment,float64,4
+babies,Candidate - requires availability assessment,int64,0
+meal,Candidate - requires availability assessment,str,0
+country,Candidate - requires availability assessment,string,0
+market_segment,Candidate - requires availability assessment,str,0
+distribution_channel,Candidate - requires availability assessment,str,0
+is_repeated_guest,Candidate - requires availability assessment,int64,0
+previous_cancellations,Candidate - requires availability assessment,int64,0
+previous_bookings_not_canceled,Candidate - requires availability assessment,int64,0
+reserved_room_type,Candidate - requires availability assessment,str,0
+assigned_room_type,Excluded from primary ML - timing concern,str,0
+booking_changes,Excluded from primary ML - timing concern,int64,0
+deposit_type,Excluded from primary ML - timing concern,str,0
+agent,Candidate - requires availability assessment,string,0
+company,Excluded from primary ML,string,0
+days_in_waiting_list,Excluded from primary ML - timing concern,int64,0
+customer_type,Candidate - requires availability assessment,str,0
+adr,Revenue proxy - excluded from primary ML,float64,0
+required_car_parking_spaces,Excluded from primary ML - timing concern,int64,0
+total_of_special_requests,Excluded from primary ML - timing concern,int64,0
+reservation_status,Outcome audit only - prohibited predictor,str,0
+reservation_status_date,Outcome audit only - prohibited predictor,str,0
+flag_identical_beyond_first,Audit flag - not a default predictor,bool,0
+flag_identical_group,Audit flag - not a default predictor,bool,0
+flag_missing_children,Audit flag - not a default predictor,bool,0
+flag_missing_country,Audit flag - not a default predictor,bool,0
+flag_missing_agent,Audit flag - not a default predictor,bool,0
+flag_missing_company,Audit flag - not a default predictor,bool,0
+flag_negative_adr,Audit flag - not a default predictor,bool,0
+flag_zero_adr,Audit flag - not a default predictor,bool,0
+flag_invalid_adr,Audit flag - not a default predictor,bool,0
+flag_negative_lead_time,Audit flag - not a default predictor,bool,0
+flag_invalid_lead_time,Audit flag - not a default predictor,bool,0
+flag_invalid_guest_counts,Audit flag - not a default predictor,bool,0
+flag_invalid_stay_components,Audit flag - not a default predictor,bool,0
+arrival_month_number,Candidate - requires availability assessment,int64,0
+arrival_date,Metadata or operational use,datetime64[us],0
+total_nights,Candidate - requires availability assessment,int64,0
+flag_zero_nights,Audit flag - not a default predictor,bool,0
+departure_date,Metadata or operational use,datetime64[us],0
+estimated_booking_date,Metadata or operational use,datetime64[us],0
+outcome_date,Outcome audit only - prohibited predictor,datetime64[us],0
+total_guests,Candidate - requires availability assessment,float64,4
+guest_count_lower_bound,Metadata or operational use,float64,0
+flag_zero_guests,Audit flag - not a default predictor,bool,0
+flag_possible_zero_guests,Audit flag - not a default predictor,bool,0
+flag_invalid_arrival_date,Audit flag - not a default predictor,bool,0
+flag_invalid_departure_date,Audit flag - not a default predictor,bool,0
+flag_invalid_outcome_date,Audit flag - not a default predictor,bool,0
+flag_outcome_before_estimated_booking,Audit flag - not a default predictor,bool,0
+flag_selected_room,Audit flag - not a default predictor,bool,0
+raw_stay_revenue_proxy,Revenue proxy - excluded from primary ML,float64,0
+flag_outcome_inconsistent,Audit flag - not a default predictor,bool,0
+eligible_for_ml,Metadata or operational use,bool,0
+eligible_for_optimization,Metadata or operational use,bool,0

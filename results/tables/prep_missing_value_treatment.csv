@@ -1,0 +1,33 @@
+﻿feature,missing_before,missing_after,treatment
+hotel,0,0,No treatment applied
+is_canceled,0,0,No treatment applied
+lead_time,0,0,No treatment applied
+arrival_date_year,0,0,No treatment applied
+arrival_date_month,0,0,No treatment applied
+arrival_date_week_number,0,0,No treatment applied
+arrival_date_day_of_month,0,0,No treatment applied
+stays_in_weekend_nights,0,0,No treatment applied
+stays_in_week_nights,0,0,No treatment applied
+adults,0,0,No treatment applied
+children,4,4,Deferred to training-only imputation
+babies,0,0,No treatment applied
+meal,0,0,No treatment applied
+country,24,0,Unknown category
+market_segment,0,0,No treatment applied
+distribution_channel,0,0,No treatment applied
+is_repeated_guest,0,0,No treatment applied
+previous_cancellations,0,0,No treatment applied
+previous_bookings_not_canceled,0,0,No treatment applied
+reserved_room_type,0,0,No treatment applied
+assigned_room_type,0,0,No treatment applied
+booking_changes,0,0,No treatment applied
+deposit_type,0,0,No treatment applied
+agent,8131,0,Explicit missing/no-agent category
+company,75641,0,Explicit missing/no-company category
+days_in_waiting_list,0,0,No treatment applied
+customer_type,0,0,No treatment applied
+adr,0,0,No treatment applied
+required_car_parking_spaces,0,0,No treatment applied
+total_of_special_requests,0,0,No treatment applied
+reservation_status,0,0,No treatment applied
+reservation_status_date,0,0,No treatment applied

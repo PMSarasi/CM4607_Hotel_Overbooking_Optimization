@@ -1,0 +1,4 @@
+﻿dataset,earliest_arrival,latest_arrival,earliest_estimated_booking,latest_estimated_booking,earliest_outcome,latest_outcome
+Cleaned City Hotel,2015-07-01,2017-08-31,2014-10-17,2017-08-30,2014-10-17,2017-09-07
+ML preparation,2015-07-01,2017-08-31,2014-10-17,2017-08-30,2014-10-17,2017-09-07
+Optimization preparation,2015-07-01,2017-08-31,2014-10-17,2017-08-30,2014-10-17,2017-09-07

@@ -108,3 +108,56 @@ Historical reservation records do not directly establish physical hotel capacity
 ### Next Stage
 
 Finalize the preprocessing methodology, implement reproducible data cleaning and feature preparation, define temporal data partitions and establish leakage-aware machine learning inputs.
+
+
+
+## Stage 05 – Data Cleaning and Preprocessing
+
+**Date:** 22 December 2026
+
+**Status:** Implemented, executed, reviewed and successfully revalidated.
+
+### Implementation
+
+- Implemented `src/data_preprocessing.py`.
+- Validated the original dataset structure and binary cancellation target.
+- Selected City Hotel as the primary study environment.
+- Identified and flagged data quality issues without automatically removing identical records.
+- Applied justified deterministic missing-category treatments.
+- Derived temporal and operational attributes.
+- Established separate ML and optimization eligibility rules.
+- Documented preliminary feature governance and leakage restrictions.
+- Generated three processed datasets and ten supporting audit CSV tables.
+- Documented findings in `docs/preprocessing_findings.md`.
+
+### Key Findings
+
+- Original dataset: 119,390 reservations.
+- Cleaned City Hotel dataset: 79,330 reservations.
+- ML preparation dataset: 79,330 reservations.
+- Optimization preparation dataset: 75,770 reservations.
+- Optimization population cancellation rate: 42.33%.
+- Final optimization room categories: A, D and F.
+- No inconsistent cancellation outcomes were identified.
+
+### Validation
+
+All 21 automated dataset validation checks passed.
+
+The initially generated processed datasets and audit tables were reviewed with AI assistance, including record counts, eligibility conditions, missing-value treatments and outcome consistency.
+
+A minor pandas warning was addressed by replacing the in-place index-reset operation with an explicit assignment.
+
+The implementation was rerun successfully without reported warnings or errors. The reported numerical results remained unchanged.
+
+The original dataset SHA-256 integrity check passed.
+
+### Outstanding Methodological Requirements
+
+Training-only revenue treatment, zero-rate booking policies, operational ML population alignment, chronological splitting, conservative feature selection, probability calibration and simulation assumptions remain scheduled for subsequent implementation stages.
+
+These requirements are documented in `docs/preprocessing_findings.md`.
+
+### Next Stage
+
+Implement feature engineering and temporal data partitioning, including operational population alignment, historical outcome availability checks, explicit predictor selection and training-period revenue preparation.

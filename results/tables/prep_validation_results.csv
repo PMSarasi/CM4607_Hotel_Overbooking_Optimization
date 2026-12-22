@@ -1,0 +1,22 @@
+﻿validation_check,status
+City records preserved in cleaned dataset,PASSED
+Cleaned dataset contains only City Hotel,PASSED
+Technical record IDs are unique,PASSED
+Original target values preserved,PASSED
+ML dataset is non-empty,PASSED
+Optimization dataset is non-empty,PASSED
+ML dataset contains both target classes,PASSED
+ML eligibility flags are valid,PASSED
+Optimization eligibility flags are valid,PASSED
+Optimization records are a subset of ML records,PASSED
+Optimization room categories are correct,PASSED
+Optimization stays are positive,PASSED
+Optimization guest lower bounds are positive,PASSED
+Optimization ADR is non-negative,PASSED
+Optimization ADR is finite,PASSED
+ML arrival dates are valid,PASSED
+ML outcome dates are valid,PASSED
+ML estimated booking chronology is valid,PASSED
+Optimization departures follow arrivals,PASSED
+Optimization date durations reconcile,PASSED
+Optimization outcomes are consistent,PASSED

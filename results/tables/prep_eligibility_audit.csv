@@ -1,0 +1,13 @@
+﻿dataset,rule,records_before,records_excluded,records_remaining
+ML preparation,valid_arrival_date,79330,0,79330
+ML preparation,valid_outcome_date,79330,0,79330
+ML preparation,consistent_outcome,79330,0,79330
+ML preparation,valid_lead_time,79330,0,79330
+ML preparation,valid_stay_components,79330,0,79330
+ML preparation,valid_guest_counts,79330,0,79330
+ML preparation,valid_estimated_booking_chronology,79330,0,79330
+Optimization preparation,selected_room_category,79330,3176,76154
+Optimization preparation,positive_stay_duration,76154,305,75849
+Optimization preparation,positive_known_guest_count,75849,79,75770
+Optimization preparation,valid_departure_date,75770,0,75770
+Optimization preparation,non_negative_finite_adr,75770,0,75770
