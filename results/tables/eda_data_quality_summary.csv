@@ -1,0 +1,10 @@
+issue,record_count,percentage
+Exact duplicate rows beyond first occurrence,31994,26.7979
+Negative ADR,1,0.0008
+Zero ADR,1959,1.6408
+Zero-night bookings,715,0.5989
+Zero recorded guests (missing children treated as zero),180,0.1508
+Missing children,4,0.0034
+Missing country,488,0.4087
+Missing agent,16340,13.6862
+Missing company,112593,94.3069

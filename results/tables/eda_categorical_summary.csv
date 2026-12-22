@@ -1,0 +1,26 @@
+feature,category,total_bookings,canceled_bookings,non_canceled_bookings,cancellation_rate_pct
+deposit_type,Non Refund,14587,14494,93,99.36
+deposit_type,No Deposit,104641,29694,74947,28.38
+deposit_type,Refundable,162,36,126,22.22
+market_segment,Undefined,2,2,0,100.0
+market_segment,Groups,19811,12097,7714,61.06
+market_segment,Online TA,56477,20739,35738,36.72
+market_segment,Offline TA/TO,24219,8311,15908,34.32
+market_segment,Aviation,237,52,185,21.94
+market_segment,Corporate,5295,992,4303,18.73
+market_segment,Direct,12606,1934,10672,15.34
+market_segment,Complementary,743,97,646,13.06
+customer_type,Transient,89613,36514,53099,40.75
+customer_type,Contract,4076,1262,2814,30.96
+customer_type,Transient-Party,25124,6389,18735,25.43
+customer_type,Group,577,59,518,10.23
+reserved_room_type,P,12,12,0,100.0
+reserved_room_type,H,601,245,356,40.77
+reserved_room_type,A,85994,33630,52364,39.11
+reserved_room_type,G,2094,763,1331,36.44
+reserved_room_type,L,6,2,4,33.33
+reserved_room_type,C,932,308,624,33.05
+reserved_room_type,B,1118,368,750,32.92
+reserved_room_type,D,19201,6102,13099,31.78
+reserved_room_type,F,2897,880,2017,30.38
+reserved_room_type,E,6535,1914,4621,29.29

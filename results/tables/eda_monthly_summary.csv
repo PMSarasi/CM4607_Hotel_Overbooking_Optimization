@@ -1,0 +1,25 @@
+hotel,arrival_date_month,total_bookings,canceled_bookings,cancellation_rate_pct
+City Hotel,January,3736,1482,39.67
+City Hotel,February,4965,1901,38.29
+City Hotel,March,6458,2386,36.95
+City Hotel,April,7480,3465,46.32
+City Hotel,May,8232,3653,44.38
+City Hotel,June,7894,3528,44.69
+City Hotel,July,8088,3306,40.88
+City Hotel,August,8983,3602,40.1
+City Hotel,September,7400,3110,42.03
+City Hotel,October,7605,3268,42.97
+City Hotel,November,4357,1661,38.12
+City Hotel,December,4132,1740,42.11
+Resort Hotel,January,2193,325,14.82
+Resort Hotel,February,3103,795,25.62
+Resort Hotel,March,3336,763,22.87
+Resort Hotel,April,3609,1059,29.34
+Resort Hotel,May,3559,1024,28.77
+Resort Hotel,June,3045,1007,33.07
+Resort Hotel,July,4573,1436,31.4
+Resort Hotel,August,4894,1637,33.45
+Resort Hotel,September,3108,1006,32.37
+Resort Hotel,October,3555,978,27.51
+Resort Hotel,November,2437,461,18.92
+Resort Hotel,December,2648,631,23.83
