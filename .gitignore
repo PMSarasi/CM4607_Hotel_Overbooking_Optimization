@@ -221,3 +221,29 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Coursework datasets
+data/raw/*
+data/processed/*
+
+# Trained machine learning models
+models/*
+*.pkl
+*.joblib
+
+# Python virtual environment
+.venv/
+
+# Development environment
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+.pytest_cache/
+
+# Environment variables
+.env
+
+# Temporary files
+*.tmp
+*.log
