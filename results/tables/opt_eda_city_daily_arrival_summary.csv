@@ -1,0 +1,4 @@
+reserved_room_type,mean_daily_reservations,max_daily_reservations,mean_daily_non_canceled,max_daily_non_canceled,daily_non_canceled_p95
+A,78.60403530895334,332,44.25725094577554,203,85.0
+D,14.791929382093317,52,9.564943253467844,33,20.0
+F,2.2522068095838588,13,1.369482976040353,7,4.0

@@ -32,3 +32,33 @@ The implementation and findings support the data preparation, machine learning, 
 AI-generated recommendations are treated as proposed methodological decisions and remain subject to further investigation, experimental validation and justification.
 
 The next stage will investigate City Hotel-specific characteristics before finalizing data preprocessing and optimization parameters.
+
+
+
+
+## Stage 04 – Optimization-Specific Data Analysis
+
+**Date:** 22 December 2026
+
+**AI tool:** ChatGPT (https://chatgpt.com/)
+
+### Purpose of AI Assistance
+
+- Planning the optimization-specific exploratory analysis.
+- Generating the initial Python implementation.
+- Investigating room category selection and multi-period room-night requirements.
+- Identifying potential temporal and feature-related data leakage.
+- Reviewing generated figures, terminal output and CSV tables.
+- Proposing preprocessing strategies and drafting development documentation.
+
+### Verification
+
+The Python implementation was syntax-checked and executed locally. The terminal output confirmed the generation of 12 figures and 19 CSV tables.
+
+The generated outputs were subsequently reviewed with AI assistance. Additional numerical cross-checks were performed using the uploaded CSV files, including reservation totals, cancellation totals, room-night reconciliation and consistency of the illustrative demand window.
+
+### Use in Coursework
+
+The analysis supports the design of the cancellation prediction model, simulated hotel environment and evolutionary optimization methodology.
+
+Proposed feature treatments, revenue assumptions and capacity configurations remain subject to further validation. Output-level verification does not replace source-level testing or independent evaluation of the final system.

@@ -66,3 +66,45 @@ Next step: Comprehensive exploratory data analysis, anomaly investigation and fe
 Implement City Hotel-specific optimization data analysis, including room category selection, room-specific revenue analysis, temporal feature availability, daily arrival demand, overlapping reservation intervals and concurrent room-night demand.
 
 Use these findings to establish justified preprocessing rules, prevent potential data leakage and support the subsequent machine learning, Monte Carlo simulation and Genetic Algorithm implementations.
+
+
+
+## Stage 04 – Optimization-Specific Data Analysis
+
+**Date:** 22 December 2026
+
+**Status:** Executed successfully; generated outputs reviewed and cross-validated.
+
+### Implementation
+
+- Implemented `src/optimization_data_analysis.py`.
+- Conducted City Hotel-specific data quality, room category, revenue, cancellation and temporal analysis.
+- Derived arrival dates, estimated booking dates, departure dates and stay durations.
+- Investigated daily arrival demand and overlapping room-night requirements.
+- Assessed the preliminary availability of all 32 original dataset attributes.
+- Generated 12 figures and 19 supporting CSV tables.
+- Preserved the original raw dataset.
+
+### Key Findings
+
+- Analyzed 79,330 City Hotel reservations with a cancellation rate of 41.73%.
+- Identified room categories A, D and F, representing approximately 96.00% of City Hotel reservations.
+- Observed different cancellation risks and revenue characteristics across room categories.
+- Identified that 83.20% of positive-duration bookings involved multiple nights.
+- Identified substantial variation in concurrent room-night demand.
+- Observed that 94.18% of cancelled/no-show reservations had recorded outcomes more than one day before arrival.
+- Identified potential data leakage, missing values and extreme ADR observations.
+
+### Validation
+
+Python syntax validation and local execution completed successfully. All 12 figures and 19 CSV tables were generated.
+
+Room-night reconciliation passed for all three candidate room categories. Additional output-level checks confirmed consistency between monthly totals, daily reservation counts, concurrent demand summaries and the illustrative 14-day window.
+
+### Limitations
+
+Historical reservation records do not directly establish physical hotel capacity, unconstrained customer demand or complete booking-time feature availability. Revenue estimates and room-night demand are treated as proxies.
+
+### Next Stage
+
+Finalize the preprocessing methodology, implement reproducible data cleaning and feature preparation, define temporal data partitions and establish leakage-aware machine learning inputs.

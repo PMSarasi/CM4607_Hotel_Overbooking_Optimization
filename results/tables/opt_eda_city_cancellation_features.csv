@@ -1,0 +1,40 @@
+feature,category,total_bookings,canceled_bookings,non_canceled_bookings,cancellation_rate_pct
+lead_time_group,0-7,10808,1319,9489,12.2039
+lead_time_group,8-30,12554,3880,8674,30.9065
+lead_time_group,31-90,20797,8300,12497,39.9096
+lead_time_group,91-180,18223,8746,9477,47.9943
+lead_time_group,181-365,14244,8934,5310,62.7211
+lead_time_group,366+,2704,1923,781,71.1169
+deposit_type,No Deposit,66442,20244,46198,30.4687
+deposit_type,Non Refund,12868,12844,24,99.8135
+deposit_type,Refundable,20,14,6,70.0
+market_segment,Aviation,237,52,185,21.9409
+market_segment,Complementary,542,64,478,11.8081
+market_segment,Corporate,2986,641,2345,21.4668
+market_segment,Direct,6093,1056,5037,17.3314
+market_segment,Groups,13975,9623,4352,68.8587
+market_segment,Offline TA/TO,16747,7173,9574,42.8316
+market_segment,Online TA,38748,14491,24257,37.3981
+market_segment,Undefined,2,2,0,100.0
+customer_type,Contract,2300,1105,1195,48.0435
+customer_type,Group,293,29,264,9.8976
+customer_type,Transient,59404,27098,32306,45.6165
+customer_type,Transient-Party,17333,4870,12463,28.0967
+previous_cancellations,0,73941,28084,45857,37.9816
+previous_cancellations,1,5155,4964,191,96.2949
+previous_cancellations,2,72,13,59,18.0556
+previous_cancellations,3,51,7,44,13.7255
+previous_cancellations,4,25,4,21,16.0
+previous_cancellations,5,16,1,15,6.25
+previous_cancellations,6,22,7,15,31.8182
+previous_cancellations,11,35,10,25,28.5714
+previous_cancellations,13,12,11,1,91.6667
+previous_cancellations,21,1,1,0,100.0
+reserved_room_type,A,62595,27248,35347,43.5306
+reserved_room_type,B,1115,368,747,33.0045
+reserved_room_type,C,14,5,9,35.7143
+reserved_room_type,D,11768,4147,7621,35.2396
+reserved_room_type,E,1553,505,1048,32.5177
+reserved_room_type,F,1791,700,1091,39.0843
+reserved_room_type,G,484,119,365,24.5868
+reserved_room_type,P,10,10,0,100.0

@@ -1,0 +1,7 @@
+outcome_timing,bookings,percentage_of_cancellations
+Invalid or missing date,0,0.0
+More than one day before arrival,31174,94.1756
+One day before arrival,457,1.3806
+On arrival date,1471,4.4438
+After arrival date,0,0.0
+Unclassified,0,0.0

@@ -1,0 +1,5 @@
+attribute,minimum_date,maximum_date,missing_count
+arrival_date,2015-07-01,2017-08-31,0
+departure_date,2015-07-03,2017-09-11,0
+estimated_booking_date,2014-10-17,2017-08-30,0
+outcome_date,2014-10-17,2017-09-07,0

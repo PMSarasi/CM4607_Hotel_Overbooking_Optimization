@@ -1,0 +1,16 @@
+issue,record_count,percentage
+Exact duplicate rows beyond first occurrence,25902,32.651
+Zero-night bookings,331,0.4172
+Negative stay duration,0,0.0
+Zero recorded guests,167,0.2105
+Negative ADR,0,0.0
+Zero ADR,1208,1.5228
+ADR above City Hotel 99th percentile,786,0.9908
+Negative lead time,0,0.0
+Invalid arrival date,0,0.0
+Invalid outcome date,0,0.0
+Outcome before estimated booking date,0,0.0
+Missing children,4,0.005
+Missing country,24,0.0303
+Missing agent,8131,10.2496
+Missing company,75641,95.3498

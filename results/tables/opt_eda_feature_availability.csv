@@ -1,0 +1,33 @@
+feature,preliminary_treatment,justification
+hotel,Exclude after hotel selection,Constant within the City Hotel environment
+is_canceled,Target only,Cancellation/no-show outcome
+lead_time,Candidate predictor,Booking-to-arrival interval
+arrival_date_year,Candidate temporal attribute,Review generalization across years
+arrival_date_month,Candidate predictor,Scheduled arrival season
+arrival_date_week_number,Candidate predictor,Scheduled arrival week; potentially redundant
+arrival_date_day_of_month,Candidate predictor,Scheduled arrival day
+stays_in_weekend_nights,Candidate with availability caveat,Recorded stay duration may reflect amendments
+stays_in_week_nights,Candidate with availability caveat,Recorded stay duration may reflect amendments
+adults,Candidate with availability caveat,Guest count may change after booking
+children,Candidate with availability caveat,Missing values and possible amendments
+babies,Candidate with availability caveat,Guest count may change after booking
+meal,Candidate with availability caveat,Meal plan may be amended
+country,Candidate predictor,Missing and high-cardinality categories
+market_segment,Candidate predictor,Booking market segment
+distribution_channel,Candidate predictor,Booking distribution channel
+is_repeated_guest,Candidate with availability caveat,Historical guest information
+previous_cancellations,Candidate with availability caveat,Historical information must precede decision
+previous_bookings_not_canceled,Candidate with availability caveat,Historical information must precede decision
+reserved_room_type,Candidate with availability caveat,Reserved category may reflect amendments
+assigned_room_type,Exclude from primary ML,Operational assignment may occur after booking
+booking_changes,Exclude from primary ML,May contain post-booking information
+deposit_type,Exclude initially; investigate,Strong outcome association and timing uncertainty
+agent,Candidate with availability caveat,Categorical identifier; missingness requires review
+company,Exclude from primary ML initially,High missingness and identifier characteristics
+days_in_waiting_list,Exclude from primary ML,May contain post-booking information
+customer_type,Candidate with availability caveat,Verify classification timing
+adr,Revenue proxy; exclude initially from primary ML,Historical rate may reflect booking amendments
+required_car_parking_spaces,Exclude initially; investigate,Request timing may be after booking
+total_of_special_requests,Exclude initially; investigate,Requests may accumulate after booking
+reservation_status,Exclude from ML,Direct outcome information
+reservation_status_date,Temporal audit only,Outcome availability information

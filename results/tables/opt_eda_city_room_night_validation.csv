@@ -1,0 +1,4 @@
+reserved_room_type,eligible_reservations,non_canceled_reservations,expected_requested_room_nights,calculated_requested_room_nights,expected_non_canceled_room_nights,calculated_non_canceled_room_nights,validation_status
+A,62333,35096,178479,178479,99634,99634,Passed
+D,11730,7585,41062,41062,25485,25485,Passed
+F,1786,1086,5879,5879,3130,3130,Passed

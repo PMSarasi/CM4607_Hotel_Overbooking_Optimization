@@ -1,0 +1,4 @@
+reserved_room_type,mean_requested_rooms,max_requested_rooms,mean_non_canceled_rooms,median_non_canceled_rooms,max_non_canceled_rooms,non_canceled_p90,non_canceled_p95,non_canceled_p99
+A,227.6091503267974,507,126.94509803921568,142.0,217,162.0,171.79999999999995,195.36
+D,51.745098039215684,120,32.24052287581699,37.0,64,53.0,55.0,57.0
+F,7.457516339869281,24,3.9673202614379086,4.0,9,7.0,7.0,8.0
