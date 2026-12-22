@@ -104,3 +104,69 @@ The preprocessing implementation supports reproducible data preparation, cancell
 AI assistance was also used to identify limitations requiring further investigation, including booking-time feature availability, extreme ADR values, zero-rate reservations and operational simulation assumptions.
 
 These recommendations remain subject to implementation, experimental validation and critical evaluation during subsequent coursework stages.
+
+
+---
+
+## Stage 06 – Feature Engineering and Temporal Dataset Preparation
+
+**Date:** 22–23 December 2026
+
+**AI tool:** OpenAI ChatGPT
+
+### Purpose of AI usage
+
+AI assistance was used to support feature engineering implementation, methodological investigation, debugging, experimental design, validation and technical documentation.
+
+### AI assistance received
+
+- Assisted with the design and implementation of numerical and categorical feature engineering.
+- Suggested logarithmic and cyclical feature transformations.
+- Assisted with defining compact and engineered predictor configurations.
+- Assisted with identifying potentially leakage-prone attributes.
+- Identified potential outcome-dependent selection bias in the initial temporal partitioning approach.
+- Suggested alternative outcome-independent maturity-based partitioning approaches.
+- Generated diagnostic experiment code for investigating lead times, stay durations, outcome maturity, population coverage and ADR distributions.
+- Assisted with interpreting diagnostic experiment results.
+- Assisted with correcting a pandas compatibility warning.
+- Recommended the restricted primary experimental scope of 0–60 days lead time and 1–14 nights stay duration.
+- Assisted with implementing the revised fixed maturity-gap approach.
+- Assisted with training-only ADR threshold estimation and alternative revenue representations.
+- Assisted with designing internal validation checks and audit outputs.
+- Reviewed local execution results and generated output files.
+- Assisted with identifying remaining methodological limitations.
+- Assisted with preparing the methodological issue tracker and Stage 06 documentation.
+
+### Student activities
+
+- Created and maintained the project files using VS Code.
+- Executed the initial feature engineering implementation.
+- Reviewed the generated results and identified areas requiring further investigation with AI assistance.
+- Executed the diagnostic experiments using the project dataset.
+- Corrected the pandas compatibility issue.
+- Created the methodological issue tracker.
+- Backed up the initial implementation.
+- Applied the revised feature engineering implementation.
+- Executed Python syntax and implementation checks locally.
+- Examined the generated dataset partitions and audit outputs.
+- Submitted generated files for additional AI-assisted review.
+- Reviewed the proposed methodological decisions and limitations.
+- Maintained the project repository and development documentation.
+
+### Verification
+
+The revised implementation completed 58 internal validation checks successfully during local execution.
+
+The implementation generated 29 output files, comprising 14 processed CSV files, one JSON configuration file and 14 audit CSV files.
+
+The source dataset integrity check reported that the input remained unchanged.
+
+AI-assisted reviews were used as supplementary verification and do not replace the student's responsibility for understanding, validating and defending the implementation.
+
+### Methodological limitations and responsibility
+
+The restricted operational population, temporal distribution differences, historical predictor availability and revenue proxy limitations remain documented.
+
+The student is responsible for understanding the implemented methods, evaluating the generated results, justifying experimental assumptions and explaining the implementation during the coursework demonstration.
+
+AI assistance does not independently establish the validity of the original historical dataset or guarantee the correctness of every methodological assumption.

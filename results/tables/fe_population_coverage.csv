@@ -1,0 +1,8 @@
+partition,exclusion_reason,records,cancelled,mean_lead_time
+calibration,,2254,889,25.02661934338953
+excluded,maturity_gap,10744,3041,23.17042069992554
+excluded,outside_booking_coverage,1130,287,14.520353982300884
+excluded,outside_operational_scope,42661,22824,180.49030730643915
+test,,4564,1255,21.893295354951796
+train,,12594,3254,21.729553755756708
+validation,,1823,527,26.334613274821724

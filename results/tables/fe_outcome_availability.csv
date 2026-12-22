@@ -1,0 +1,5 @@
+partition,nominal_records,scope_and_coverage_records,retained_records,excluded_records,unavailable_outcomes
+train,37388,15419,12594,24794,0.0
+validation,10014,5645,1823,8191,0.0
+calibration,15717,6351,2254,13463,0.0
+test,7735,4564,4564,3171,

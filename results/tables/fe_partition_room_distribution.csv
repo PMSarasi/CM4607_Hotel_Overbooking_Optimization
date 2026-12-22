@@ -1,0 +1,13 @@
+partition,room_type,records,cancelled,non_cancelled
+train,A,10508,2710,7798
+train,D,1761,454,1307
+train,F,325,90,235
+validation,A,1310,367,943
+validation,D,420,129,291
+validation,F,93,31,62
+calibration,A,1934,783,1151
+calibration,D,257,88,169
+calibration,F,63,18,45
+test,A,3528,963,2565
+test,D,884,244,640
+test,F,152,48,104

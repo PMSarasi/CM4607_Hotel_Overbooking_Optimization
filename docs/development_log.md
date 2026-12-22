@@ -161,3 +161,110 @@ These requirements are documented in `docs/preprocessing_findings.md`.
 ### Next Stage
 
 Implement feature engineering and temporal data partitioning, including operational population alignment, historical outcome availability checks, explicit predictor selection and training-period revenue preparation.
+
+
+
+---
+
+## Stage 06 – Feature Engineering and Temporal Dataset Preparation
+
+**Implementation date:** 22 December 2026
+
+**Finalization date:** 23 December 2026
+
+**Status:** Completed within the selected experimental scope.
+
+### Objective
+
+Prepare leakage-conscious machine learning predictors, chronological dataset partitions and operational revenue metadata for cancellation prediction and risk-aware hotel overbooking optimization.
+
+### Implementation activities
+
+- Created src/feature_engineering.py.
+- Implemented numerical and categorical feature engineering.
+- Implemented logarithmic lead-time transformation.
+- Implemented cyclical arrival month and weekday representations.
+- Established compact and engineered predictor configurations.
+- Created separate predictor, target and operational metadata files.
+- Investigated potential outcome-dependent selection bias in the initial temporal partitioning implementation.
+- Conducted diagnostic experiments covering lead times, stay durations, maturity rules, population coverage and historical ADR distributions.
+- Corrected the pandas weekday accessor compatibility warning.
+- Backed up the initial feature engineering implementation.
+- Revised chronological partitioning using outcome-independent fixed maturity gaps.
+- Established an operational scope of 0–60 days lead time and 1–14 nights stay duration.
+- Implemented booking-date coverage restrictions.
+- Established separate chronological training, validation, calibration and testing partitions.
+- Implemented training-only room-specific ADR thresholds.
+- Implemented original, adjusted and representative revenue proxies.
+- Preserved zero-rate reservations.
+- Generated feature governance, population coverage, revenue and validation audit tables.
+- Created and maintained the methodological issue tracker.
+
+### Methodological decisions
+
+The initial outcome-availability filtering approach was revised because it could preferentially retain reservations that resolved earlier, introducing outcome-dependent selection.
+
+The revised implementation uses a fixed 74-day maturity gap derived from the maximum supported lead time and stay duration.
+
+Actual outcome dates are used for validation rather than individual record selection.
+
+The selected operational restrictions provide a consistent experimental scope but substantially reduce population coverage.
+
+A broader planned-departure maturity approach is retained as a descriptive sensitivity audit.
+
+### Final dataset results
+
+| Partition | Records | Cancellation rate |
+|---|---:|---:|
+| Training | 12,594 | 25.84% |
+| Validation | 1,823 | 28.91% |
+| Calibration | 2,254 | 39.44% |
+| Testing | 4,564 | 27.50% |
+| Total | 21,235 | 27.90% |
+
+### Population reconciliation
+
+- Original operational population: 75,770.
+- Retained experimental population: 21,235.
+- Outside operational scope: 42,661.
+- Maturity gap exclusions: 10,744.
+- Outside booking-date coverage: 1,130.
+- Retained population percentage: 28.03%.
+
+### Validation results
+
+- Python syntax check: passed.
+- Local implementation execution: successful.
+- Internal validation checks: 58 passed.
+- Processed CSV outputs: 14.
+- Configuration JSON outputs: 1.
+- Audit CSV outputs: 14.
+- Total generated outputs: 29.
+- Development outcome availability: validated.
+- Input dataset integrity: unchanged.
+
+### Files created or updated
+
+- src/feature_engineering.py
+- docs/feature_engineering_findings.md
+- docs/methodological_issue_tracker.md
+- docs/development_log.md
+- docs/ai_usage_log.md
+- data/processed/feature_engineering/
+- results/tables/fe_*.csv
+
+### Remaining considerations
+
+- Compare compact and engineered predictor configurations.
+- Fit statistical preprocessing transformations using training data only.
+- Evaluate temporal cancellation distribution differences.
+- Evaluate calibrated and uncalibrated cancellation probabilities.
+- Restrict optimization candidates to the supported operational population.
+- Investigate alternative revenue representations during sensitivity analysis.
+- Document historical dataset limitations.
+
+### Next stage
+
+Stage 07 – Machine Learning Implementation.
+
+Implement and compare suitable cancellation prediction models using the finalized chronological datasets and feature configurations.

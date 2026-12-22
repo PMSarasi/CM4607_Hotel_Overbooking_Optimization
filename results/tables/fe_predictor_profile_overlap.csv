@@ -1,0 +1,5 @@
+partition,records,unique_profiles,matching_train_profiles,matching_pct
+train,12594,8167,12594,100.0
+validation,1823,1469,40,2.1941854086670323
+calibration,2254,1462,67,2.9724933451641524
+test,4564,3613,135,2.9579316389132337

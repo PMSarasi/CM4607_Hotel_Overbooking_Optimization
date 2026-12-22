@@ -1,0 +1,59 @@
+check,status
+Unique record IDs,PASS
+City Hotel only,PASS
+Operational eligibility,PASS
+Room categories,PASS
+Binary labels,PASS
+Valid dates,PASS
+Valid lead time,PASS
+Positive stays and guests,PASS
+Valid ADR,PASS
+Booking date reconciliation,PASS
+Departure reconciliation,PASS
+Outcome chronology,PASS
+Maturity assumption observed,PASS
+Finite numerical predictors,PASS
+No missing predictors,PASS
+Feature configuration sizes,PASS
+train nonempty and both classes,PASS
+train all rooms,PASS
+train scope and coverage,PASS
+train planned maturity,PASS
+train labels available,PASS
+validation nonempty and both classes,PASS
+validation all rooms,PASS
+validation scope and coverage,PASS
+validation planned maturity,PASS
+validation labels available,PASS
+calibration nonempty and both classes,PASS
+calibration all rooms,PASS
+calibration scope and coverage,PASS
+calibration planned maturity,PASS
+calibration labels available,PASS
+test nonempty and both classes,PASS
+test all rooms,PASS
+test scope and coverage,PASS
+Disjoint retained IDs,PASS
+Full population reconciliation,PASS
+Excluded IDs disjoint,PASS
+train before validation,PASS
+validation before calibration,PASS
+calibration before test,PASS
+Training rates for all rooms,PASS
+train revenue finite,PASS
+train zero rates preserved,PASS
+train clipping valid,PASS
+train labels aligned,PASS
+validation revenue finite,PASS
+validation zero rates preserved,PASS
+validation clipping valid,PASS
+validation labels aligned,PASS
+calibration revenue finite,PASS
+calibration zero rates preserved,PASS
+calibration clipping valid,PASS
+calibration labels aligned,PASS
+test revenue finite,PASS
+test zero rates preserved,PASS
+test clipping valid,PASS
+test labels aligned,PASS
+Input SHA256 unchanged,PASS
