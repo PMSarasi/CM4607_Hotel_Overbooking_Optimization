@@ -293,3 +293,31 @@ The selected calibration method was preserved after test evaluation to avoid tes
 Simulation assumptions, probability interpretation and remaining methodological limitations were documented explicitly.
 
 The student remains responsible for the submitted implementation, interpretation of results and explanation of technical decisions during the coursework demonstration and viva.
+
+
+## 2026-12-23 — Stage 09: Hotel Environment and Monte Carlo Simulation
+
+### AI assistance
+
+ChatGPT was used to assist with:
+
+- Designing the simulated hotel environment.
+- Defining room capacity and economic assumptions.
+- Developing reproducible reservation candidate selection.
+- Constructing capacity-pressure instances.
+- Implementing independent and correlated Monte Carlo simulation.
+- Designing adverse probability sensitivity experiments.
+- Resolving Python package import and VS Code configuration issues.
+- Developing integrated validation code.
+- Reviewing simulation outputs and methodological limitations.
+- Preparing technical documentation.
+
+### Student verification
+
+The student executed the implementation in the local Python virtual environment, reviewed terminal outputs and generated artifacts, and completed integrated validation.
+
+The final integrated validation recorded 122 passed checks and zero failures.
+
+### Limitations
+
+AI-generated implementation and documentation require student understanding, verification and justification. Simulation assumptions must not be presented as verified real-world hotel operating conditions.

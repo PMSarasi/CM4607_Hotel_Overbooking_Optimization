@@ -1,0 +1,364 @@
+{
+    "stage": "09A",
+    "status": "hotel_environment_initialized",
+    "configuration": {
+        "hotel_name": "Simulated City Hotel",
+        "currency": "EUR",
+        "capacity_a": 150,
+        "capacity_d": 40,
+        "capacity_f": 5,
+        "nightly_rate_a": 88.5,
+        "nightly_rate_d": 114.3,
+        "nightly_rate_f": 171.0,
+        "operating_cost_ratio": 0.25,
+        "relocation_cost_ratio": 2.0,
+        "planning_horizon_days": 14,
+        "target_candidate_count": 100,
+        "optimization_scenarios": 200,
+        "evaluation_scenarios": 2000,
+        "maximum_relocation_probability": 0.05,
+        "random_seed": 42
+    },
+    "room_type_order": [
+        "A",
+        "D",
+        "F"
+    ],
+    "reference_room_capacities": {
+        "A": 150,
+        "D": 40,
+        "F": 5
+    },
+    "total_reference_capacity": 195,
+    "nightly_rates": {
+        "A": 88.5,
+        "D": 114.3,
+        "F": 171.0
+    },
+    "nightly_operating_costs": {
+        "A": 22.125,
+        "D": 28.575,
+        "F": 42.75
+    },
+    "nightly_relocation_costs": {
+        "A": 177.0,
+        "D": 228.6,
+        "F": 342.0
+    },
+    "reservation_records": 4564,
+    "reservation_room_counts": {
+        "A": 3528,
+        "D": 884,
+        "F": 152
+    },
+    "mean_cancellation_probability": 0.2801959582790702,
+    "mean_show_probability": 0.7198040417209297,
+    "calibration_extrapolation_records": 3,
+    "source_export_sha256": "6f59883b567ca30ceb09b5f82ea3e5f5307d2efdbc05b46b9136e6ea3e3c095a",
+    "source_export_config_sha256": "f4869320bd440e2d7cb91fd245071a6614d528da838dd32abedd110e4d189fbc",
+    "capacity_reference": {
+        "historical_mean_daily_non_cancelled_demand": {
+            "A": 126.95,
+            "D": 32.24,
+            "F": 3.97
+        },
+        "source": "Stage 04 descriptive historical analysis",
+        "interpretation": "Illustrative reference capacities, not verified physical hotel capacities."
+    },
+    "operational_rules": {
+        "room_consumption": "One room per reservation per occupied night",
+        "arrival_inclusive": true,
+        "departure_exclusive": true,
+        "full_stay_coverage_required": true,
+        "room_type_substitution": false,
+        "partial_stay_accommodation": false,
+        "cancellation_fee_assumed": false,
+        "actual_outcomes_used": false,
+        "probability_basis": "estimated_booking_time_unconditional",
+        "relocation_risk_definition": "Probability of at least one reservation requiring relocation in an optimization instance.",
+        "relocation_cost_basis": "Full-stay simulated revenue multiplied by relocation cost ratio.",
+        "existing_confirmed_reservations": "To be defined explicitly in Stage 09B.",
+        "instance_capacity_policy": "To be finalized in Stage 09B using outcome-free demand information."
+    },
+    "validation_checks_passed": 66,
+    "validation_checks_failed": 0,
+    "validation_checks": [
+        {
+            "check": "Supported room capacity configuration",
+            "status": "PASS"
+        },
+        {
+            "check": "Positive integer room capacities",
+            "status": "PASS"
+        },
+        {
+            "check": "Positive finite nightly rates",
+            "status": "PASS"
+        },
+        {
+            "check": "Valid operating cost ratio",
+            "status": "PASS"
+        },
+        {
+            "check": "Valid relocation cost ratio",
+            "status": "PASS"
+        },
+        {
+            "check": "Positive planning horizon",
+            "status": "PASS"
+        },
+        {
+            "check": "Valid candidate population target",
+            "status": "PASS"
+        },
+        {
+            "check": "Valid Monte Carlo scenario counts",
+            "status": "PASS"
+        },
+        {
+            "check": "Valid relocation risk threshold",
+            "status": "PASS"
+        },
+        {
+            "check": "Valid random seed",
+            "status": "PASS"
+        },
+        {
+            "check": "Stage 08E configuration exists",
+            "status": "PASS"
+        },
+        {
+            "check": "Stage 08E export completed",
+            "status": "PASS"
+        },
+        {
+            "check": "Frozen sigmoid calibration preserved",
+            "status": "PASS"
+        },
+        {
+            "check": "Export excludes actual outcomes",
+            "status": "PASS"
+        },
+        {
+            "check": "No base model or calibrator refitting",
+            "status": "PASS"
+        },
+        {
+            "check": "No test-driven model selection",
+            "status": "PASS"
+        },
+        {
+            "check": "Expected operational export schema",
+            "status": "PASS"
+        },
+        {
+            "check": "Optimizer reservation dataset exists",
+            "status": "PASS"
+        },
+        {
+            "check": "Optimizer dataset SHA-256 integrity",
+            "status": "PASS"
+        },
+        {
+            "check": "Exact operational column allowlist",
+            "status": "PASS"
+        },
+        {
+            "check": "Expected reservation population",
+            "status": "PASS"
+        },
+        {
+            "check": "Unique reservation identifiers",
+            "status": "PASS"
+        },
+        {
+            "check": "No missing reservation information",
+            "status": "PASS"
+        },
+        {
+            "check": "No forbidden outcome or realized price columns",
+            "status": "PASS"
+        },
+        {
+            "check": "Supported reservation room types",
+            "status": "PASS"
+        },
+        {
+            "check": "Room counts match Stage 08E configuration",
+            "status": "PASS"
+        },
+        {
+            "check": "Finite numerical reservation values",
+            "status": "PASS"
+        },
+        {
+            "check": "Valid reservation chronology",
+            "status": "PASS"
+        },
+        {
+            "check": "Stay duration matches reservation dates",
+            "status": "PASS"
+        },
+        {
+            "check": "Lead time matches reservation dates",
+            "status": "PASS"
+        },
+        {
+            "check": "Supported stay duration scope",
+            "status": "PASS"
+        },
+        {
+            "check": "Supported lead-time scope",
+            "status": "PASS"
+        },
+        {
+            "check": "Positive integer guest counts",
+            "status": "PASS"
+        },
+        {
+            "check": "Valid probability bounds: p_cancel",
+            "status": "PASS"
+        },
+        {
+            "check": "Complementary probabilities: p_cancel",
+            "status": "PASS"
+        },
+        {
+            "check": "Valid probability bounds: p_cancel_raw",
+            "status": "PASS"
+        },
+        {
+            "check": "Complementary probabilities: p_cancel_raw",
+            "status": "PASS"
+        },
+        {
+            "check": "Valid probability bounds: p_cancel_historical",
+            "status": "PASS"
+        },
+        {
+            "check": "Complementary probabilities: p_cancel_historical",
+            "status": "PASS"
+        },
+        {
+            "check": "Primary probability mean preserved",
+            "status": "PASS"
+        },
+        {
+            "check": "Historical probability baseline preserved",
+            "status": "PASS"
+        },
+        {
+            "check": "Correct probability timing interpretation",
+            "status": "PASS"
+        },
+        {
+            "check": "Valid calibration extrapolation flags",
+            "status": "PASS"
+        },
+        {
+            "check": "Calibration extrapolation count preserved",
+            "status": "PASS"
+        },
+        {
+            "check": "Exported nightly rates preserved",
+            "status": "PASS"
+        },
+        {
+            "check": "Exported full-stay revenue preserved",
+            "status": "PASS"
+        },
+        {
+            "check": "Default economic configuration matches export",
+            "status": "PASS"
+        },
+        {
+            "check": "Synthetic multi-night occupancy correct",
+            "status": "PASS"
+        },
+        {
+            "check": "Departure night excluded",
+            "status": "PASS"
+        },
+        {
+            "check": "Full-stay room-night counts correct",
+            "status": "PASS"
+        },
+        {
+            "check": "Planning horizon length correct",
+            "status": "PASS"
+        },
+        {
+            "check": "Incomplete stay horizon correctly rejected",
+            "status": "PASS"
+        },
+        {
+            "check": "Capacity matrix dimensions correct",
+            "status": "PASS"
+        },
+        {
+            "check": "Capacity matrix values correct",
+            "status": "PASS"
+        },
+        {
+            "check": "Room category indexing correct",
+            "status": "PASS"
+        },
+        {
+            "check": "Full-stay revenue calculations correct",
+            "status": "PASS"
+        },
+        {
+            "check": "Operating cost calculations correct",
+            "status": "PASS"
+        },
+        {
+            "check": "Full-stay relocation cost correct",
+            "status": "PASS"
+        },
+        {
+            "check": "Accommodated contribution correct",
+            "status": "PASS"
+        },
+        {
+            "check": "Revenue sensitivity interface correct",
+            "status": "PASS"
+        },
+        {
+            "check": "Probability interface correct: sigmoid",
+            "status": "PASS"
+        },
+        {
+            "check": "Probability interface correct: raw",
+            "status": "PASS"
+        },
+        {
+            "check": "Probability interface correct: historical_prior",
+            "status": "PASS"
+        },
+        {
+            "check": "Real reservation full-stay occupancy correct",
+            "status": "PASS"
+        },
+        {
+            "check": "Protected input unchanged: optimizer_reservations.csv",
+            "status": "PASS"
+        },
+        {
+            "check": "Protected input unchanged: probability_export_config.json",
+            "status": "PASS"
+        }
+    ],
+    "limitations": [
+        "Actual physical hotel capacities are unavailable.",
+        "Reference capacities are illustrative assumptions informed by historical demand analysis.",
+        "Operating and relocation costs are simulated economic assumptions.",
+        "Historical recorded reservations are not the complete market demand population.",
+        "Historical feature snapshots may differ from original booking-time information.",
+        "Booking-time probabilities are unconditional.",
+        "Decision timing and confirmed reservations must be established in Stage 09B.",
+        "The 5 percent relocation risk threshold is an experimental policy assumption.",
+        "The primary model assumes one room per reservation and no room-type substitution.",
+        "Capacity pressure and optimization feasibility must be verified before GA implementation.",
+        "Probability stress scenarios and dependence will be implemented in Stage 09C."
+    ]
+}

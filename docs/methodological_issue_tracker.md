@@ -586,3 +586,28 @@ Remaining probability reliability and operational modelling issues will be addre
 - Establish reproducible scenario generation for fair optimization comparisons.
 
 **Review conclusion:** No additional Stage 08 model training or calibration experiments are required. Remaining operational issues will be addressed in subsequent stages.
+
+
+
+## Stage 09 — Simulation Methodological Issues
+
+| ID | Issue | Resolution or mitigation | Status |
+|---|---|---|---|
+| SIM01 | Actual hotel room capacities unavailable | Use explicitly documented simulated capacities | Acknowledged |
+| SIM02 | Actual operating and relocation costs unavailable | Apply configurable cost ratios and conduct later sensitivity analysis | Acknowledged |
+| SIM03 | Historical booking decisions cannot be reconstructed reliably | Define a hypothetical static reservation batch | Mitigated |
+| SIM04 | Existing committed occupancy unavailable | Construct synthetic deterministic commitments | Acknowledged |
+| SIM05 | Candidate selection could introduce outcome leakage | Select candidates without actual cancellation outcomes | Validated |
+| SIM06 | Multi-night reservations may be represented incorrectly | Reconstruct complete arrival-inclusive and departure-exclusive occupancy | Validated |
+| SIM07 | Candidate ordering may become inconsistent across artifacts | Preserve identifiers and verify chromosome ordering | Validated |
+| SIM08 | Reservation outcomes may be dependent | Include Gaussian copula correlated scenarios | Mitigated |
+| SIM09 | Historical dependence parameter unavailable | Treat latent correlation of 0.25 as an assumed stress parameter | Acknowledged |
+| SIM10 | Predicted cancellation probabilities may drift | Include an adverse five-percentage-point show-up probability shift | Mitigated |
+| SIM11 | Optimization may overfit simulated outcomes | Maintain separate optimization and evaluation scenario partitions | Control established |
+| SIM12 | Random simulation may not be reproducible | Use fixed seeds, separate random streams and exact replay validation | Validated |
+| SIM13 | Capacity overload may be confused with relocated reservations | Separate overload diagnostics from full-stay relocation allocation | Stage 10 pending |
+| SIM14 | Finite scenario samples introduce uncertainty | Use independent evaluation scenarios and report uncertainty in final experiments | Stage 11 pending |
+| SIM15 | Physical capacity may clip intended pressure ratios | Report achieved pressure ratios and verify instance feasibility | Validated |
+| SIM16 | A single candidate window limits generalizability | Acknowledge the restricted experimental scope | Acknowledged |
+| SIM17 | Simulation artifacts may be modified unintentionally | Apply SHA-256 integrity checks and protected input verification | Validated |
+| SIM18 | Simulated risk threshold does not guarantee real-world service quality | Treat the 5% relocation threshold as an experimental policy | Acknowledged |

@@ -433,3 +433,41 @@ The machine learning component is frozen. The optimizer-ready dataset contains 4
 Detailed findings are documented in `docs/probability_calibration_findings.md`.
 
 **Next stage:** Stage 09 — Hotel Environment and Monte Carlo Simulation.
+
+
+## 2026-12-23 — Stage 09: Hotel Environment and Monte Carlo Simulation
+
+### Implementation completed
+
+- Stage 09A: Implemented simulated hotel capacities, economic parameters, occupancy matrices and reservation probability interfaces.
+- Stage 09B: Selected 100 reservation candidates across a 14-night planning horizon and constructed low, moderate and high capacity-pressure instances.
+- Stage 09C: Generated independent, correlated, adverse, correlated-adverse, raw ML and historical Monte Carlo scenario configurations.
+- Stage 09D: Independently validated artifact integrity, candidate alignment, capacity accounting, scenario reproducibility and simulation statistics.
+
+### Key results
+
+- Candidate reservations: 100.
+- Requested room-nights: 240.
+- Chromosome length: 100.
+- Theoretical search space: 2^100.
+- Optimization scenarios: 200 per configuration.
+- Evaluation scenarios: 2,000 per configuration.
+- Scenario matrices reproduced: 12/12.
+- Capacity diagnostics reproduced: 18/18.
+- Protected input artifacts unchanged: 5/5.
+- Cumulative validation checks: 423 passed, 0 failed.
+
+### Methodological decisions
+
+- Used a hypothetical static reservation batch.
+- Preserved frozen machine learning probabilities.
+- Excluded actual cancellation outcomes from candidate selection and simulation.
+- Used separate optimization and evaluation random streams.
+- Treated capacities, economic costs and stress parameters as simulation assumptions.
+- Distinguished capacity overload from actual reservation relocation.
+
+### Status
+
+Stage 09 implementation and local integrated validation completed successfully.
+
+Next stage: full-stay accommodation, fitness function and Genetic Algorithm implementation.

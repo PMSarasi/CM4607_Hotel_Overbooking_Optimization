@@ -1,0 +1,1368 @@
+{
+    "stage": "09C",
+    "status": "monte_carlo_simulation_complete",
+    "primary_scenario_configuration": "independent",
+    "candidate_count": 100,
+    "candidate_record_order": [
+        "HB_065382",
+        "HB_108793",
+        "HB_108858",
+        "HB_065390",
+        "HB_080952",
+        "HB_105033",
+        "HB_108899",
+        "HB_108913",
+        "HB_108958",
+        "HB_109044",
+        "HB_087045",
+        "HB_108927",
+        "HB_108950",
+        "HB_108951",
+        "HB_109091",
+        "HB_109193",
+        "HB_065509",
+        "HB_085239",
+        "HB_109020",
+        "HB_109033",
+        "HB_109040",
+        "HB_109048",
+        "HB_109148",
+        "HB_109155",
+        "HB_109167",
+        "HB_065524",
+        "HB_065537",
+        "HB_065543",
+        "HB_065566",
+        "HB_081492",
+        "HB_109041",
+        "HB_109093",
+        "HB_109100",
+        "HB_109127",
+        "HB_109147",
+        "HB_109154",
+        "HB_109156",
+        "HB_109171",
+        "HB_109192",
+        "HB_109350",
+        "HB_065723",
+        "HB_109118",
+        "HB_109128",
+        "HB_109164",
+        "HB_109263",
+        "HB_109310",
+        "HB_109349",
+        "HB_109372",
+        "HB_065724",
+        "HB_065726",
+        "HB_065730",
+        "HB_065739",
+        "HB_109287",
+        "HB_109316",
+        "HB_109318",
+        "HB_109319",
+        "HB_109371",
+        "HB_100829",
+        "HB_109431",
+        "HB_109504",
+        "HB_065883",
+        "HB_065897",
+        "HB_109334",
+        "HB_109376",
+        "HB_109382",
+        "HB_109404",
+        "HB_109595",
+        "HB_065914",
+        "HB_065923",
+        "HB_109344",
+        "HB_109383",
+        "HB_109384",
+        "HB_109418",
+        "HB_109446",
+        "HB_109447",
+        "HB_109497",
+        "HB_109511",
+        "HB_109513",
+        "HB_109526",
+        "HB_109537",
+        "HB_109673",
+        "HB_065957",
+        "HB_081493",
+        "HB_109471",
+        "HB_109489",
+        "HB_109525",
+        "HB_109615",
+        "HB_109616",
+        "HB_109619",
+        "HB_109629",
+        "HB_109528",
+        "HB_109541",
+        "HB_109622",
+        "HB_109641",
+        "HB_109693",
+        "HB_109658",
+        "HB_109671",
+        "HB_109683",
+        "HB_109684",
+        "HB_109707"
+    ],
+    "optimization_scenarios": 200,
+    "evaluation_scenarios": 2000,
+    "scenario_configurations": [
+        "independent",
+        "correlated",
+        "adverse",
+        "correlated_adverse",
+        "raw",
+        "historical"
+    ],
+    "random_seed": 42,
+    "random_generator": "NumPy default_rng with SeedSequence",
+    "random_streams": {
+        "optimization": {
+            "spawn_key": [
+                0
+            ]
+        },
+        "evaluation": {
+            "spawn_key": [
+                1
+            ]
+        }
+    },
+    "latent_gaussian_correlation": 0.25,
+    "adverse_show_probability_shift": 0.05,
+    "probability_sources": {
+        "independent": "p_show",
+        "correlated": "p_show",
+        "adverse": "clip(p_show + 0.05, 0, 1)",
+        "correlated_adverse": "clip(p_show + 0.05, 0, 1)",
+        "raw": "p_show_raw",
+        "historical": "p_show_historical"
+    },
+    "scenario_generation": {
+        "independent_method": "Bernoulli threshold sampling",
+        "correlated_method": "One-factor Gaussian copula",
+        "show_up_value": 1,
+        "cancellation_or_no_show_value": 0,
+        "outcome_granularity": "One outcome per reservation per scenario",
+        "full_stay_outcome": true,
+        "common_random_numbers": true,
+        "independent_partition_streams": true,
+        "actual_outcomes_used": false,
+        "evaluation_used_for_optimization": false,
+        "evaluation_used_for_capacity_diagnostics": false,
+        "existing_commitments_stochastic": false
+    },
+    "archive_path": "results/optimization/monte_carlo_scenarios.npz",
+    "archive_sha256": "756abd066c67f56ac8754ddaff8d089e7101a3dd25fd558898980f8e596a4c4d",
+    "candidate_sha256": "994102d96c95d25410ea9a5f669805694e45a31e04978b45716cf724c5cff1ab",
+    "instance_config_sha256": "873e3ad185f1118af7d56e2bbe54eb0bfd8a622576afc0cd6ecd7eee5f4d7852",
+    "environment_config_sha256": "836ff1f49a332c894e7b7eb32cb64a5a409854439636c51552606cccd95c9b86",
+    "scenario_array_shapes": {
+        "optimization__independent": [
+            200,
+            100
+        ],
+        "optimization__correlated": [
+            200,
+            100
+        ],
+        "optimization__adverse": [
+            200,
+            100
+        ],
+        "optimization__correlated_adverse": [
+            200,
+            100
+        ],
+        "optimization__raw": [
+            200,
+            100
+        ],
+        "optimization__historical": [
+            200,
+            100
+        ],
+        "evaluation__independent": [
+            2000,
+            100
+        ],
+        "evaluation__correlated": [
+            2000,
+            100
+        ],
+        "evaluation__adverse": [
+            2000,
+            100
+        ],
+        "evaluation__correlated_adverse": [
+            2000,
+            100
+        ],
+        "evaluation__raw": [
+            2000,
+            100
+        ],
+        "evaluation__historical": [
+            2000,
+            100
+        ]
+    },
+    "total_scenario_matrices": 12,
+    "statistical_summaries": {
+        "optimization__independent": {
+            "partition": "optimization",
+            "configuration": "independent",
+            "scenario_count": 200,
+            "candidate_count": 100,
+            "target_mean_show_probability": 0.7737318651827552,
+            "empirical_mean_show_probability": 0.7767,
+            "expected_showing_reservations": 77.37318651827552,
+            "simulated_mean_showing_reservations": 77.67,
+            "mean_showing_reservation_error": 0.2968134817244845,
+            "showing_reservations_sd": 3.8685823822482064,
+            "independent_theoretical_sd": 4.022679624981146,
+            "mean_standard_error": 0.2735500836066515,
+            "mean_z_score": 1.0850425553197212,
+            "marginal_probability_mae": 0.021832781155642012,
+            "maximum_marginal_probability_error": 0.06889644785721294,
+            "marginals_outside_four_standard_errors": 0,
+            "mean_pairwise_binary_correlation": -0.0005731183640507885,
+            "showing_reservations_min": 67,
+            "showing_reservations_p05": 71.0,
+            "showing_reservations_median": 78.0,
+            "showing_reservations_p95": 84.0,
+            "showing_reservations_max": 86
+        },
+        "optimization__correlated": {
+            "partition": "optimization",
+            "configuration": "correlated",
+            "scenario_count": 200,
+            "candidate_count": 100,
+            "target_mean_show_probability": 0.7737318651827552,
+            "empirical_mean_show_probability": 0.77885,
+            "expected_showing_reservations": 77.37318651827552,
+            "simulated_mean_showing_reservations": 77.885,
+            "mean_showing_reservation_error": 0.5118134817244879,
+            "showing_reservations_sd": 14.253687700568111,
+            "independent_theoretical_sd": 4.022679624981146,
+            "mean_standard_error": 1.0078879229987,
+            "mean_z_score": 0.5078079318598484,
+            "marginal_probability_mae": 0.02327985801075734,
+            "maximum_marginal_probability_error": 0.06434795120816794,
+            "marginals_outside_four_standard_errors": 0,
+            "mean_pairwise_binary_correlation": 0.11835386589234885,
+            "showing_reservations_min": 35,
+            "showing_reservations_p05": 48.900000000000006,
+            "showing_reservations_median": 78.0,
+            "showing_reservations_p95": 97.0,
+            "showing_reservations_max": 99
+        },
+        "optimization__adverse": {
+            "partition": "optimization",
+            "configuration": "adverse",
+            "scenario_count": 200,
+            "candidate_count": 100,
+            "target_mean_show_probability": 0.8237318651827554,
+            "empirical_mean_show_probability": 0.82955,
+            "expected_showing_reservations": 82.37318651827555,
+            "simulated_mean_showing_reservations": 82.955,
+            "mean_showing_reservation_error": 0.5818134817244527,
+            "showing_reservations_sd": 3.499170756036278,
+            "independent_theoretical_sd": 3.6324417013093124,
+            "mean_standard_error": 0.24742873701229104,
+            "mean_z_score": 2.3514385950066545,
+            "marginal_probability_mae": 0.02146961949329427,
+            "maximum_marginal_probability_error": 0.07826671310063793,
+            "marginals_outside_four_standard_errors": 0,
+            "mean_pairwise_binary_correlation": -1.1037608632135558e-05,
+            "showing_reservations_min": 71,
+            "showing_reservations_p05": 77.0,
+            "showing_reservations_median": 83.0,
+            "showing_reservations_p95": 88.0,
+            "showing_reservations_max": 90
+        },
+        "optimization__correlated_adverse": {
+            "partition": "optimization",
+            "configuration": "correlated_adverse",
+            "scenario_count": 200,
+            "candidate_count": 100,
+            "target_mean_show_probability": 0.8237318651827554,
+            "empirical_mean_show_probability": 0.8307,
+            "expected_showing_reservations": 82.37318651827555,
+            "simulated_mean_showing_reservations": 83.07,
+            "mean_showing_reservation_error": 0.6968134817244476,
+            "showing_reservations_sd": 11.95069855614723,
+            "independent_theoretical_sd": 3.6324417013093124,
+            "mean_standard_error": 0.8450419988967989,
+            "mean_z_score": 0.8245903548393294,
+            "marginal_probability_mae": 0.021759452898401723,
+            "maximum_marginal_probability_error": 0.0704828965422929,
+            "marginals_outside_four_standard_errors": 0,
+            "mean_pairwise_binary_correlation": 0.1024019506845729,
+            "showing_reservations_min": 47,
+            "showing_reservations_p05": 58.0,
+            "showing_reservations_median": 85.0,
+            "showing_reservations_p95": 97.0,
+            "showing_reservations_max": 99
+        },
+        "optimization__raw": {
+            "partition": "optimization",
+            "configuration": "raw",
+            "scenario_count": 200,
+            "candidate_count": 100,
+            "target_mean_show_probability": 0.7781233908379496,
+            "empirical_mean_show_probability": 0.78185,
+            "expected_showing_reservations": 77.81233908379495,
+            "simulated_mean_showing_reservations": 78.185,
+            "mean_showing_reservation_error": 0.3726609162050494,
+            "showing_reservations_sd": 3.7457882545922434,
+            "independent_theoretical_sd": 4.000631355569329,
+            "mean_standard_error": 0.2648672275711097,
+            "mean_z_score": 1.406972541006418,
+            "marginal_probability_mae": 0.021262450953487,
+            "maximum_marginal_probability_error": 0.07133419842016497,
+            "marginals_outside_four_standard_errors": 0,
+            "mean_pairwise_binary_correlation": -0.0009899322979891483,
+            "showing_reservations_min": 67,
+            "showing_reservations_p05": 71.95,
+            "showing_reservations_median": 78.0,
+            "showing_reservations_p95": 84.0,
+            "showing_reservations_max": 87
+        },
+        "optimization__historical": {
+            "partition": "optimization",
+            "configuration": "historical",
+            "scenario_count": 200,
+            "candidate_count": 100,
+            "target_mean_show_probability": 0.7416229950770211,
+            "empirical_mean_show_probability": 0.74875,
+            "expected_showing_reservations": 74.16229950770212,
+            "simulated_mean_showing_reservations": 74.875,
+            "mean_showing_reservation_error": 0.7127004922978841,
+            "showing_reservations_sd": 4.118761461883839,
+            "independent_theoretical_sd": 4.377423080420829,
+            "mean_standard_error": 0.291240415978788,
+            "mean_z_score": 2.4471208431105675,
+            "marginal_probability_mae": 0.02579032078767666,
+            "maximum_marginal_probability_error": 0.07337700492297894,
+            "marginals_outside_four_standard_errors": 0,
+            "mean_pairwise_binary_correlation": -0.0009138393157164806,
+            "showing_reservations_min": 62,
+            "showing_reservations_p05": 68.0,
+            "showing_reservations_median": 75.0,
+            "showing_reservations_p95": 81.04999999999998,
+            "showing_reservations_max": 88
+        },
+        "evaluation__independent": {
+            "partition": "evaluation",
+            "configuration": "independent",
+            "scenario_count": 2000,
+            "candidate_count": 100,
+            "target_mean_show_probability": 0.7737318651827552,
+            "empirical_mean_show_probability": 0.77396,
+            "expected_showing_reservations": 77.37318651827552,
+            "simulated_mean_showing_reservations": 77.396,
+            "mean_showing_reservation_error": 0.02281348172448361,
+            "showing_reservations_sd": 4.072649903762819,
+            "independent_theoretical_sd": 4.022679624981146,
+            "mean_standard_error": 0.0910672203337164,
+            "mean_z_score": 0.2505125515073751,
+            "marginal_probability_mae": 0.00715418250922483,
+            "maximum_marginal_probability_error": 0.025897791503991074,
+            "marginals_outside_four_standard_errors": 0,
+            "mean_pairwise_binary_correlation": 0.00013321051835154063,
+            "showing_reservations_min": 62,
+            "showing_reservations_p05": 70.95,
+            "showing_reservations_median": 77.0,
+            "showing_reservations_p95": 84.0,
+            "showing_reservations_max": 91
+        },
+        "evaluation__correlated": {
+            "partition": "evaluation",
+            "configuration": "correlated",
+            "scenario_count": 2000,
+            "candidate_count": 100,
+            "target_mean_show_probability": 0.7737318651827552,
+            "empirical_mean_show_probability": 0.769425,
+            "expected_showing_reservations": 77.37318651827552,
+            "simulated_mean_showing_reservations": 76.9425,
+            "mean_showing_reservation_error": -0.43068651827552173,
+            "showing_reservations_sd": 15.126486672374545,
+            "independent_theoretical_sd": 4.022679624981146,
+            "mean_standard_error": 0.3382385246017407,
+            "mean_z_score": -1.273321892539101,
+            "marginal_probability_mae": 0.007575669759576752,
+            "maximum_marginal_probability_error": 0.026588475120054023,
+            "marginals_outside_four_standard_errors": 0,
+            "mean_pairwise_binary_correlation": 0.13169873796725623,
+            "showing_reservations_min": 11,
+            "showing_reservations_p05": 48.0,
+            "showing_reservations_median": 80.0,
+            "showing_reservations_p95": 96.0,
+            "showing_reservations_max": 100
+        },
+        "evaluation__adverse": {
+            "partition": "evaluation",
+            "configuration": "adverse",
+            "scenario_count": 2000,
+            "candidate_count": 100,
+            "target_mean_show_probability": 0.8237318651827554,
+            "empirical_mean_show_probability": 0.82429,
+            "expected_showing_reservations": 82.37318651827555,
+            "simulated_mean_showing_reservations": 82.429,
+            "mean_showing_reservation_error": 0.05581348172445644,
+            "showing_reservations_sd": 3.715489393164158,
+            "independent_theoretical_sd": 3.6324417013093124,
+            "mean_standard_error": 0.083080868527945,
+            "mean_z_score": 0.6717970420071268,
+            "marginal_probability_mae": 0.006479240932893426,
+            "maximum_marginal_probability_error": 0.024619270261184933,
+            "marginals_outside_four_standard_errors": 0,
+            "mean_pairwise_binary_correlation": 0.00031957898384504764,
+            "showing_reservations_min": 70,
+            "showing_reservations_p05": 76.0,
+            "showing_reservations_median": 82.0,
+            "showing_reservations_p95": 88.0,
+            "showing_reservations_max": 93
+        },
+        "evaluation__correlated_adverse": {
+            "partition": "evaluation",
+            "configuration": "correlated_adverse",
+            "scenario_count": 2000,
+            "candidate_count": 100,
+            "target_mean_show_probability": 0.8237318651827554,
+            "empirical_mean_show_probability": 0.81959,
+            "expected_showing_reservations": 82.37318651827555,
+            "simulated_mean_showing_reservations": 81.959,
+            "mean_showing_reservation_error": -0.4141865182755424,
+            "showing_reservations_sd": 12.953811007182594,
+            "independent_theoretical_sd": 3.6324417013093124,
+            "mean_standard_error": 0.289656019797453,
+            "mean_z_score": -1.429925463193099,
+            "marginal_probability_mae": 0.007110658363863305,
+            "maximum_marginal_probability_error": 0.02688904505165801,
+            "marginals_outside_four_standard_errors": 0,
+            "mean_pairwise_binary_correlation": 0.11762167539007026,
+            "showing_reservations_min": 19,
+            "showing_reservations_p05": 56.95,
+            "showing_reservations_median": 85.0,
+            "showing_reservations_p95": 98.0,
+            "showing_reservations_max": 100
+        },
+        "evaluation__raw": {
+            "partition": "evaluation",
+            "configuration": "raw",
+            "scenario_count": 2000,
+            "candidate_count": 100,
+            "target_mean_show_probability": 0.7781233908379496,
+            "empirical_mean_show_probability": 0.778555,
+            "expected_showing_reservations": 77.81233908379495,
+            "simulated_mean_showing_reservations": 77.8555,
+            "mean_showing_reservation_error": 0.04316091620505347,
+            "showing_reservations_sd": 4.055964148335916,
+            "independent_theoretical_sd": 4.000631355569329,
+            "mean_standard_error": 0.09069411549981149,
+            "mean_z_score": 0.4758954422477738,
+            "marginal_probability_mae": 0.007247941232728362,
+            "maximum_marginal_probability_error": 0.026782647302404095,
+            "marginals_outside_four_standard_errors": 0,
+            "mean_pairwise_binary_correlation": 0.0001566249550928084,
+            "showing_reservations_min": 63,
+            "showing_reservations_p05": 71.0,
+            "showing_reservations_median": 78.0,
+            "showing_reservations_p95": 84.0,
+            "showing_reservations_max": 90
+        },
+        "evaluation__historical": {
+            "partition": "evaluation",
+            "configuration": "historical",
+            "scenario_count": 2000,
+            "candidate_count": 100,
+            "target_mean_show_probability": 0.7416229950770211,
+            "empirical_mean_show_probability": 0.741175,
+            "expected_showing_reservations": 74.16229950770212,
+            "simulated_mean_showing_reservations": 74.1175,
+            "mean_showing_reservation_error": -0.044799507702109054,
+            "showing_reservations_sd": 4.46348015314718,
+            "independent_theoretical_sd": 4.377423080420829,
+            "mean_standard_error": 0.09980645038658266,
+            "mean_z_score": -0.4488638512699938,
+            "marginal_probability_mae": 0.007882379704621256,
+            "maximum_marginal_probability_error": 0.029122995077020986,
+            "marginals_outside_four_standard_errors": 0,
+            "mean_pairwise_binary_correlation": 0.0003977645932487313,
+            "showing_reservations_min": 57,
+            "showing_reservations_p05": 67.0,
+            "showing_reservations_median": 74.0,
+            "showing_reservations_p95": 81.0,
+            "showing_reservations_max": 88
+        }
+    },
+    "statistical_warnings": [],
+    "accept_all_capacity_diagnostics": [
+        {
+            "partition": "optimization",
+            "scenario_configuration": "independent",
+            "instance": "low",
+            "scenario_count": 200,
+            "accept_all_overload_probability": 0.0,
+            "mean_excess_room_nights": 0.0,
+            "maximum_excess_room_nights": 0
+        },
+        {
+            "partition": "optimization",
+            "scenario_configuration": "independent",
+            "instance": "moderate",
+            "scenario_count": 200,
+            "accept_all_overload_probability": 0.65,
+            "mean_excess_room_nights": 1.16,
+            "maximum_excess_room_nights": 7
+        },
+        {
+            "partition": "optimization",
+            "scenario_configuration": "independent",
+            "instance": "high",
+            "scenario_count": 200,
+            "accept_all_overload_probability": 1.0,
+            "mean_excess_room_nights": 12.69,
+            "maximum_excess_room_nights": 28
+        },
+        {
+            "partition": "optimization",
+            "scenario_configuration": "correlated",
+            "instance": "low",
+            "scenario_count": 200,
+            "accept_all_overload_probability": 0.0,
+            "mean_excess_room_nights": 0.0,
+            "maximum_excess_room_nights": 0
+        },
+        {
+            "partition": "optimization",
+            "scenario_configuration": "correlated",
+            "instance": "moderate",
+            "scenario_count": 200,
+            "accept_all_overload_probability": 0.6,
+            "mean_excess_room_nights": 3.485,
+            "maximum_excess_room_nights": 17
+        },
+        {
+            "partition": "optimization",
+            "scenario_configuration": "correlated",
+            "instance": "high",
+            "scenario_count": 200,
+            "accept_all_overload_probability": 0.895,
+            "mean_excess_room_nights": 16.53,
+            "maximum_excess_room_nights": 45
+        },
+        {
+            "partition": "optimization",
+            "scenario_configuration": "adverse",
+            "instance": "low",
+            "scenario_count": 200,
+            "accept_all_overload_probability": 0.0,
+            "mean_excess_room_nights": 0.0,
+            "maximum_excess_room_nights": 0
+        },
+        {
+            "partition": "optimization",
+            "scenario_configuration": "adverse",
+            "instance": "moderate",
+            "scenario_count": 200,
+            "accept_all_overload_probability": 0.81,
+            "mean_excess_room_nights": 2.415,
+            "maximum_excess_room_nights": 11
+        },
+        {
+            "partition": "optimization",
+            "scenario_configuration": "adverse",
+            "instance": "high",
+            "scenario_count": 200,
+            "accept_all_overload_probability": 1.0,
+            "mean_excess_room_nights": 18.37,
+            "maximum_excess_room_nights": 34
+        },
+        {
+            "partition": "optimization",
+            "scenario_configuration": "correlated_adverse",
+            "instance": "low",
+            "scenario_count": 200,
+            "accept_all_overload_probability": 0.0,
+            "mean_excess_room_nights": 0.0,
+            "maximum_excess_room_nights": 0
+        },
+        {
+            "partition": "optimization",
+            "scenario_configuration": "correlated_adverse",
+            "instance": "moderate",
+            "scenario_count": 200,
+            "accept_all_overload_probability": 0.735,
+            "mean_excess_room_nights": 4.75,
+            "maximum_excess_room_nights": 17
+        },
+        {
+            "partition": "optimization",
+            "scenario_configuration": "correlated_adverse",
+            "instance": "high",
+            "scenario_count": 200,
+            "accept_all_overload_probability": 0.95,
+            "mean_excess_room_nights": 20.93,
+            "maximum_excess_room_nights": 45
+        },
+        {
+            "partition": "optimization",
+            "scenario_configuration": "raw",
+            "instance": "low",
+            "scenario_count": 200,
+            "accept_all_overload_probability": 0.0,
+            "mean_excess_room_nights": 0.0,
+            "maximum_excess_room_nights": 0
+        },
+        {
+            "partition": "optimization",
+            "scenario_configuration": "raw",
+            "instance": "moderate",
+            "scenario_count": 200,
+            "accept_all_overload_probability": 0.66,
+            "mean_excess_room_nights": 1.215,
+            "maximum_excess_room_nights": 8
+        },
+        {
+            "partition": "optimization",
+            "scenario_configuration": "raw",
+            "instance": "high",
+            "scenario_count": 200,
+            "accept_all_overload_probability": 1.0,
+            "mean_excess_room_nights": 13.145,
+            "maximum_excess_room_nights": 28
+        },
+        {
+            "partition": "optimization",
+            "scenario_configuration": "historical",
+            "instance": "low",
+            "scenario_count": 200,
+            "accept_all_overload_probability": 0.0,
+            "mean_excess_room_nights": 0.0,
+            "maximum_excess_room_nights": 0
+        },
+        {
+            "partition": "optimization",
+            "scenario_configuration": "historical",
+            "instance": "moderate",
+            "scenario_count": 200,
+            "accept_all_overload_probability": 0.675,
+            "mean_excess_room_nights": 1.14,
+            "maximum_excess_room_nights": 7
+        },
+        {
+            "partition": "optimization",
+            "scenario_configuration": "historical",
+            "instance": "high",
+            "scenario_count": 200,
+            "accept_all_overload_probability": 1.0,
+            "mean_excess_room_nights": 12.725,
+            "maximum_excess_room_nights": 28
+        }
+    ],
+    "validation_checks_passed": 171,
+    "validation_checks_failed": 0,
+    "validation_checks": [
+        {
+            "check": "Required input exists: hotel_environment_config.json",
+            "status": "PASS"
+        },
+        {
+            "check": "Required input exists: optimization_candidates.csv",
+            "status": "PASS"
+        },
+        {
+            "check": "Required input exists: optimization_instances.json",
+            "status": "PASS"
+        },
+        {
+            "check": "Stage 09A completed successfully",
+            "status": "PASS"
+        },
+        {
+            "check": "Stage 09B completed successfully",
+            "status": "PASS"
+        },
+        {
+            "check": "Stage 09A contains no failed checks",
+            "status": "PASS"
+        },
+        {
+            "check": "Stage 09B contains no failed checks",
+            "status": "PASS"
+        },
+        {
+            "check": "Environment configuration integrity preserved",
+            "status": "PASS"
+        },
+        {
+            "check": "Candidate dataset integrity preserved",
+            "status": "PASS"
+        },
+        {
+            "check": "Expected candidate population",
+            "status": "PASS"
+        },
+        {
+            "check": "Exact outcome-free candidate schema",
+            "status": "PASS"
+        },
+        {
+            "check": "No forbidden outcome or historical price columns",
+            "status": "PASS"
+        },
+        {
+            "check": "Unique candidate identifiers",
+            "status": "PASS"
+        },
+        {
+            "check": "Candidate chromosome ordering preserved",
+            "status": "PASS"
+        },
+        {
+            "check": "No missing candidate information",
+            "status": "PASS"
+        },
+        {
+            "check": "Correct probability timing interpretation",
+            "status": "PASS"
+        },
+        {
+            "check": "No actual outcomes used in instance construction",
+            "status": "PASS"
+        },
+        {
+            "check": "Room category ordering preserved",
+            "status": "PASS"
+        },
+        {
+            "check": "Valid probabilities: p_show",
+            "status": "PASS"
+        },
+        {
+            "check": "Complementary probabilities: p_show",
+            "status": "PASS"
+        },
+        {
+            "check": "Valid probabilities: p_show_raw",
+            "status": "PASS"
+        },
+        {
+            "check": "Complementary probabilities: p_show_raw",
+            "status": "PASS"
+        },
+        {
+            "check": "Valid probabilities: p_show_historical",
+            "status": "PASS"
+        },
+        {
+            "check": "Complementary probabilities: p_show_historical",
+            "status": "PASS"
+        },
+        {
+            "check": "Planning horizon dimensions preserved",
+            "status": "PASS"
+        },
+        {
+            "check": "Planning nights consecutive",
+            "status": "PASS"
+        },
+        {
+            "check": "Occupancy matrix contains binary values",
+            "status": "PASS"
+        },
+        {
+            "check": "Occupancy independently reconstructed",
+            "status": "PASS"
+        },
+        {
+            "check": "Every complete stay preserved",
+            "status": "PASS"
+        },
+        {
+            "check": "Room index dimensions correct",
+            "status": "PASS"
+        },
+        {
+            "check": "Room indices independently reconstructed",
+            "status": "PASS"
+        },
+        {
+            "check": "low: requested demand preserved",
+            "status": "PASS"
+        },
+        {
+            "check": "low: capacity accounting preserved",
+            "status": "PASS"
+        },
+        {
+            "check": "moderate: requested demand preserved",
+            "status": "PASS"
+        },
+        {
+            "check": "moderate: capacity accounting preserved",
+            "status": "PASS"
+        },
+        {
+            "check": "high: requested demand preserved",
+            "status": "PASS"
+        },
+        {
+            "check": "high: capacity accounting preserved",
+            "status": "PASS"
+        },
+        {
+            "check": "Valid latent correlation assumption",
+            "status": "PASS"
+        },
+        {
+            "check": "Valid adverse probability shift",
+            "status": "PASS"
+        },
+        {
+            "check": "Separate scenario sample sizes valid",
+            "status": "PASS"
+        },
+        {
+            "check": "independent: valid probability configuration",
+            "status": "PASS"
+        },
+        {
+            "check": "correlated: valid probability configuration",
+            "status": "PASS"
+        },
+        {
+            "check": "adverse: valid probability configuration",
+            "status": "PASS"
+        },
+        {
+            "check": "correlated_adverse: valid probability configuration",
+            "status": "PASS"
+        },
+        {
+            "check": "raw: valid probability configuration",
+            "status": "PASS"
+        },
+        {
+            "check": "historical: valid probability configuration",
+            "status": "PASS"
+        },
+        {
+            "check": "Correlated scenario preserves marginal probabilities",
+            "status": "PASS"
+        },
+        {
+            "check": "Adverse probabilities never decrease show-up risk",
+            "status": "PASS"
+        },
+        {
+            "check": "Adverse shift applied correctly",
+            "status": "PASS"
+        },
+        {
+            "check": "Historical probability baseline constant",
+            "status": "PASS"
+        },
+        {
+            "check": "Expected number of scenario matrices",
+            "status": "PASS"
+        },
+        {
+            "check": "Optimization and evaluation seed streams distinct",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization: valid independent_uniform",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization: valid correlated_uniform",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__independent: correct scenario dimensions",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__independent: binary reservation outcomes",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__correlated: correct scenario dimensions",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__correlated: binary reservation outcomes",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__adverse: correct scenario dimensions",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__adverse: binary reservation outcomes",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__correlated_adverse: correct scenario dimensions",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__correlated_adverse: binary reservation outcomes",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__raw: correct scenario dimensions",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__raw: binary reservation outcomes",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__historical: correct scenario dimensions",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__historical: binary reservation outcomes",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization: adverse common-random-number ordering",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization: correlated adverse ordering",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation: valid independent_uniform",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation: valid correlated_uniform",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__independent: correct scenario dimensions",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__independent: binary reservation outcomes",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__correlated: correct scenario dimensions",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__correlated: binary reservation outcomes",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__adverse: correct scenario dimensions",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__adverse: binary reservation outcomes",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__correlated_adverse: correct scenario dimensions",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__correlated_adverse: binary reservation outcomes",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__raw: correct scenario dimensions",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__raw: binary reservation outcomes",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__historical: correct scenario dimensions",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__historical: binary reservation outcomes",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation: adverse common-random-number ordering",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation: correlated adverse ordering",
+            "status": "PASS"
+        },
+        {
+            "check": "independent: evaluation sample not copied from optimization",
+            "status": "PASS"
+        },
+        {
+            "check": "correlated: evaluation sample not copied from optimization",
+            "status": "PASS"
+        },
+        {
+            "check": "adverse: evaluation sample not copied from optimization",
+            "status": "PASS"
+        },
+        {
+            "check": "correlated_adverse: evaluation sample not copied from optimization",
+            "status": "PASS"
+        },
+        {
+            "check": "raw: evaluation sample not copied from optimization",
+            "status": "PASS"
+        },
+        {
+            "check": "historical: evaluation sample not copied from optimization",
+            "status": "PASS"
+        },
+        {
+            "check": "All scenario matrices exactly reproducible",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__independent: deterministic marginals respected",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__independent: total showing customers valid",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__correlated: deterministic marginals respected",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__correlated: total showing customers valid",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__adverse: deterministic marginals respected",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__adverse: total showing customers valid",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__correlated_adverse: deterministic marginals respected",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__correlated_adverse: total showing customers valid",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__raw: deterministic marginals respected",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__raw: total showing customers valid",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__historical: deterministic marginals respected",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__historical: total showing customers valid",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__independent: deterministic marginals respected",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__independent: total showing customers valid",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__correlated: deterministic marginals respected",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__correlated: total showing customers valid",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__adverse: deterministic marginals respected",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__adverse: total showing customers valid",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__correlated_adverse: deterministic marginals respected",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__correlated_adverse: total showing customers valid",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__raw: deterministic marginals respected",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__raw: total showing customers valid",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__historical: deterministic marginals respected",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__historical: total showing customers valid",
+            "status": "PASS"
+        },
+        {
+            "check": "Synthetic showing reservation occupies complete stay",
+            "status": "PASS"
+        },
+        {
+            "check": "Synthetic cancellation consumes no room-nights",
+            "status": "PASS"
+        },
+        {
+            "check": "All-show demand matches Stage 09B",
+            "status": "PASS"
+        },
+        {
+            "check": "All cancellations produce zero candidate demand",
+            "status": "PASS"
+        },
+        {
+            "check": "Reject-all chromosome produces zero demand",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__independent: complete-stay room-night reconciliation",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__independent: showing demand bounded by requested demand",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__correlated: complete-stay room-night reconciliation",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__correlated: showing demand bounded by requested demand",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__adverse: complete-stay room-night reconciliation",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__adverse: showing demand bounded by requested demand",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__correlated_adverse: complete-stay room-night reconciliation",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__correlated_adverse: showing demand bounded by requested demand",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__raw: complete-stay room-night reconciliation",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__raw: showing demand bounded by requested demand",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__historical: complete-stay room-night reconciliation",
+            "status": "PASS"
+        },
+        {
+            "check": "optimization__historical: showing demand bounded by requested demand",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__independent: complete-stay room-night reconciliation",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__independent: showing demand bounded by requested demand",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__correlated: complete-stay room-night reconciliation",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__correlated: showing demand bounded by requested demand",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__adverse: complete-stay room-night reconciliation",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__adverse: showing demand bounded by requested demand",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__correlated_adverse: complete-stay room-night reconciliation",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__correlated_adverse: showing demand bounded by requested demand",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__raw: complete-stay room-night reconciliation",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__raw: showing demand bounded by requested demand",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__historical: complete-stay room-night reconciliation",
+            "status": "PASS"
+        },
+        {
+            "check": "evaluation__historical: showing demand bounded by requested demand",
+            "status": "PASS"
+        },
+        {
+            "check": "low: conservative reference remains feasible",
+            "status": "PASS"
+        },
+        {
+            "check": "moderate: conservative reference remains feasible",
+            "status": "PASS"
+        },
+        {
+            "check": "high: conservative reference remains feasible",
+            "status": "PASS"
+        },
+        {
+            "check": "independent: overload probability increases with pressure",
+            "status": "PASS"
+        },
+        {
+            "check": "independent: expected excess increases with pressure",
+            "status": "PASS"
+        },
+        {
+            "check": "independent: feasible low-pressure control has zero overload",
+            "status": "PASS"
+        },
+        {
+            "check": "correlated: overload probability increases with pressure",
+            "status": "PASS"
+        },
+        {
+            "check": "correlated: expected excess increases with pressure",
+            "status": "PASS"
+        },
+        {
+            "check": "correlated: feasible low-pressure control has zero overload",
+            "status": "PASS"
+        },
+        {
+            "check": "adverse: overload probability increases with pressure",
+            "status": "PASS"
+        },
+        {
+            "check": "adverse: expected excess increases with pressure",
+            "status": "PASS"
+        },
+        {
+            "check": "adverse: feasible low-pressure control has zero overload",
+            "status": "PASS"
+        },
+        {
+            "check": "correlated_adverse: overload probability increases with pressure",
+            "status": "PASS"
+        },
+        {
+            "check": "correlated_adverse: expected excess increases with pressure",
+            "status": "PASS"
+        },
+        {
+            "check": "correlated_adverse: feasible low-pressure control has zero overload",
+            "status": "PASS"
+        },
+        {
+            "check": "raw: overload probability increases with pressure",
+            "status": "PASS"
+        },
+        {
+            "check": "raw: expected excess increases with pressure",
+            "status": "PASS"
+        },
+        {
+            "check": "raw: feasible low-pressure control has zero overload",
+            "status": "PASS"
+        },
+        {
+            "check": "historical: overload probability increases with pressure",
+            "status": "PASS"
+        },
+        {
+            "check": "historical: expected excess increases with pressure",
+            "status": "PASS"
+        },
+        {
+            "check": "historical: feasible low-pressure control has zero overload",
+            "status": "PASS"
+        },
+        {
+            "check": "Saved scenario archive contains expected arrays",
+            "status": "PASS"
+        },
+        {
+            "check": "Saved candidate chromosome ordering preserved",
+            "status": "PASS"
+        },
+        {
+            "check": "All saved scenario and probability arrays preserved",
+            "status": "PASS"
+        },
+        {
+            "check": "Protected input unchanged: hotel_environment_config.json",
+            "status": "PASS"
+        },
+        {
+            "check": "Protected input unchanged: optimization_candidates.csv",
+            "status": "PASS"
+        },
+        {
+            "check": "Protected input unchanged: optimization_instances.json",
+            "status": "PASS"
+        }
+    ],
+    "limitations": [
+        "Monte Carlo outcomes are simulated, not observed future cancellation outcomes.",
+        "Independent Bernoulli simulation assumes conditional independence between reservations.",
+        "The Gaussian copula latent correlation parameter is an assumed stress condition rather than an estimated historical value.",
+        "Latent Gaussian correlation is not identical to binary show-up correlation.",
+        "The adverse five-percentage-point increase in show-up probability is a sensitivity assumption rather than a fitted correction.",
+        "Finite Monte Carlo samples introduce sampling uncertainty.",
+        "Evaluation scenarios must not be used to tune or select GA decisions.",
+        "The simulation represents a hypothetical static reservation batch.",
+        "Existing committed occupancy is deterministic.",
+        "Capacity overload and excess room-nights are not counts of relocated reservations.",
+        "Full-stay allocation, relocation costs and fitness evaluation are deferred to Stage 10."
+    ]
+}

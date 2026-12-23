@@ -1,0 +1,511 @@
+{
+  "stage": "09D",
+  "status": "integrated_validation_complete",
+  "validation_checks_passed": 122,
+  "validation_checks_failed": 0,
+  "validation_checks": [
+    {
+      "check": "environment: exists",
+      "status": "PASS"
+    },
+    {
+      "check": "candidates: exists",
+      "status": "PASS"
+    },
+    {
+      "check": "instances: exists",
+      "status": "PASS"
+    },
+    {
+      "check": "simulation: exists",
+      "status": "PASS"
+    },
+    {
+      "check": "archive: exists",
+      "status": "PASS"
+    },
+    {
+      "check": "09A: completed",
+      "status": "PASS"
+    },
+    {
+      "check": "09A: recorded checks consistent",
+      "status": "PASS"
+    },
+    {
+      "check": "09B: completed",
+      "status": "PASS"
+    },
+    {
+      "check": "09B: recorded checks consistent",
+      "status": "PASS"
+    },
+    {
+      "check": "09C: completed",
+      "status": "PASS"
+    },
+    {
+      "check": "09C: recorded checks consistent",
+      "status": "PASS"
+    },
+    {
+      "check": "environment: simulation hash matches",
+      "status": "PASS"
+    },
+    {
+      "check": "candidates: simulation hash matches",
+      "status": "PASS"
+    },
+    {
+      "check": "instances: simulation hash matches",
+      "status": "PASS"
+    },
+    {
+      "check": "archive: simulation hash matches",
+      "status": "PASS"
+    },
+    {
+      "check": "09B source hashes match",
+      "status": "PASS"
+    },
+    {
+      "check": "Candidate population and order",
+      "status": "PASS"
+    },
+    {
+      "check": "Exact outcome-free schema",
+      "status": "PASS"
+    },
+    {
+      "check": "Decision assumptions preserved",
+      "status": "PASS"
+    },
+    {
+      "check": "Planning horizon",
+      "status": "PASS"
+    },
+    {
+      "check": "Room indices",
+      "status": "PASS"
+    },
+    {
+      "check": "Complete stays",
+      "status": "PASS"
+    },
+    {
+      "check": "Chronology and scope",
+      "status": "PASS"
+    },
+    {
+      "check": "Simulated economics",
+      "status": "PASS"
+    },
+    {
+      "check": "low: capacity accounting",
+      "status": "PASS"
+    },
+    {
+      "check": "low: all-show demand",
+      "status": "PASS"
+    },
+    {
+      "check": "low: feasible reference",
+      "status": "PASS"
+    },
+    {
+      "check": "moderate: capacity accounting",
+      "status": "PASS"
+    },
+    {
+      "check": "moderate: all-show demand",
+      "status": "PASS"
+    },
+    {
+      "check": "moderate: feasible reference",
+      "status": "PASS"
+    },
+    {
+      "check": "high: capacity accounting",
+      "status": "PASS"
+    },
+    {
+      "check": "high: all-show demand",
+      "status": "PASS"
+    },
+    {
+      "check": "high: feasible reference",
+      "status": "PASS"
+    },
+    {
+      "check": "Pressure ordering",
+      "status": "PASS"
+    },
+    {
+      "check": "Frozen stress assumptions",
+      "status": "PASS"
+    },
+    {
+      "check": "Probability bounds and complement calibrated",
+      "status": "PASS"
+    },
+    {
+      "check": "Probability bounds and complement _raw",
+      "status": "PASS"
+    },
+    {
+      "check": "Probability bounds and complement _historical",
+      "status": "PASS"
+    },
+    {
+      "check": "Diagnostic coverage",
+      "status": "PASS"
+    },
+    {
+      "check": "Archive schema",
+      "status": "PASS"
+    },
+    {
+      "check": "Archive IDs",
+      "status": "PASS"
+    },
+    {
+      "check": "independent: source probabilities",
+      "status": "PASS"
+    },
+    {
+      "check": "correlated: source probabilities",
+      "status": "PASS"
+    },
+    {
+      "check": "adverse: source probabilities",
+      "status": "PASS"
+    },
+    {
+      "check": "correlated_adverse: source probabilities",
+      "status": "PASS"
+    },
+    {
+      "check": "raw: source probabilities",
+      "status": "PASS"
+    },
+    {
+      "check": "historical: source probabilities",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization: seed and sample count",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__independent: shape and binary values",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__independent: exact seed replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__independent: statistical replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__independent: room-night reconciliation",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__independent/low: overload replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__independent/moderate: overload replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__independent/high: overload replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__correlated: shape and binary values",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__correlated: exact seed replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__correlated: statistical replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__correlated: room-night reconciliation",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__correlated/low: overload replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__correlated/moderate: overload replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__correlated/high: overload replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__adverse: shape and binary values",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__adverse: exact seed replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__adverse: statistical replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__adverse: room-night reconciliation",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__adverse/low: overload replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__adverse/moderate: overload replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__adverse/high: overload replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__correlated_adverse: shape and binary values",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__correlated_adverse: exact seed replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__correlated_adverse: statistical replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__correlated_adverse: room-night reconciliation",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__correlated_adverse/low: overload replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__correlated_adverse/moderate: overload replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__correlated_adverse/high: overload replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__raw: shape and binary values",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__raw: exact seed replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__raw: statistical replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__raw: room-night reconciliation",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__raw/low: overload replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__raw/moderate: overload replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__raw/high: overload replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__historical: shape and binary values",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__historical: exact seed replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__historical: statistical replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__historical: room-night reconciliation",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__historical/low: overload replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__historical/moderate: overload replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization__historical/high: overload replay",
+      "status": "PASS"
+    },
+    {
+      "check": "optimization: adverse nesting",
+      "status": "PASS"
+    },
+    {
+      "check": "evaluation: seed and sample count",
+      "status": "PASS"
+    },
+    {
+      "check": "evaluation__independent: shape and binary values",
+      "status": "PASS"
+    },
+    {
+      "check": "evaluation__independent: exact seed replay",
+      "status": "PASS"
+    },
+    {
+      "check": "evaluation__independent: statistical replay",
+      "status": "PASS"
+    },
+    {
+      "check": "evaluation__independent: room-night reconciliation",
+      "status": "PASS"
+    },
+    {
+      "check": "evaluation__correlated: shape and binary values",
+      "status": "PASS"
+    },
+    {
+      "check": "evaluation__correlated: exact seed replay",
+      "status": "PASS"
+    },
+    {
+      "check": "evaluation__correlated: statistical replay",
+      "status": "PASS"
+    },
+    {
+      "check": "evaluation__correlated: room-night reconciliation",
+      "status": "PASS"
+    },
+    {
+      "check": "evaluation__adverse: shape and binary values",
+      "status": "PASS"
+    },
+    {
+      "check": "evaluation__adverse: exact seed replay",
+      "status": "PASS"
+    },
+    {
+      "check": "evaluation__adverse: statistical replay",
+      "status": "PASS"
+    },
+    {
+      "check": "evaluation__adverse: room-night reconciliation",
+      "status": "PASS"
+    },
+    {
+      "check": "evaluation__correlated_adverse: shape and binary values",
+      "status": "PASS"
+    },
+    {
+      "check": "evaluation__correlated_adverse: exact seed replay",
+      "status": "PASS"
+    },
+    {
+      "check": "evaluation__correlated_adverse: statistical replay",
+      "status": "PASS"
+    },
+    {
+      "check": "evaluation__correlated_adverse: room-night reconciliation",
+      "status": "PASS"
+    },
+    {
+      "check": "evaluation__raw: shape and binary values",
+      "status": "PASS"
+    },
+    {
+      "check": "evaluation__raw: exact seed replay",
+      "status": "PASS"
+    },
+    {
+      "check": "evaluation__raw: statistical replay",
+      "status": "PASS"
+    },
+    {
+      "check": "evaluation__raw: room-night reconciliation",
+      "status": "PASS"
+    },
+    {
+      "check": "evaluation__historical: shape and binary values",
+      "status": "PASS"
+    },
+    {
+      "check": "evaluation__historical: exact seed replay",
+      "status": "PASS"
+    },
+    {
+      "check": "evaluation__historical: statistical replay",
+      "status": "PASS"
+    },
+    {
+      "check": "evaluation__historical: room-night reconciliation",
+      "status": "PASS"
+    },
+    {
+      "check": "evaluation: adverse nesting",
+      "status": "PASS"
+    },
+    {
+      "check": "environment: unchanged",
+      "status": "PASS"
+    },
+    {
+      "check": "candidates: unchanged",
+      "status": "PASS"
+    },
+    {
+      "check": "instances: unchanged",
+      "status": "PASS"
+    },
+    {
+      "check": "simulation: unchanged",
+      "status": "PASS"
+    },
+    {
+      "check": "archive: unchanged",
+      "status": "PASS"
+    }
+  ],
+  "protected_input_sha256": {
+    "environment": "836ff1f49a332c894e7b7eb32cb64a5a409854439636c51552606cccd95c9b86",
+    "candidates": "994102d96c95d25410ea9a5f669805694e45a31e04978b45716cf724c5cff1ab",
+    "instances": "873e3ad185f1118af7d56e2bbe54eb0bfd8a622576afc0cd6ecd7eee5f4d7852",
+    "simulation": "a18c9e749d70357c39ddd35050e26c4ca75c0ad3cf6e3ef16d38cb035c18cf9d",
+    "archive": "756abd066c67f56ac8754ddaff8d089e7101a3dd25fd558898980f8e596a4c4d"
+  },
+  "scenario_matrices_replayed": 12,
+  "capacity_diagnostics_replayed": 18,
+  "evaluation_used_for_optimization": false,
+  "limitations": [
+    "Validation establishes internal consistency, not real-world predictive validity.",
+    "Capacity, economics and stress parameters are simulated assumptions.",
+    "Full-stay accommodation and relocation allocation remain Stage 10 tasks."
+  ]
+}
