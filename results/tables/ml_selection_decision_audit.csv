@@ -1,0 +1,15 @@
+﻿model_id,candidate_type,validation_brier_score,validation_roc_auc,cv_mean_brier_score,selected,decision_reason
+hist_gradient_boosting__engineered_no_month,individual,0.1894466211806398,0.6617281022325299,0.2126133818437336,True,Lowest separate validation Brier score among eligible individual predictive models. Log loss and ROC-AUC are secondary selection criteria.
+xgboost__engineered_no_month,individual,0.19319148197648023,0.6440024187691804,0.2043695777748275,False,Higher validation Brier score or weaker secondary selection metrics.
+lightgbm__enhanced_operational,individual,0.1933663928922086,0.637507467144564,0.21189923165574606,False,Higher validation Brier score or weaker secondary selection metrics.
+catboost__engineered,individual,0.19376119115249704,0.6444057909902312,0.20734913759345633,False,Higher validation Brier score or weaker secondary selection metrics.
+random_forest__enhanced_operational,individual,0.1944541562186516,0.6432776665026823,0.19889942442933903,False,Higher validation Brier score or weaker secondary selection metrics.
+logistic_regression__engineered_no_month,individual,0.19541747585467287,0.6432535080937991,0.19845262281717013,False,Higher validation Brier score or weaker secondary selection metrics.
+dummy_prior__engineered,baseline,0.20645732549972728,0.5,0.19808269714379656,False,Retained as reference baseline.
+ensemble_boosting,exploratory_ensemble,0.19024805923289337,0.6521994401105723,,False,Exploratory only: chronological ensemble CV probabilities unavailable.
+ensemble_hgb_lr,exploratory_ensemble,0.1902985034956985,0.6614557710778458,,False,Exploratory only: chronological ensemble CV probabilities unavailable.
+ensemble_hgb_rf,exploratory_ensemble,0.19056712976736848,0.657503308969944,,False,Exploratory only: chronological ensemble CV probabilities unavailable.
+ensemble_hgb_xgb,exploratory_ensemble,0.1906656591150894,0.6559432614144822,,False,Exploratory only: chronological ensemble CV probabilities unavailable.
+ensemble_all_ml,exploratory_ensemble,0.190725768530424,0.6521686930447209,,False,Exploratory only: chronological ensemble CV probabilities unavailable.
+ensemble_hgb_lr_rf,exploratory_ensemble,0.19134929792535507,0.6572712418300654,,False,Exploratory only: chronological ensemble CV probabilities unavailable.
+ensemble_lr_rf,exploratory_ensemble,0.19449985038247297,0.6457410921357791,,False,Exploratory only: chronological ensemble CV probabilities unavailable.

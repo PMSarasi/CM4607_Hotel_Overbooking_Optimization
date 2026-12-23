@@ -1,0 +1,85 @@
+{
+    "stage": "07E",
+    "status": "development_candidates_only",
+    "selection_policy": "weighted_cv_brier_then_mean_cv_brier_then_mean_cv_log_loss",
+    "selection": {
+        "best_ml": "planned_departure__random_forest__alpha_1.00",
+        "best_baseline": "fixed_gap__global_prior",
+        "shortlist": [
+            "planned_departure__logistic_regression__alpha_0.50",
+            "planned_departure__random_forest__alpha_1.00",
+            "planned_departure__hist_gradient_boosting__alpha_0.75",
+            "fixed_gap__global_prior"
+        ],
+        "best_ml_weighted_cv_brier": 0.1907133447144582,
+        "best_baseline_weighted_cv_brier": 0.2026600133481068,
+        "best_ml_weighted_cv_skill": 0.05894931336616438,
+        "best_ml_folds_won": 4
+    },
+    "features": [
+        "lead_time",
+        "lead_time_log",
+        "stays_in_weekend_nights",
+        "stays_in_week_nights",
+        "total_nights",
+        "adults",
+        "children",
+        "babies",
+        "total_guests",
+        "arrival_weekday_sin",
+        "arrival_weekday_cos",
+        "reserved_room_type",
+        "meal",
+        "market_segment",
+        "distribution_channel",
+        "customer_type"
+    ],
+    "model_parameters": {
+        "logistic_regression": {
+            "C": 0.1,
+            "max_iter": 2000,
+            "solver": "lbfgs",
+            "random_state": 42
+        },
+        "random_forest": {
+            "n_estimators": 300,
+            "max_depth": 8,
+            "min_samples_leaf": 20,
+            "max_features": "sqrt",
+            "random_state": 42,
+            "n_jobs": -1
+        },
+        "hist_gradient_boosting": {
+            "max_iter": 100,
+            "learning_rate": 0.1,
+            "max_leaf_nodes": 7,
+            "l2_regularization": 10.0,
+            "min_samples_leaf": 20,
+            "early_stopping": false,
+            "random_state": 42
+        }
+    },
+    "random_seed": 42,
+    "max_lead_time": 60,
+    "max_stay": 14,
+    "fixed_maturity_gap": 74,
+    "recent_window_days": 90,
+    "recent_min_records": 100,
+    "shrinkage_weights": [
+        0.25,
+        0.5,
+        0.75,
+        1.0
+    ],
+    "calibration_partition_loaded": false,
+    "test_partition_loaded": false,
+    "limitations": [
+        "Historical booking dates are reconstructed.",
+        "Planned departure dates are reconstructed.",
+        "Historical feature snapshots may differ from original booking-time information.",
+        "Development folds have previously been used for model tuning.",
+        "Separate validation has previously been used for development model selection.",
+        "Fixed model configurations are not guaranteed exact reproductions of Stage 07C tuned configurations.",
+        "Probability shrinkage is not equivalent to formal probability calibration."
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "stage": "07F",
+    "fixed_gap_training_records": 12594,
+    "recovered_training_records": 14803,
+    "additional_training_records": 2209,
+    "training_population_increase_percent": 17.54009845958393,
+    "fixed_gap_cancellation_rate": 0.2583770049229792,
+    "recovered_cancellation_rate": 0.2555563061541579,
+    "validation_checks": 25,
+    "passed_checks": 25,
+    "failed_checks": 0,
+    "source_dataset_unchanged": true,
+    "model_retraining_performed": false,
+    "calibration_performed": false,
+    "test_evaluation_performed": false,
+    "source_sha256": "bc906c5b11364f3c5a87602d2438e635b527eb174742221fa7a474f350349b4f"
+}

@@ -170,3 +170,80 @@ The restricted operational population, temporal distribution differences, histor
 The student is responsible for understanding the implemented methods, evaluating the generated results, justifying experimental assumptions and explaining the implementation during the coursework demonstration.
 
 AI assistance does not independently establish the validity of the original historical dataset or guarantee the correctness of every methodological assumption.
+
+
+
+## 23 December 2026 — Stage 07: Machine Learning Development
+
+### AI Tool Used
+
+ChatGPT.
+
+### Purpose of AI Assistance
+
+AI assistance was used to support machine learning implementation, experimental design, diagnostic analysis, methodological improvement, debugging, verification and technical documentation.
+
+### Areas of Assistance
+
+- Designing the machine learning development workflow.
+- Selecting candidate machine learning algorithms and evaluation metrics.
+- Generating and refining Python implementation code.
+- Designing chronological model evaluation procedures.
+- Investigating classification threshold sensitivity.
+- Interpreting probability prediction performance.
+- Investigating temporal numerical and categorical feature drift.
+- Supporting hyperparameter tuning and model selection.
+- Designing probability shrinkage experiments.
+- Investigating alternative training maturity rules.
+- Designing planned-departure training population recovery.
+- Reviewing experimental CSV files, figures and terminal outputs.
+- Supporting final methodological audit implementation.
+- Designing model artifact verification and prediction reproduction checks.
+- Identifying and correcting the temporal output inventory condition.
+- Identifying and correcting the pandas weekday deprecation warning.
+- Supporting the preparation of technical documentation.
+
+### Student Activities
+
+The student executed the generated and revised implementations within the local project environment, inspected the generated outputs, supplied experimental evidence for review and applied identified corrections.
+
+The student maintained the project repository, processed datasets, model artifacts, experimental outputs and development documentation.
+
+### Verification Evidence
+
+The local implementation reported:
+
+- Successful environment verification.
+- Reproduction of all 14 initial validation metric sets.
+- Recovery of 2,209 additional development training reservations.
+- Successful final methodological audit with 25 passing checks.
+- Successful final model verification with 397 passing checks.
+- Successful reproduction of validation predictions from three saved model artifacts.
+
+The actual execution of the serialized model artifacts was performed within the student's local environment.
+
+### Methodological Decisions
+
+Probability-oriented performance was prioritized over classification accuracy because the downstream Genetic Algorithm requires estimated cancellation probabilities.
+
+The planned-departure maturity approach was investigated as an alternative to the original fixed-gap approach.
+
+Random Forest was retained under the established chronological selection procedure rather than changing the selection rule retrospectively based on a single validation period.
+
+Fold 4 underperformance was retained as a documented limitation rather than removed from the evaluation.
+
+### Limitations of AI Assistance
+
+AI-generated implementations and interpretations require verification against actual execution results and coursework requirements.
+
+Passing the implemented verification checks does not establish the absence of all possible methodological issues.
+
+Historical feature availability, reconstructed reservation dates, temporal distribution shifts and probability calibration limitations remain relevant.
+
+### Outcome
+
+AI assistance supported the iterative development and verification of the provisional cancellation prediction component.
+
+The selected model is retained for Stage 08 probability calibration and final evaluation.
+
+The student remains responsible for understanding, validating and explaining the submitted implementation and its methodological decisions.

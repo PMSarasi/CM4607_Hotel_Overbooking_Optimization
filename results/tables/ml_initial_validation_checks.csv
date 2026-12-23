@@ -1,0 +1,130 @@
+﻿check,status
+X_train: input file exists,PASS
+y_train: input file exists,PASS
+metadata_train: input file exists,PASS
+X_validation: input file exists,PASS
+y_validation: input file exists,PASS
+metadata_validation: input file exists,PASS
+train: correct target column,PASS
+validation: correct target column,PASS
+Compact configuration contains 15 predictors,PASS
+Engineered configuration contains 18 predictors,PASS
+No forbidden attributes in predictor configuration,PASS
+train: expected reservation count,PASS
+"train: X, y and metadata lengths match",PASS
+train: expected predictor schema,PASS
+train: no duplicate predictor columns,PASS
+train: no missing predictor values,PASS
+train: no missing target values,PASS
+train: binary target values,PASS
+train: expected cancellation count,PASS
+train: valid unique reservation IDs,PASS
+train: target and metadata alignment,PASS
+train: room category alignment,PASS
+train: stay duration alignment,PASS
+train: supported room categories,PASS
+train: supported lead time,PASS
+train: supported stay duration,PASS
+train: finite numerical predictors,PASS
+validation: expected reservation count,PASS
+"validation: X, y and metadata lengths match",PASS
+validation: expected predictor schema,PASS
+validation: no duplicate predictor columns,PASS
+validation: no missing predictor values,PASS
+validation: no missing target values,PASS
+validation: binary target values,PASS
+validation: expected cancellation count,PASS
+validation: valid unique reservation IDs,PASS
+validation: target and metadata alignment,PASS
+validation: room category alignment,PASS
+validation: stay duration alignment,PASS
+validation: supported room categories,PASS
+validation: supported lead time,PASS
+validation: supported stay duration,PASS
+validation: finite numerical predictors,PASS
+Training and validation IDs do not overlap,PASS
+Training precedes validation chronologically,PASS
+Training outcomes available before validation cutoff,PASS
+Validation outcomes available before calibration cutoff,PASS
+dummy_prior__compact: correct class order,PASS
+dummy_prior__compact: prediction count,PASS
+dummy_prior__compact: finite probabilities,PASS
+dummy_prior__compact: probability range,PASS
+dummy_prior__compact: saved model consistency,PASS
+logistic_regression__compact: correct class order,PASS
+logistic_regression__compact: prediction count,PASS
+logistic_regression__compact: finite probabilities,PASS
+logistic_regression__compact: probability range,PASS
+logistic_regression__compact: saved model consistency,PASS
+random_forest__compact: correct class order,PASS
+random_forest__compact: prediction count,PASS
+random_forest__compact: finite probabilities,PASS
+random_forest__compact: probability range,PASS
+random_forest__compact: saved model consistency,PASS
+hist_gradient_boosting__compact: correct class order,PASS
+hist_gradient_boosting__compact: prediction count,PASS
+hist_gradient_boosting__compact: finite probabilities,PASS
+hist_gradient_boosting__compact: probability range,PASS
+hist_gradient_boosting__compact: saved model consistency,PASS
+xgboost__compact: correct class order,PASS
+xgboost__compact: prediction count,PASS
+xgboost__compact: finite probabilities,PASS
+xgboost__compact: probability range,PASS
+xgboost__compact: saved model consistency,PASS
+lightgbm__compact: correct class order,PASS
+lightgbm__compact: prediction count,PASS
+lightgbm__compact: finite probabilities,PASS
+lightgbm__compact: probability range,PASS
+lightgbm__compact: saved model consistency,PASS
+catboost__compact: correct class order,PASS
+catboost__compact: prediction count,PASS
+catboost__compact: finite probabilities,PASS
+catboost__compact: probability range,PASS
+catboost__compact: saved model consistency,PASS
+dummy_prior__engineered: correct class order,PASS
+dummy_prior__engineered: prediction count,PASS
+dummy_prior__engineered: finite probabilities,PASS
+dummy_prior__engineered: probability range,PASS
+dummy_prior__engineered: saved model consistency,PASS
+logistic_regression__engineered: correct class order,PASS
+logistic_regression__engineered: prediction count,PASS
+logistic_regression__engineered: finite probabilities,PASS
+logistic_regression__engineered: probability range,PASS
+logistic_regression__engineered: saved model consistency,PASS
+random_forest__engineered: correct class order,PASS
+random_forest__engineered: prediction count,PASS
+random_forest__engineered: finite probabilities,PASS
+random_forest__engineered: probability range,PASS
+random_forest__engineered: saved model consistency,PASS
+hist_gradient_boosting__engineered: correct class order,PASS
+hist_gradient_boosting__engineered: prediction count,PASS
+hist_gradient_boosting__engineered: finite probabilities,PASS
+hist_gradient_boosting__engineered: probability range,PASS
+hist_gradient_boosting__engineered: saved model consistency,PASS
+xgboost__engineered: correct class order,PASS
+xgboost__engineered: prediction count,PASS
+xgboost__engineered: finite probabilities,PASS
+xgboost__engineered: probability range,PASS
+xgboost__engineered: saved model consistency,PASS
+lightgbm__engineered: correct class order,PASS
+lightgbm__engineered: prediction count,PASS
+lightgbm__engineered: finite probabilities,PASS
+lightgbm__engineered: probability range,PASS
+lightgbm__engineered: saved model consistency,PASS
+catboost__engineered: correct class order,PASS
+catboost__engineered: prediction count,PASS
+catboost__engineered: finite probabilities,PASS
+catboost__engineered: probability range,PASS
+catboost__engineered: saved model consistency,PASS
+All 14 initial experiments completed,PASS
+All experiment identifiers are unique,PASS
+All seven candidate models evaluated,PASS
+Both feature configurations evaluated,PASS
+Validation prediction output record count,PASS
+Validation prediction output contains 14 experiments,PASS
+X_train: input file unchanged,PASS
+y_train: input file unchanged,PASS
+metadata_train: input file unchanged,PASS
+X_validation: input file unchanged,PASS
+y_validation: input file unchanged,PASS
+metadata_validation: input file unchanged,PASS

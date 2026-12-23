@@ -1,0 +1,6 @@
+validation_start,validation_end_exclusive,training_records,validation_records,training_cancelled,validation_cancelled,feasible
+2015-11-01,2015-12-01,1753,919,418,342,True
+2015-12-01,2016-01-01,3576,728,869,96,True
+2016-01-01,2016-02-01,4826,1584,1079,479,True
+2016-02-01,2016-03-01,5834,1954,1446,555,True
+2016-03-01,2016-04-01,6624,1335,1554,340,True

@@ -1,0 +1,338 @@
+﻿check,status,details
+Input file exists: summary,PASS,D:\Desktop\Fourth Year\CI\cw\CM4607_Hotel_Overbooking_Optimization\models\tuned\tuning_summary.json
+Input file exists: comparison,PASS,D:\Desktop\Fourth Year\CI\cw\CM4607_Hotel_Overbooking_Optimization\results\tables\ml_tuning_validation_comparison.csv
+Input file exists: predictions,PASS,D:\Desktop\Fourth Year\CI\cw\CM4607_Hotel_Overbooking_Optimization\results\tables\ml_tuning_validation_predictions.csv
+Input file exists: family_winners,PASS,D:\Desktop\Fourth Year\CI\cw\CM4607_Hotel_Overbooking_Optimization\results\tables\ml_tuning_family_winners.csv
+Input file exists: fold_results,PASS,D:\Desktop\Fourth Year\CI\cw\CM4607_Hotel_Overbooking_Optimization\results\tables\ml_tuning_fold_results.csv
+Input file exists: fold_summary,PASS,D:\Desktop\Fourth Year\CI\cw\CM4607_Hotel_Overbooking_Optimization\results\tables\ml_tuning_fold_summary.csv
+Input file exists: search_results,PASS,D:\Desktop\Fourth Year\CI\cw\CM4607_Hotel_Overbooking_Optimization\results\tables\ml_tuning_search_results.csv
+Input file exists: failed_experiments,PASS,D:\Desktop\Fourth Year\CI\cw\CM4607_Hotel_Overbooking_Optimization\results\tables\ml_tuning_failed_experiments.csv
+Correct source stage,PASS,
+Random seed consistency,PASS,
+Training record count,PASS,
+Validation record count,PASS,
+Completed configuration count,PASS,
+Completed CV fit count,PASS,
+Chronological fold count,PASS,
+Maturity gap consistency,PASS,
+Calibration isolation reported by Stage 07C,PASS,
+Test isolation reported by Stage 07C,PASS,
+Stage 07C input integrity,PASS,
+Search result count,PASS,
+Unique experiment identifiers,PASS,
+Fold result count,PASS,
+Unique experiment-fold combinations,PASS,
+Fold and search experiment alignment,PASS,
+All experiments contain five folds,PASS,
+Expected fold identifiers,PASS,
+Fold summary count,PASS,
+Chronological fold checks,PASS,
+Chronological maturity gaps,PASS,
+Recalculated chronological maturity gaps,PASS,
+No recorded failed experiments,PASS,
+All expected model families available,PASS,
+All family winners available,PASS,
+Unique model identifiers,PASS,
+One selected configuration per family,PASS,
+Expected model comparison count,PASS,
+Prediction and model alignment,PASS,
+Stage 07C serialization checks,PASS,
+CV Brier consistency: TUNE_0001,PASS,
+CV Brier consistency: TUNE_0012,PASS,
+CV Brier consistency: TUNE_0052,PASS,
+CV Brier consistency: TUNE_0040,PASS,
+CV Brier consistency: TUNE_0056,PASS,
+CV Brier consistency: TUNE_0017,PASS,
+CV Brier consistency: TUNE_0054,PASS,
+CV Brier consistency: TUNE_0051,PASS,
+CV Brier consistency: TUNE_0039,PASS,
+CV Brier consistency: TUNE_0028,PASS,
+CV Brier consistency: TUNE_0030,PASS,
+CV Brier consistency: TUNE_0044,PASS,
+CV Brier consistency: TUNE_0032,PASS,
+CV Brier consistency: TUNE_0042,PASS,
+CV Brier consistency: TUNE_0053,PASS,
+CV Brier consistency: TUNE_0055,PASS,
+CV Brier consistency: TUNE_0027,PASS,
+CV Brier consistency: TUNE_0031,PASS,
+CV Brier consistency: TUNE_0029,PASS,
+CV Brier consistency: TUNE_0034,PASS,
+CV Brier consistency: TUNE_0100,PASS,
+CV Brier consistency: TUNE_0046,PASS,
+CV Brier consistency: TUNE_0038,PASS,
+CV Brier consistency: TUNE_0045,PASS,
+CV Brier consistency: TUNE_0099,PASS,
+CV Brier consistency: TUNE_0041,PASS,
+CV Brier consistency: TUNE_0106,PASS,
+CV Brier consistency: TUNE_0033,PASS,
+CV Brier consistency: TUNE_0036,PASS,
+CV Brier consistency: TUNE_0048,PASS,
+CV Brier consistency: TUNE_0043,PASS,
+CV Brier consistency: TUNE_0050,PASS,
+CV Brier consistency: TUNE_0035,PASS,
+CV Brier consistency: TUNE_0105,PASS,
+CV Brier consistency: TUNE_0112,PASS,
+CV Brier consistency: TUNE_0149,PASS,
+CV Brier consistency: TUNE_0094,PASS,
+CV Brier consistency: TUNE_0013,PASS,
+CV Brier consistency: TUNE_0088,PASS,
+CV Brier consistency: TUNE_0037,PASS,
+CV Brier consistency: TUNE_0166,PASS,
+CV Brier consistency: TUNE_0111,PASS,
+CV Brier consistency: TUNE_0093,PASS,
+CV Brier consistency: TUNE_0047,PASS,
+CV Brier consistency: TUNE_0018,PASS,
+CV Brier consistency: TUNE_0087,PASS,
+CV Brier consistency: TUNE_0165,PASS,
+CV Brier consistency: TUNE_0049,PASS,
+CV Brier consistency: TUNE_0150,PASS,
+CV Brier consistency: TUNE_0158,PASS,
+CV Brier consistency: TUNE_0113,PASS,
+CV Brier consistency: TUNE_0101,PASS,
+CV Brier consistency: TUNE_0102,PASS,
+CV Brier consistency: TUNE_0095,PASS,
+CV Brier consistency: TUNE_0096,PASS,
+CV Brier consistency: TUNE_0141,PASS,
+CV Brier consistency: TUNE_0108,PASS,
+CV Brier consistency: TUNE_0153,PASS,
+CV Brier consistency: TUNE_0107,PASS,
+CV Brier consistency: TUNE_0161,PASS,
+CV Brier consistency: TUNE_0114,PASS,
+CV Brier consistency: TUNE_0117,PASS,
+CV Brier consistency: TUNE_0022,PASS,
+CV Brier consistency: TUNE_0130,PASS,
+CV Brier consistency: TUNE_0070,PASS,
+CV Brier consistency: TUNE_0058,PASS,
+CV Brier consistency: TUNE_0163,PASS,
+CV Brier consistency: TUNE_0089,PASS,
+CV Brier consistency: TUNE_0157,PASS,
+CV Brier consistency: TUNE_0123,PASS,
+CV Brier consistency: TUNE_0156,PASS,
+CV Brier consistency: TUNE_0162,PASS,
+CV Brier consistency: TUNE_0129,PASS,
+CV Brier consistency: TUNE_0076,PASS,
+CV Brier consistency: TUNE_0104,PASS,
+CV Brier consistency: TUNE_0116,PASS,
+CV Brier consistency: TUNE_0069,PASS,
+CV Brier consistency: TUNE_0090,PASS,
+CV Brier consistency: TUNE_0155,PASS,
+CV Brier consistency: TUNE_0097,PASS,
+CV Brier consistency: TUNE_0148,PASS,
+CV Brier consistency: TUNE_0098,PASS,
+CV Brier consistency: TUNE_0075,PASS,
+CV Brier consistency: TUNE_0063,PASS,
+CV Brier consistency: TUNE_0002,PASS,
+CV Brier consistency: TUNE_0081,PASS,
+CV Brier consistency: TUNE_0082,PASS,
+CV Brier consistency: TUNE_0147,PASS,
+CV Brier consistency: TUNE_0152,PASS,
+CV Brier consistency: TUNE_0136,PASS,
+CV Brier consistency: TUNE_0151,PASS,
+CV Brier consistency: TUNE_0064,PASS,
+CV Brier consistency: TUNE_0110,PASS,
+CV Brier consistency: TUNE_0135,PASS,
+CV Brier consistency: TUNE_0154,PASS,
+CV Brier consistency: TUNE_0115,PASS,
+CV Brier consistency: TUNE_0159,PASS,
+CV Brier consistency: TUNE_0160,PASS,
+CV Brier consistency: TUNE_0078,PASS,
+CV Brier consistency: TUNE_0007,PASS,
+CV Brier consistency: TUNE_0091,PASS,
+CV Brier consistency: TUNE_0109,PASS,
+CV Brier consistency: TUNE_0137,PASS,
+CV Brier consistency: TUNE_0124,PASS,
+CV Brier consistency: TUNE_0103,PASS,
+CV Brier consistency: TUNE_0092,PASS,
+CV Brier consistency: TUNE_0072,PASS,
+CV Brier consistency: TUNE_0086,PASS,
+CV Brier consistency: TUNE_0060,PASS,
+CV Brier consistency: TUNE_0118,PASS,
+CV Brier consistency: TUNE_0066,PASS,
+CV Brier consistency: TUNE_0057,PASS,
+CV Brier consistency: TUNE_0068,PASS,
+CV Brier consistency: TUNE_0164,PASS,
+CV Brier consistency: TUNE_0125,PASS,
+CV Brier consistency: TUNE_0084,PASS,
+CV Brier consistency: TUNE_0142,PASS,
+CV Brier consistency: TUNE_0143,PASS,
+CV Brier consistency: TUNE_0127,PASS,
+CV Brier consistency: TUNE_0119,PASS,
+CV Brier consistency: TUNE_0132,PASS,
+CV Brier consistency: TUNE_0133,PASS,
+CV Brier consistency: TUNE_0062,PASS,
+CV Brier consistency: TUNE_0144,PASS,
+CV Brier consistency: TUNE_0121,PASS,
+CV Brier consistency: TUNE_0071,PASS,
+CV Brier consistency: TUNE_0134,PASS,
+CV Brier consistency: TUNE_0077,PASS,
+CV Brier consistency: TUNE_0145,PASS,
+CV Brier consistency: TUNE_0131,PASS,
+CV Brier consistency: TUNE_0139,PASS,
+CV Brier consistency: TUNE_0074,PASS,
+CV Brier consistency: TUNE_0146,PASS,
+CV Brier consistency: TUNE_0138,PASS,
+CV Brier consistency: TUNE_0059,PASS,
+CV Brier consistency: TUNE_0126,PASS,
+CV Brier consistency: TUNE_0080,PASS,
+CV Brier consistency: TUNE_0083,PASS,
+CV Brier consistency: TUNE_0140,PASS,
+CV Brier consistency: TUNE_0120,PASS,
+CV Brier consistency: TUNE_0128,PASS,
+CV Brier consistency: TUNE_0079,PASS,
+CV Brier consistency: TUNE_0122,PASS,
+CV Brier consistency: TUNE_0014,PASS,
+CV Brier consistency: TUNE_0065,PASS,
+CV Brier consistency: TUNE_0073,PASS,
+CV Brier consistency: TUNE_0061,PASS,
+CV Brier consistency: TUNE_0067,PASS,
+CV Brier consistency: TUNE_0019,PASS,
+CV Brier consistency: TUNE_0085,PASS,
+CV Brier consistency: TUNE_0015,PASS,
+CV Brier consistency: TUNE_0016,PASS,
+CV Brier consistency: TUNE_0020,PASS,
+CV Brier consistency: TUNE_0021,PASS,
+CV Brier consistency: TUNE_0023,PASS,
+CV Brier consistency: TUNE_0003,PASS,
+CV Brier consistency: TUNE_0008,PASS,
+CV Brier consistency: TUNE_0024,PASS,
+CV Brier consistency: TUNE_0004,PASS,
+CV Brier consistency: TUNE_0025,PASS,
+CV Brier consistency: TUNE_0026,PASS,
+CV Brier consistency: TUNE_0005,PASS,
+CV Brier consistency: TUNE_0006,PASS,
+CV Brier consistency: TUNE_0009,PASS,
+CV Brier consistency: TUNE_0010,PASS,
+CV Brier consistency: TUNE_0011,PASS,
+Family winner consistency: dummy_prior,PASS,
+Family winner consistency: logistic_regression,PASS,
+Family winner consistency: random_forest,PASS,
+Family winner consistency: xgboost,PASS,
+Family winner consistency: catboost,PASS,
+Family winner consistency: lightgbm,PASS,
+Family winner consistency: hist_gradient_boosting,PASS,
+Feature configuration: hist_gradient_boosting,PASS,
+Hyperparameter consistency: hist_gradient_boosting,PASS,
+Family CV metric consistency: hist_gradient_boosting,PASS,
+Serialized model exists: hist_gradient_boosting__engineered_no_month,PASS,
+Feature count: hist_gradient_boosting__engineered_no_month,PASS,
+Feature configuration: xgboost,PASS,
+Hyperparameter consistency: xgboost,PASS,
+Family CV metric consistency: xgboost,PASS,
+Serialized model exists: xgboost__engineered_no_month,PASS,
+Feature count: xgboost__engineered_no_month,PASS,
+Feature configuration: lightgbm,PASS,
+Hyperparameter consistency: lightgbm,PASS,
+Family CV metric consistency: lightgbm,PASS,
+Serialized model exists: lightgbm__enhanced_operational,PASS,
+Feature count: lightgbm__enhanced_operational,PASS,
+Feature configuration: catboost,PASS,
+Hyperparameter consistency: catboost,PASS,
+Family CV metric consistency: catboost,PASS,
+Serialized model exists: catboost__engineered,PASS,
+Feature count: catboost__engineered,PASS,
+Feature configuration: random_forest,PASS,
+Hyperparameter consistency: random_forest,PASS,
+Family CV metric consistency: random_forest,PASS,
+Serialized model exists: random_forest__enhanced_operational,PASS,
+Feature count: random_forest__enhanced_operational,PASS,
+Feature configuration: logistic_regression,PASS,
+Hyperparameter consistency: logistic_regression,PASS,
+Family CV metric consistency: logistic_regression,PASS,
+Serialized model exists: logistic_regression__engineered_no_month,PASS,
+Feature count: logistic_regression__engineered_no_month,PASS,
+Feature configuration: dummy_prior,PASS,
+Hyperparameter consistency: dummy_prior,PASS,
+Family CV metric consistency: dummy_prior,PASS,
+Serialized model exists: dummy_prior__engineered,PASS,
+Feature count: dummy_prior__engineered,PASS,
+Required prediction columns,PASS,
+Unique model-record predictions,PASS,
+Valid reservation identifiers,PASS,
+Binary actual outcomes,PASS,
+Finite predicted probabilities,PASS,
+Probability range,PASS,
+Threshold classification consistency,PASS,
+Outcome consistency across models,PASS,
+Validation record count per model,PASS,
+Aligned validation population,PASS,
+Complete probability matrix,PASS,
+Both outcome classes represented,PASS,
+Metric verification: hist_gradient_boosting__engineered_no_month / brier_score,PASS,0.0
+Metric verification: hist_gradient_boosting__engineered_no_month / log_loss,PASS,0.0
+Metric verification: hist_gradient_boosting__engineered_no_month / roc_auc,PASS,0.0
+Metric verification: hist_gradient_boosting__engineered_no_month / average_precision,PASS,0.0
+Metric verification: hist_gradient_boosting__engineered_no_month / accuracy,PASS,0.0
+Metric verification: hist_gradient_boosting__engineered_no_month / precision,PASS,0.0
+Metric verification: hist_gradient_boosting__engineered_no_month / recall,PASS,0.0
+Metric verification: hist_gradient_boosting__engineered_no_month / f1_score,PASS,0.0
+Metric verification: hist_gradient_boosting__engineered_no_month / mean_predicted_probability,PASS,0.0
+Metric verification: hist_gradient_boosting__engineered_no_month / actual_cancellation_rate,PASS,0.0
+Metric verification: xgboost__engineered_no_month / brier_score,PASS,2.7755575615628914e-17
+Metric verification: xgboost__engineered_no_month / log_loss,PASS,0.0
+Metric verification: xgboost__engineered_no_month / roc_auc,PASS,0.0
+Metric verification: xgboost__engineered_no_month / average_precision,PASS,0.0
+Metric verification: xgboost__engineered_no_month / accuracy,PASS,0.0
+Metric verification: xgboost__engineered_no_month / precision,PASS,0.0
+Metric verification: xgboost__engineered_no_month / recall,PASS,0.0
+Metric verification: xgboost__engineered_no_month / f1_score,PASS,0.0
+Metric verification: xgboost__engineered_no_month / mean_predicted_probability,PASS,0.0
+Metric verification: xgboost__engineered_no_month / actual_cancellation_rate,PASS,0.0
+Metric verification: lightgbm__enhanced_operational / brier_score,PASS,0.0
+Metric verification: lightgbm__enhanced_operational / log_loss,PASS,0.0
+Metric verification: lightgbm__enhanced_operational / roc_auc,PASS,0.0
+Metric verification: lightgbm__enhanced_operational / average_precision,PASS,0.0
+Metric verification: lightgbm__enhanced_operational / accuracy,PASS,0.0
+Metric verification: lightgbm__enhanced_operational / precision,PASS,0.0
+Metric verification: lightgbm__enhanced_operational / recall,PASS,0.0
+Metric verification: lightgbm__enhanced_operational / f1_score,PASS,0.0
+Metric verification: lightgbm__enhanced_operational / mean_predicted_probability,PASS,5.551115123125783e-17
+Metric verification: lightgbm__enhanced_operational / actual_cancellation_rate,PASS,0.0
+Metric verification: catboost__engineered / brier_score,PASS,0.0
+Metric verification: catboost__engineered / log_loss,PASS,0.0
+Metric verification: catboost__engineered / roc_auc,PASS,0.0
+Metric verification: catboost__engineered / average_precision,PASS,0.0
+Metric verification: catboost__engineered / accuracy,PASS,0.0
+Metric verification: catboost__engineered / precision,PASS,0.0
+Metric verification: catboost__engineered / recall,PASS,0.0
+Metric verification: catboost__engineered / f1_score,PASS,0.0
+Metric verification: catboost__engineered / mean_predicted_probability,PASS,2.7755575615628914e-17
+Metric verification: catboost__engineered / actual_cancellation_rate,PASS,0.0
+Metric verification: random_forest__enhanced_operational / brier_score,PASS,2.7755575615628914e-17
+Metric verification: random_forest__enhanced_operational / log_loss,PASS,1.1102230246251565e-16
+Metric verification: random_forest__enhanced_operational / roc_auc,PASS,0.0
+Metric verification: random_forest__enhanced_operational / average_precision,PASS,0.0
+Metric verification: random_forest__enhanced_operational / accuracy,PASS,0.0
+Metric verification: random_forest__enhanced_operational / precision,PASS,0.0
+Metric verification: random_forest__enhanced_operational / recall,PASS,0.0
+Metric verification: random_forest__enhanced_operational / f1_score,PASS,0.0
+Metric verification: random_forest__enhanced_operational / mean_predicted_probability,PASS,0.0
+Metric verification: random_forest__enhanced_operational / actual_cancellation_rate,PASS,0.0
+Metric verification: logistic_regression__engineered_no_month / brier_score,PASS,0.0
+Metric verification: logistic_regression__engineered_no_month / log_loss,PASS,1.1102230246251565e-16
+Metric verification: logistic_regression__engineered_no_month / roc_auc,PASS,0.0
+Metric verification: logistic_regression__engineered_no_month / average_precision,PASS,0.0
+Metric verification: logistic_regression__engineered_no_month / accuracy,PASS,0.0
+Metric verification: logistic_regression__engineered_no_month / precision,PASS,0.0
+Metric verification: logistic_regression__engineered_no_month / recall,PASS,0.0
+Metric verification: logistic_regression__engineered_no_month / f1_score,PASS,0.0
+Metric verification: logistic_regression__engineered_no_month / mean_predicted_probability,PASS,5.551115123125783e-17
+Metric verification: logistic_regression__engineered_no_month / actual_cancellation_rate,PASS,0.0
+Metric verification: dummy_prior__engineered / brier_score,PASS,2.7755575615628914e-17
+Metric verification: dummy_prior__engineered / log_loss,PASS,1.1102230246251565e-16
+Metric verification: dummy_prior__engineered / roc_auc,PASS,0.0
+Metric verification: dummy_prior__engineered / average_precision,PASS,0.0
+Metric verification: dummy_prior__engineered / accuracy,PASS,0.0
+Metric verification: dummy_prior__engineered / precision,PASS,0.0
+Metric verification: dummy_prior__engineered / recall,PASS,0.0
+Metric verification: dummy_prior__engineered / f1_score,PASS,0.0
+Metric verification: dummy_prior__engineered / mean_predicted_probability,PASS,0.0
+Metric verification: dummy_prior__engineered / actual_cancellation_rate,PASS,0.0
+Cancellation and show probability consistency,PASS,
+Source file unchanged: summary,PASS,
+Source file unchanged: comparison,PASS,
+Source file unchanged: predictions,PASS,
+Source file unchanged: family_winners,PASS,
+Source file unchanged: fold_results,PASS,
+Source file unchanged: fold_summary,PASS,
+Source file unchanged: search_results,PASS,
+Source file unchanged: failed_experiments,PASS,

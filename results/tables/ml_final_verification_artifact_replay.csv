@@ -1,0 +1,4 @@
+candidate,records,max_absolute_error,brier
+planned_departure__logistic_regression__alpha_0.50,1823,0.0,0.19497298292042783
+planned_departure__random_forest__alpha_1.00,1823,2.220446049250313e-16,0.19155042860718746
+planned_departure__hist_gradient_boosting__alpha_0.75,1823,0.0,0.1895351730210588

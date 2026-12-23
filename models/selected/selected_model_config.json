@@ -1,0 +1,89 @@
+{
+    "stage": "07D",
+    "status": "DEVELOPMENT_MODEL_SELECTED",
+    "random_seed": 42,
+    "selected_model_id": "hist_gradient_boosting__engineered_no_month",
+    "model_family": "hist_gradient_boosting",
+    "model_path": "models/tuned/hist_gradient_boosting__engineered_no_month.joblib",
+    "model_sha256": "8fff96777bbb086b3473fc0fff765ef758f7b58f1a8ce2cfb2dff4e3eb5a5f57",
+    "feature_configuration": "engineered_no_month",
+    "feature_columns": [
+        "lead_time",
+        "lead_time_log",
+        "stays_in_weekend_nights",
+        "stays_in_week_nights",
+        "total_nights",
+        "adults",
+        "children",
+        "babies",
+        "total_guests",
+        "arrival_weekday_sin",
+        "arrival_weekday_cos",
+        "reserved_room_type",
+        "meal",
+        "market_segment",
+        "distribution_channel",
+        "customer_type"
+    ],
+    "feature_count": 16,
+    "hyperparameters": {
+        "l2_regularization": 10.0,
+        "max_leaf_nodes": 7
+    },
+    "target": "is_canceled",
+    "positive_class": 1,
+    "probability_meaning": "Estimated cancellation probability at the simulated booking decision.",
+    "classification_threshold": 0.5,
+    "selection_metric": "separate_validation_brier_score",
+    "selection_reason": "Lowest separate validation Brier score among eligible individual predictive models. Log loss and ROC-AUC are secondary selection criteria.",
+    "training_records": 12594,
+    "validation_records": 1823,
+    "validation_metrics": {
+        "brier_score": 0.1894466211806398,
+        "brier_skill_score": 0.08239331919036197,
+        "roc_auc": 0.6617281022325299,
+        "log_loss": 0.5588043740047944,
+        "average_precision": 0.4398850015792388,
+        "accuracy": 0.7169500822819528,
+        "precision": 0.5567010309278351,
+        "recall": 0.10246679316888045,
+        "f1_score": 0.17307692307692307
+    },
+    "chronological_cv": {
+        "mean_brier_score": 0.2126133818437336,
+        "brier_skill_score": -0.07335665815065417,
+        "weighted_brier_skill_score": -0.06731301497138831,
+        "folds_beating_dummy": 0,
+        "total_folds": 5,
+        "maturity_gap_days": 74,
+        "robustness_warning": true
+    },
+    "generalization": {
+        "roc_auc_gap": 0.11865070020334556,
+        "brier_gap": 0.03886174440386847
+    },
+    "exploratory_ensemble": {
+        "best_ensemble_id": "ensemble_boosting",
+        "validation_brier_score": 0.19024805923289337,
+        "validation_roc_auc": 0.6521994401105723,
+        "chronological_cv_available": false,
+        "eligible_for_selection": false
+    },
+    "calibration_loaded": false,
+    "test_loaded": false,
+    "probability_calibrated": false,
+    "final_test_evaluation_completed": false,
+    "ready_for_operational_use": false,
+    "next_stage": "08 - Probability calibration and final test evaluation",
+    "limitations": [
+        "Development validation results are not independent final test results.",
+        "The validation dataset has been reused during development diagnostics and model selection.",
+        "Chronological probability performance may be weaker than separate validation performance.",
+        "Exploratory ensembles do not have chronological out-of-fold evaluation.",
+        "Cancellation probabilities require calibration assessment.",
+        "Booking dates are reconstructed from arrival dates and lead times.",
+        "Historical feature availability at booking creation cannot be fully verified.",
+        "The operational population is restricted to City Hotel room types A, D and F, lead time up to 60 days and stays up to 14 nights.",
+        "Booking-time cancellation probabilities are not automatically conditional probabilities for already-active bookings."
+    ]
+}

@@ -414,3 +414,114 @@ However, population coverage restrictions, temporal distribution differences, hi
 Stage 06 closure does not imply that all methodological issues across the complete project have been resolved.
 
 The methodological issue tracker remains active until final system evaluation and coursework submission.
+
+
+
+## Stage 07 — Methodological Resolution Review
+
+**Review date:** 23 December 2026
+
+### Existing Issue Status Review
+
+| Issue ID | Updated status | Stage 07 evidence or remaining action |
+|---|---|---|
+| MI-01 | Resolved | Pandas weekday compatibility corrections completed, including the final verification implementation. |
+| MI-02 | Addressed for selected development model | Planned-departure maturity investigated and training outcome availability verified. Original fixed-gap approach retained for comparison. |
+| MI-03 | Partially addressed | Outcome-dependent eligibility avoided within the selected maturity procedure. Temporal probability differences remain relevant to Stage 08. |
+| MI-04 | Addressed within defined scope | Existing booking coverage restrictions retained during population recovery. Historical boundary limitations remain. |
+| MI-05 | Resolved at preprocessing implementation level | Existing training-derived ADR adjustment procedure retained. |
+| MI-06 | Partially addressed | Alternative revenue proxies retained for later operational sensitivity experiments. |
+| MI-07 | Addressed for Stage 07 | Alternative feature configurations evaluated and selected feature configuration preserved. |
+| MI-08 | Addressed for Stage 07 | Training and evaluation separation implemented, with selected feature and model consistency verified. |
+| MI-09 | Open — Stage 08 | Probability reliability remains to be investigated through calibration and final evaluation. |
+| MI-10 | Partially addressed | Zero-rate reservation treatment retained. Operational cost and capacity implications remain pending. |
+| MI-11 | Open — Stage 09 | Simulated hotel capacity assumptions must be established. |
+| MI-12 | Open — Stages 09 and 11 | Operational cost assumptions and sensitivity experiments remain pending. |
+| MI-13 | Open — Stages 09 and 10 | Future outcomes must remain isolated from optimization decisions. |
+| MI-14 | Open — Stages 09 and 11 | Cancellation dependence and correlated scenario sensitivity remain pending. |
+| MI-15 | Open — Stage 10 | Full-stay accommodation and multi-night capacity feasibility must be implemented. |
+| MI-16 | Open — Stage 11 | Optimization robustness and sensitivity evaluation remain pending. |
+| MI-17 | Ongoing limitation | Historical ADR is not guaranteed to represent the original offered booking price. |
+| MI-18 | Ongoing limitation | Exact booking-entry feature snapshots cannot be independently established. |
+| MI-19 | Ongoing limitation | Historical recorded reservations do not represent all potential booking requests. |
+| MI-20 | Ongoing limitation | Previous exploratory exposure must be acknowledged during final evaluation and reporting. |
+| MI-21 | Partially addressed | Stage 07 audit and model reproduction checks passed. Full system reproducibility remains pending. |
+| MI-22 | Ongoing scope limitation | The selected model remains restricted to the defined operational population. |
+| MI-23 | Ongoing limitation | Estimated booking and planned departure dates remain reconstructed historical attributes. |
+| MI-24 | Open — Stages 09 and 10 | Booking-time cancellation probabilities must not automatically be treated as remaining cancellation probabilities for active reservations. |
+
+### Additional Stage 07 Methodological Issues
+
+| Issue ID | Issue | Required action | Status |
+|---|---|---|---|
+| MI-25 | Weak cancellation recall at the conventional classification threshold | Investigate threshold sensitivity and prioritize probability-oriented evaluation for optimization. | Investigated |
+| MI-26 | Temporal predictor distribution shift | Evaluate chronological robustness and document distribution differences. | Investigated; ongoing limitation |
+| MI-27 | Fold 4 probability underestimation | Preserve the fold, document performance limitations and investigate calibration reliability. | Ongoing limitation |
+| MI-28 | Excessive conservative training population exclusion | Investigate planned-departure maturity without selecting records using actual cancellation outcomes. | Addressed for selected development model |
+| MI-29 | Saved model reproducibility uncertainty | Reload shortlisted artifacts and reproduce saved validation predictions. | Resolved |
+| MI-30 | Incomplete temporal robustness output inventory | Correct file discovery conditions and rerun the audit. | Resolved |
+| MI-31 | Moderate predictive discrimination | Avoid overstating model performance and evaluate downstream optimization sensitivity. | Ongoing limitation |
+| MI-32 | Calibration population cancellation-rate differences | Use an appropriate calibration selection procedure and avoid reserved test-driven decisions. | Open — Stage 08 |
+
+### Stage 07 Verification Evidence
+
+- Original development training population: 12,594.
+- Recovered development training population: 14,803.
+- Additional reservations: 2,209.
+- Relative training population increase: 17.54%.
+- Final methodological audit: 25 passing checks.
+- Final model verification: 397 passing checks.
+- Failed final verification checks: 0.
+- Saved model artifacts successfully replayed: 3.
+- Maximum Random Forest prediction reproduction difference: 2.22 × 10⁻¹⁶.
+- No calibration or reserved test evaluation performed during final verification.
+
+### Remaining Priority Requirements
+
+#### Stage 08 — Probability Calibration
+
+- Investigate probability reliability.
+- Compare uncalibrated, sigmoid-calibrated and isotonic-calibrated probabilities.
+- Preserve chronological evaluation integrity.
+- Finalize calibration decisions before reserved test evaluation.
+- Document temporal and subgroup performance limitations.
+
+#### Stage 09 — Hotel Environment and Scenario Simulation
+
+- Establish transparent capacity and operational cost assumptions.
+- Define the timing and interpretation of cancellation probabilities.
+- Prevent future outcomes from entering operational decisions.
+- Generate reproducible uncertain demand scenarios.
+- Investigate cancellation dependence assumptions.
+
+#### Stage 10 — Genetic Algorithm
+
+- Implement chromosome representation.
+- Define risk-aware fitness.
+- Enforce multi-period accommodation feasibility.
+- Protect existing confirmed reservations.
+- Verify operational constraints.
+
+#### Stage 11 — Optimization Evaluation
+
+- Compare against appropriate baseline strategies.
+- Evaluate uncertainty and cost sensitivity.
+- Investigate model probability error effects.
+- Evaluate optimization robustness across independent scenarios and random seeds.
+
+#### Stages 12 and 13 — Integration and Reporting
+
+- Complete end-to-end reproducibility testing.
+- Preserve required configurations and model artifacts.
+- Document all unresolved dataset and methodological limitations.
+- Avoid unsupported claims of real-world profitability or universal model generalization.
+
+### Stage 07 Closure Decision
+
+No blocking implementation inconsistency was identified by the completed Stage 07 verification procedure.
+
+The provisional Random Forest development configuration is retained for Stage 08.
+
+Further model training is not currently required.
+
+Remaining probability reliability and operational modelling issues will be addressed during their designated implementation stages.

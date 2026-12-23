@@ -1,0 +1,19 @@
+candidate,probability_bin,records,mean_predicted_probability,observed_cancellation_rate
+fixed_gap__global_prior,"(0.2, 0.3]",1823,0.2583770049229792,0.2890839275918815
+planned_departure__hist_gradient_boosting__alpha_0.75,"(0.1, 0.2]",505,0.1549680477252152,0.12673267326732673
+planned_departure__hist_gradient_boosting__alpha_0.75,"(0.2, 0.3]",369,0.24840316296034023,0.26558265582655827
+planned_departure__hist_gradient_boosting__alpha_0.75,"(0.3, 0.4]",698,0.34843901082936096,0.3553008595988539
+planned_departure__hist_gradient_boosting__alpha_0.75,"(0.4, 0.5]",198,0.43053273145277865,0.3787878787878788
+planned_departure__hist_gradient_boosting__alpha_0.75,"(0.5, 0.6]",14,0.5642561846252413,0.21428571428571427
+planned_departure__hist_gradient_boosting__alpha_0.75,"(0.6, 0.7]",39,0.6447147741158513,1.0
+planned_departure__logistic_regression__alpha_0.50,"(0.1, 0.2]",189,0.18050180205068758,0.07936507936507936
+planned_departure__logistic_regression__alpha_0.50,"(0.2, 0.3]",773,0.2577429069533782,0.24708926261319533
+planned_departure__logistic_regression__alpha_0.50,"(0.3, 0.4]",856,0.32987340523316167,0.3691588785046729
+planned_departure__logistic_regression__alpha_0.50,"(0.4, 0.5]",5,0.40497440080391883,1.0
+planned_departure__random_forest__alpha_1.00,"(-0.001, 0.1]",53,0.09258731074651762,0.09433962264150944
+planned_departure__random_forest__alpha_1.00,"(0.1, 0.2]",463,0.14236566315478308,0.11447084233261338
+planned_departure__random_forest__alpha_1.00,"(0.2, 0.3]",358,0.2498458893779534,0.29608938547486036
+planned_departure__random_forest__alpha_1.00,"(0.3, 0.4]",647,0.3521026786838794,0.3601236476043277
+planned_departure__random_forest__alpha_1.00,"(0.4, 0.5]",273,0.4230328532058962,0.3992673992673993
+planned_departure__random_forest__alpha_1.00,"(0.5, 0.6]",27,0.5406397565667383,0.7777777777777778
+planned_departure__random_forest__alpha_1.00,"(0.6, 0.7]",2,0.639378954650495,0.0

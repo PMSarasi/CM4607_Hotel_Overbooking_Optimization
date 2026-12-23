@@ -232,6 +232,12 @@ models/*
 *.pkl
 *.joblib
 
+
+# Preserve machine learning configuration files
+!models/
+!models/**/
+!models/**/*.json
+
 # Python virtual environment
 .venv/
 

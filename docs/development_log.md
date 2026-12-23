@@ -268,3 +268,99 @@ A broader planned-departure maturity approach is retained as a descriptive sensi
 Stage 07 – Machine Learning Implementation.
 
 Implement and compare suitable cancellation prediction models using the finalized chronological datasets and feature configurations.
+
+
+
+## 23 December 2026 — Stage 07: Machine Learning Development
+
+### Objective
+
+Develop and verify a machine learning component for estimating reservation cancellation probabilities to support risk-aware hotel overbooking optimization.
+
+### Development Activities
+
+- Verified Python 3.11.5 and all 12 required library imports.
+- Confirmed that the Python environment contained no broken requirements.
+- Implemented initial machine learning training and feature configuration comparisons.
+- Evaluated classification and probability-oriented performance metrics.
+- Reproduced all 14 initial validation metric sets.
+- Investigated threshold sensitivity, probability reliability and temporal feature drift.
+- Established five feasible chronological development folds.
+- Conducted hyperparameter tuning and development model selection.
+- Evaluated alternative probability shrinkage configurations.
+- Investigated planned-departure maturity as an alternative to the original fixed-gap training rule.
+- Retained the original fixed-gap approach for experimental comparison.
+- Conducted final methodological auditing and saved model verification.
+
+### Main Experimental Findings
+
+The initial model diagnostics revealed weak cancellation recall at the conventional classification threshold and substantial temporal differences in selected predictors.
+
+The planned-departure maturity approach increased the final development training population from 12,594 to 14,803 reservations, representing a 17.54% increase.
+
+The temporal robustness experiment evaluated 28 candidate configurations across five chronological folds and a separate validation population.
+
+Random Forest was retained as the provisional primary model under the chronological selection procedure.
+
+### Selected Model Results
+
+- Model: Random Forest
+- Training maturity: Planned departure
+- Training reservations: 14,803
+- Input predictors: 16
+- Number of trees: 300
+- Maximum depth: 8
+- Minimum samples per leaf: 20
+- Maximum features: Square root
+- Random seed: 42
+- Shrinkage alpha: 1.00
+- Chronological Brier score: 0.190713
+- Separate validation Brier score: 0.191550
+- Separate validation ROC-AUC: 0.660504
+- Relative chronological Brier improvement over selected historical baseline: Approximately 5.89%
+
+### Issues Identified and Actions Taken
+
+1. Initial cancellation recall was weak at a threshold of 0.50. Threshold sensitivity was investigated, and probability-oriented evaluation was prioritized.
+2. Temporal predictor distribution differences were identified. Chronological robustness experiments were conducted.
+3. The conservative fixed-gap maturity rule excluded potentially usable training observations. A planned-departure alternative was implemented and verified.
+4. Fold 4 demonstrated probability underestimation and weaker performance than the historical baseline. This limitation was retained and documented.
+5. The final audit output inventory omitted robustness files. The discovery condition was corrected.
+6. Saved model reproducibility was verified through artifact loading and validation prediction reproduction.
+7. A pandas weekday property deprecation warning was corrected using `Series.dt.day_of_week`.
+
+### Final Verification
+
+- Final methodological audit: 25 of 25 checks passed.
+- Final model verification: 397 of 397 checks passed.
+- Failed verification checks: 0.
+- Shortlisted model artifacts successfully replayed: 3.
+- Maximum Random Forest prediction replay difference: 2.22 × 10⁻¹⁶.
+- Examined input files remained unchanged.
+- No calibration or reserved test evaluation was performed during final verification.
+
+### Implementation Files
+
+- `src/ml_training.py`
+- `src/ml_diagnostics.py`
+- `src/ml_hyperparameter_tuning.py`
+- `src/ml_model_selection.py`
+- `src/ml_temporal_robustness.py`
+- `src/ml_final_audit.py`
+- `src/ml_final_verification.py`
+
+### Documentation
+
+Detailed experimental findings, methodological decisions, verification evidence and remaining limitations are documented in `docs/ml_training_findings.md`.
+
+### Stage Status
+
+Technical implementation and verification completed.
+
+The selected development model is frozen for the next stage.
+
+Probability reliability, final evaluation and operational probability integration remain pending.
+
+### Next Stage
+
+Stage 08 — Probability Calibration and Final Model Evaluation.

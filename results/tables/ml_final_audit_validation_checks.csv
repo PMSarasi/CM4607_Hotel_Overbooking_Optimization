@@ -1,0 +1,26 @@
+check,status,details
+Unique reservation identifiers,PASS,75770
+Binary cancellation target,PASS,
+Outcome not before booking,PASS,
+Outcome not after reconstructed departure,PASS,
+Fixed-gap training count,PASS,12594
+Recovered training count,PASS,14803
+Original training is retained,PASS,
+Recovered outcomes available before validation,PASS,
+Recovered planned departures before validation,PASS,
+train feature file exists,PASS,
+train target file exists,PASS,
+train feature-target alignment by length,PASS,"X=12594, y=12594"
+train forbidden features absent,PASS,[]
+train missing predictors,PASS,0
+train finite numerical predictors,PASS,
+validation feature file exists,PASS,
+validation target file exists,PASS,
+validation feature-target alignment by length,PASS,"X=1823, y=1823"
+validation forbidden features absent,PASS,[]
+validation missing predictors,PASS,0
+validation finite numerical predictors,PASS,
+Training-validation feature consistency,PASS,
+Model artifacts available,PASS,27
+Model artifacts are non-empty,PASS,
+Source dataset unchanged,PASS,
