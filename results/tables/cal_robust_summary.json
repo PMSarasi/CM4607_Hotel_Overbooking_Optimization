@@ -1,0 +1,19 @@
+{
+  "stage": "08D.1",
+  "selected_method": "sigmoid",
+  "records": 4564,
+  "bootstrap_repetitions": 5000,
+  "seed": 42,
+  "model_refitted": false,
+  "calibrator_refitted": false,
+  "test_used_for_selection": false,
+  "limitations": [
+    "Diagnostic analysis only; no threshold selection.",
+    "Undefined precision is NaN (blank CSV) in metric and subgroup exports; replay and threshold diagnostics use zero when no positives are predicted.",
+    "Raw and sigmoid ranking curves may overlap; the PR reference is observed positive prevalence.",
+    "Wilson intervals assume independent observations.",
+    "Calendar block bootstrap is a sensitivity analysis; few blocks and residual dependence limit inference.",
+    "July is partial; sparse groups are uncertain.",
+    "Historical feature snapshots and prior exploratory test exposure remain limitations."
+  ]
+}

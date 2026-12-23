@@ -1,0 +1,5 @@
+method,parameter,value
+raw,transformation,identity
+sigmoid,coefficient,5.570987832487344
+sigmoid,intercept,-2.5682829952997754
+isotonic,number_of_thresholds,30

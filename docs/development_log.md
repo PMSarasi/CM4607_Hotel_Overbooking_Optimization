@@ -364,3 +364,72 @@ Probability reliability, final evaluation and operational probability integratio
 ### Next Stage
 
 Stage 08 — Probability Calibration and Final Model Evaluation.
+
+
+
+---
+
+## Stage 08 — Probability Calibration, Evaluation and Optimizer Export
+
+**Date:** 23 December 2026
+**Status:** Completed
+
+### Development activities
+
+- Verified frozen Random Forest artifacts and calibration inputs.
+- Implemented and compared raw, sigmoid and isotonic probability approaches.
+- Selected sigmoid calibration using the separate calibration population.
+- Preserved the frozen method before reserved test evaluation.
+- Evaluated probability accuracy, discrimination, classification performance and temporal bias.
+- Conducted paired reservation-level and calendar block bootstrap analyses.
+- Investigated reliability, subgroup performance, threshold sensitivity and calibration extrapolation.
+- Corrected diagnostic visualizations and documented undefined precision handling.
+- Reproduced frozen model and calibrator predictions.
+- Exported outcome-free operational reservation inputs for optimization.
+
+### Implemented modules
+
+- `src/probability_calibration.py`
+- `src/calibration_robustness.py`
+- `src/probability_export.py`
+
+### Key results
+
+| Measure | Result |
+|---|---:|
+| Selected model | Random Forest + Sigmoid |
+| Selected predictors | 16 |
+| Reserved test reservations | 4,564 |
+| Brier score | 0.181754 |
+| Log loss | 0.541552 |
+| ROC-AUC | 0.692982 |
+| Average precision | 0.418053 |
+| Brier improvement over historical prior | 8.96% |
+| Mean cancellation probability | 28.0196% |
+| Mean show probability | 71.9804% |
+| Calibration extrapolation records | 3 |
+| Robustness validation checks passed | 62/62 |
+| Final export validation checks passed | 111/111 |
+| Final export protected inputs unchanged | 13/13 |
+
+### Methodological decisions
+
+The frozen sigmoid method was retained despite the raw model achieving marginally lower reserved test probability loss.
+
+Continuous probabilities will be used instead of binary classification decisions.
+
+Fixed training-derived room rates were selected for primary simulated revenue calculations.
+
+Actual cancellation outcomes and reservation-specific historical ADR values were excluded from optimizer inputs.
+
+### Remaining considerations
+
+Temporal probability drift, correlated cancellations, unknown hotel capacities and costs, sparse subgroup observations, unconditional probability interpretation and historical snapshot limitations will be addressed through subsequent simulation, sensitivity analysis and critical evaluation.
+
+### Completion outcome
+
+The machine learning component is frozen. The optimizer-ready dataset contains 4,564 reservations and 18 operational columns.
+
+Detailed findings are documented in `docs/probability_calibration_findings.md`.
+
+**Next stage:** Stage 09 — Hotel Environment and Monte Carlo Simulation.

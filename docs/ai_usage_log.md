@@ -247,3 +247,49 @@ AI assistance supported the iterative development and verification of the provis
 The selected model is retained for Stage 08 probability calibration and final evaluation.
 
 The student remains responsible for understanding, validating and explaining the submitted implementation and its methodological decisions.
+
+
+---
+
+## AI Assistance — Stage 08
+
+**Date:** 23 December 2026
+**AI tool:** OpenAI ChatGPT
+**Development stage:** Probability calibration, evaluation and optimizer export
+
+### Purpose of AI assistance
+
+AI assistance was used to support the design, implementation, debugging, interpretation and documentation of the probability calibration and evaluation component.
+
+### Activities supported
+
+- Designing chronological calibration fitting and method-selection procedures.
+- Generating and refining Python implementation code.
+- Supporting sigmoid and isotonic calibration comparisons.
+- Identifying potential test-driven selection and outcome leakage risks.
+- Designing probability evaluation metrics and reliability analysis.
+- Implementing paired and calendar block bootstrap diagnostics.
+- Interpreting temporal and subgroup probability differences.
+- Identifying and correcting misleading precision-recall visualization.
+- Supporting artifact integrity and prediction replay verification.
+- Designing an explicit optimizer input column allowlist.
+- Recommending training-derived simulated room rates.
+- Preparing development documentation and methodological limitation summaries.
+
+### Student execution and verification
+
+The implementation was executed locally within the project Python environment. Generated terminal outputs, validation tables, figures and configuration files were inspected during development.
+
+Identified implementation issues were corrected and the affected scripts were rerun.
+
+The final robustness analysis reported 62 successful validation checks, while the final optimizer export reported 111 successful validation checks.
+
+### Academic and methodological considerations
+
+AI-generated suggestions and code require student review, understanding and verification. AI assistance does not replace empirical execution or critical interpretation of the results.
+
+The selected calibration method was preserved after test evaluation to avoid test-driven selection.
+
+Simulation assumptions, probability interpretation and remaining methodological limitations were documented explicitly.
+
+The student remains responsible for the submitted implementation, interpretation of results and explanation of technical decisions during the coursework demonstration and viva.

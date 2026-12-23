@@ -1,0 +1,63 @@
+check,status
+Frozen sigmoid selection,PASS
+No test-driven selection reported,PASS
+Frozen configuration hash,PASS
+planned_departure__random_forest__alpha_1.00.joblib frozen hash,PASS
+selected_calibrator.joblib frozen hash,PASS
+Expected methods,PASS
+Test only,PASS
+Unique reservation-method pairs,PASS
+Binary labels,PASS
+Finite bounded probabilities,PASS
+Complementary probabilities,PASS
+Identical reservation sets,PASS
+Consistent reservation attributes,PASS
+Development/test disjoint,PASS
+No missing diagnostic inputs,PASS
+Fixed threshold predictions,PASS
+Expected test population,PASS
+Raw score identity,PASS
+Historical prior identity,PASS
+historical_prior brier_score replay,PASS
+historical_prior log_loss replay,PASS
+historical_prior roc_auc replay,PASS
+historical_prior average_precision replay,PASS
+historical_prior accuracy replay,PASS
+historical_prior recall replay,PASS
+historical_prior f1_score replay,PASS
+historical_prior precision replay,PASS
+historical_prior equal_width bin coverage,PASS
+historical_prior equal_frequency bin coverage,PASS
+raw brier_score replay,PASS
+raw log_loss replay,PASS
+raw roc_auc replay,PASS
+raw average_precision replay,PASS
+raw accuracy replay,PASS
+raw recall replay,PASS
+raw f1_score replay,PASS
+raw precision replay,PASS
+raw equal_width bin coverage,PASS
+raw equal_frequency bin coverage,PASS
+sigmoid brier_score replay,PASS
+sigmoid log_loss replay,PASS
+sigmoid roc_auc replay,PASS
+sigmoid average_precision replay,PASS
+sigmoid accuracy replay,PASS
+sigmoid recall replay,PASS
+sigmoid f1_score replay,PASS
+sigmoid precision replay,PASS
+sigmoid equal_width bin coverage,PASS
+sigmoid equal_frequency bin coverage,PASS
+booking_month coverage,PASS
+reserved_room_type coverage,PASS
+lead_group coverage,PASS
+stay_group coverage,PASS
+Fitting population count,PASS
+Unchanged: cal_test_predictions.csv,PASS
+Unchanged: cal_test_metrics.csv,PASS
+Unchanged: cal_method_predictions.csv,PASS
+Unchanged: cal_test_evaluation_summary.json,PASS
+Unchanged: cal_test_input_integrity.csv,PASS
+Unchanged: selected_calibration_config.json,PASS
+Unchanged: planned_departure__random_forest__alpha_1.00.joblib,PASS
+Unchanged: selected_calibrator.joblib,PASS

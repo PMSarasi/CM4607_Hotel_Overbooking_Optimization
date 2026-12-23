@@ -525,3 +525,64 @@ The provisional Random Forest development configuration is retained for Stage 08
 Further model training is not currently required.
 
 Remaining probability reliability and operational modelling issues will be addressed during their designated implementation stages.
+
+
+
+---
+
+## Stage 08 — Methodological Issue Review
+
+**Review date:** 23 December 2026
+
+### Existing issue updates
+
+| Issue ID | Updated status | Stage 08 outcome / remaining action |
+|---|---|---|
+| MI03 | Partially addressed | Temporal probability differences investigated. Operational probability stress testing remains necessary. |
+| MI06 | Partially addressed | Fixed positive training ADR medians selected for primary simulated revenue. Economic sensitivity remains necessary. |
+| MI08 | Resolved for selected ML component | Frozen model pipeline and feature configuration successfully loaded and replayed. |
+| MI09 | Addressed for implementation | Probability calibration, evaluation and export completed. Operational uncertainty remains relevant. |
+| MI10 | Partially addressed | Fixed simulated room rates avoid reservation-specific historical price dependence. Complimentary booking economics remain a limitation. |
+| MI13 | Addressed for export | Explicit operational allowlist excludes actual cancellation outcomes. Subsequent simulation and GA modules must preserve outcome isolation. |
+| MI17 | Partially addressed | Historical reservation-specific ADR excluded from primary optimizer inputs. Simulated revenue assumptions require sensitivity analysis. |
+| MI18 | Ongoing limitation | Historical feature snapshots may differ from original booking-time information. |
+| MI20 | Ongoing limitation | Earlier exploratory exposure to test-related information remains acknowledged. |
+| MI21 | Partially addressed | Stage 08D.1 passed 62 checks and Stage 08E passed 111 checks. End-to-end integration testing remains necessary. |
+| MI24 | Open | Unconditional booking-time probabilities must not be treated as conditional cancellation probabilities for active bookings. |
+| MI25 | Addressed for decision interface | Continuous probabilities exported instead of binary classification predictions. Probability prediction limitations remain. |
+| MI26 | Partially addressed | Temporal probability drift investigated. Stress testing required in Stages 09 and 11. |
+| MI29 | Resolved for Stage 08 | Frozen model and calibrator predictions reproduced within numerical tolerance. |
+| MI31 | Ongoing limitation | Moderate discrimination acknowledged. Operational usefulness must be established through optimization experiments. |
+| MI32 | Partially addressed | Calibration population drift documented. Frozen method retained and probability sensitivity planned. |
+
+### Stage 08-specific diagnostic issues
+
+| Reference | Issue | Status | Action |
+|---|---|---|---|
+| CR01 | Misleading precision-recall baseline | Corrected | Horizontal prevalence reference introduced. |
+| CR02 | Overlapping ranking curves | Addressed | Plot styles and metric legends refined. |
+| CR03 | Partial July observations | Addressed | Monthly counts and partial-month interpretation documented. |
+| CR04 | Undefined precision | Addressed | NaN and zero-division conventions documented. |
+| CR05 | Low recall at threshold 0.5 | Addressed for optimizer interface | Continuous probabilities exported. |
+| CR06 | Sigmoid marginally worse than raw RF on test | Addressed methodologically | Frozen selection preserved. Raw probabilities retained for sensitivity analysis. |
+| CR07 | Calibration extrapolation | Addressed for export | Three extrapolation records flagged without retrospective adjustment. |
+| CR08 | Direct outcome leakage | Addressed for export | Explicit outcome-free column allowlist verified. |
+| CR09 | Short-lead cancellation overestimation | Open | Evaluate adverse show-up scenarios in Stages 09 and 11. |
+| CR10 | Temporal probability drift | Open for operational evaluation | Evaluate alternative probability scenarios. |
+| CR11 | Sparse reliability and stay-length groups | Ongoing limitation | Avoid strong subgroup conclusions and evaluate uncertainty. |
+| CR12 | Small room F population | Open for operational evaluation | Investigate room-specific risk and sensitivity. |
+| CR13 | Multi-night capacity and economic sensitivity | Open | Address during Stages 10 and 11. |
+| CR14 | Limited calendar bootstrap blocks | Documented limitation | Avoid overstating statistical conclusions. |
+| CR15 | Historical feature snapshot limitations | Ongoing limitation | Preserve transparent interpretation in the final report. |
+
+### Stage 09 priorities
+
+- Establish transparent simulated room capacities.
+- Define booking decision timing and candidate selection rules.
+- Prevent misuse of unconditional probabilities for already-active bookings.
+- Define operating and relocation cost assumptions.
+- Implement independent and correlated cancellation scenarios.
+- Preserve outcome-free operational inputs.
+- Establish reproducible scenario generation for fair optimization comparisons.
+
+**Review conclusion:** No additional Stage 08 model training or calibration experiments are required. Remaining operational issues will be addressed in subsequent stages.

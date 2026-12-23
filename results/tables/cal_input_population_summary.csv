@@ -1,0 +1,3 @@
+partition,records,cancelled,cancellation_rate,booking_start,booking_end,latest_outcome
+validation,1823,527,0.2890839275918815,2016-07-01,2016-08-18,2016-10-21
+calibration,2254,889,0.3944099378881988,2016-11-01,2016-12-16,2017-02-16
