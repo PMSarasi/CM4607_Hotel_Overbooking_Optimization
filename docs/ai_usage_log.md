@@ -364,3 +364,21 @@ Optimization-stage results are distinguished from independent evaluation results
 AI assistance does not establish global optimality, real-world profitability or a guaranteed assessment grade.
 
 The student remains responsible for understanding, verifying and explaining the submitted implementation and methodological decisions.
+## Stage 01 - Project Setup Finalization
+
+AI assistance was used to review and refine the central
+configuration, preliminary entry point, Git exclusion
+rules and package documentation.
+
+AI assistance also supported the preparation of dependency
+verification commands and project setup validation.
+
+The generated changes were reviewed and executed in the
+local development environment.
+
+All 12 project setup checks and 16 dependency checks
+passed. No dependency conflicts were reported.
+
+Existing experimental datasets, trained models and
+optimization configurations were not intentionally changed.
+

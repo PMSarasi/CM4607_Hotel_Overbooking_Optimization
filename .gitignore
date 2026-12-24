@@ -223,17 +223,20 @@ __marimo__/
 .streamlit/secrets.toml
 
 
-# Coursework datasets
+# ============================================================
+# COURSEWORK-SPECIFIC EXCLUSIONS
+# ============================================================
+
+# Raw and generated datasets
 data/raw/*
 data/processed/*
 
-# Trained machine learning models
-models/*
+# Trained machine learning artifacts
+models/**/*
 *.pkl
 *.joblib
 
-
-# Preserve machine learning configuration files
+# Preserve model configuration and metadata
 !models/
 !models/**/
 !models/**/*.json
@@ -247,9 +250,17 @@ models/*
 __pycache__/
 .pytest_cache/
 
-# Environment variables
+# Environment variables and credentials
 .env
+.env.*
 
 # Temporary files
 *.tmp
 *.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Generated submission archives
+/CM4607_Software.zip

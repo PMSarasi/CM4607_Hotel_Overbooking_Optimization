@@ -1,3 +1,34 @@
+
+## Stage 01 — Project Setup and Environment Configuration
+
+### Objective
+
+Establish a structured, reproducible and maintainable development environment for the risk-aware multi-period hotel overbooking optimization system.
+
+### Implementation
+
+- Established a modular project directory structure.
+- Configured the Python virtual environment and pinned package dependencies.
+- Centralized project metadata, directory paths and the default random seed.
+- Configured Git exclusions for datasets, serialized models, temporary files and environment-specific artifacts.
+- Preserved model configuration files and experimental evidence under version control.
+- Documented the source package responsibilities.
+- Implemented a preliminary project setup verification entry point.
+
+### Methodological Justification
+
+The modular project structure separates data preparation, machine learning, simulation, optimization and evaluation responsibilities. Relative project paths improve portability, while dependency versioning and explicit random seeds support experimental reproducibility.
+
+### Validation
+
+Project directory availability, raw dataset availability, Python syntax, dependency consistency and Git exclusion rules were verified before finalizing the setup.
+
+### Remaining Integration
+
+The complete application entry point, integrated execution workflow and final deployment verification will be implemented during Stage 12.
+
+
+
 ## 22 December 2026 — Initial Dataset Audit
 
 - Completed GitHub and VS Code project setup.
