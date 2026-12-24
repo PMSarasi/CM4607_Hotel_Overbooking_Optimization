@@ -471,3 +471,57 @@ Detailed findings are documented in `docs/probability_calibration_findings.md`.
 Stage 09 implementation and local integrated validation completed successfully.
 
 Next stage: full-stay accommodation, fitness function and Genetic Algorithm implementation.
+
+
+
+## Stage 10 — Genetic Algorithm Implementation
+
+**Date:** 24 December 2026
+
+**Status:** Completed
+
+### Development Activities
+
+- Implemented the risk-aware multi-period reservation acceptance problem.
+- Developed and validated the full-stay allocation mechanism.
+- Implemented financial objective calculations and feasibility-first lexicographic fitness.
+- Developed a DEAP-based binary Genetic Algorithm using tournament selection, two-point crossover, bit-flip mutation and elitism.
+- Implemented fitness caching to reduce redundant scenario evaluations.
+- Conducted nine experiments across three capacity-pressure environments and three random seeds.
+- Analysed financial performance, relocation risk, operational performance, convergence and computational efficiency.
+- Selected the best feasible chromosome for each capacity environment.
+- Completed integrated solution replay and deterministic reproducibility testing.
+- Exported and verified three consolidated optimization artifacts.
+
+### Key Results
+
+- All nine final solutions satisfied the empirical 5% relocation risk constraint on the optimization scenarios.
+- Moderate-pressure contribution improved by 9.45% relative to the conservative reference.
+- High-pressure contribution improved by 5.71% relative to the conservative reference.
+- Low-pressure accept-all remained optimal under the specified assumptions.
+- All 621 recorded validation checks passed.
+- All ten deterministic reproducibility checks passed.
+- All six protected Stage 09 artifacts remained unchanged.
+- Reserved evaluation scenarios were not used for optimization or solution selection.
+
+### Main Implementation
+
+`notebooks/stage10_genetic_algorithm.ipynb`
+
+### Generated Artifacts
+
+- `results/optimization/ga_run_summary.csv`
+- `results/optimization/ga_convergence.csv`
+- `results/optimization/ga_selected_solutions.json`
+
+### Documentation
+
+`docs/genetic_algorithm_findings.md`
+
+### Identified Limitations
+
+Declining population diversity, limited random seeds, finite optimization scenario sampling, simulated operational assumptions and the absence of independent evaluation remain important limitations.
+
+### Next Stage
+
+Stage 11 — Independent System Evaluation, Baseline Comparison and Robustness Analysis.

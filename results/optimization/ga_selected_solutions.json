@@ -1,0 +1,2618 @@
+{
+  "stage": "10",
+  "status": "genetic_algorithm_optimization_complete",
+  "algorithm": "DEAP binary Genetic Algorithm",
+  "primary_instance": "moderate",
+  "candidate_count": 100,
+  "chromosome_length": 100,
+  "candidate_record_order": [
+    "HB_065382",
+    "HB_108793",
+    "HB_108858",
+    "HB_065390",
+    "HB_080952",
+    "HB_105033",
+    "HB_108899",
+    "HB_108913",
+    "HB_108958",
+    "HB_109044",
+    "HB_087045",
+    "HB_108927",
+    "HB_108950",
+    "HB_108951",
+    "HB_109091",
+    "HB_109193",
+    "HB_065509",
+    "HB_085239",
+    "HB_109020",
+    "HB_109033",
+    "HB_109040",
+    "HB_109048",
+    "HB_109148",
+    "HB_109155",
+    "HB_109167",
+    "HB_065524",
+    "HB_065537",
+    "HB_065543",
+    "HB_065566",
+    "HB_081492",
+    "HB_109041",
+    "HB_109093",
+    "HB_109100",
+    "HB_109127",
+    "HB_109147",
+    "HB_109154",
+    "HB_109156",
+    "HB_109171",
+    "HB_109192",
+    "HB_109350",
+    "HB_065723",
+    "HB_109118",
+    "HB_109128",
+    "HB_109164",
+    "HB_109263",
+    "HB_109310",
+    "HB_109349",
+    "HB_109372",
+    "HB_065724",
+    "HB_065726",
+    "HB_065730",
+    "HB_065739",
+    "HB_109287",
+    "HB_109316",
+    "HB_109318",
+    "HB_109319",
+    "HB_109371",
+    "HB_100829",
+    "HB_109431",
+    "HB_109504",
+    "HB_065883",
+    "HB_065897",
+    "HB_109334",
+    "HB_109376",
+    "HB_109382",
+    "HB_109404",
+    "HB_109595",
+    "HB_065914",
+    "HB_065923",
+    "HB_109344",
+    "HB_109383",
+    "HB_109384",
+    "HB_109418",
+    "HB_109446",
+    "HB_109447",
+    "HB_109497",
+    "HB_109511",
+    "HB_109513",
+    "HB_109526",
+    "HB_109537",
+    "HB_109673",
+    "HB_065957",
+    "HB_081493",
+    "HB_109471",
+    "HB_109489",
+    "HB_109525",
+    "HB_109615",
+    "HB_109616",
+    "HB_109619",
+    "HB_109629",
+    "HB_109528",
+    "HB_109541",
+    "HB_109622",
+    "HB_109641",
+    "HB_109693",
+    "HB_109658",
+    "HB_109671",
+    "HB_109683",
+    "HB_109684",
+    "HB_109707"
+  ],
+  "room_type_order": [
+    "A",
+    "D",
+    "F"
+  ],
+  "planning_start_date": "2017-04-01",
+  "planning_end_date_exclusive": "2017-04-15",
+  "planning_horizon_days": 14,
+  "search_space_exact": "1267650600228229401496703205376",
+  "currency": "EUR",
+  "ga_configuration": {
+    "population_size": 60,
+    "generations": 60,
+    "tournament_size": 3,
+    "crossover_probability": 0.8,
+    "mutation_probability": 0.3,
+    "gene_mutation_probability": 0.01,
+    "elite_size": 2,
+    "random_seeds": [
+      42,
+      43,
+      44
+    ]
+  },
+  "optimization_scenario_configuration": "independent",
+  "optimization_scenarios": 200,
+  "reserved_evaluation_scenarios": 2000,
+  "evaluation_used_for_optimization": false,
+  "evaluation_used_for_solution_selection": false,
+  "maximum_relocation_probability": 0.05,
+  "operating_cost_ratio": 0.25,
+  "relocation_cost_ratio": 2.0,
+  "fitness_definition": [
+    "maximize_feasibility",
+    "minimize_risk_violation",
+    "maximize_expected_incremental_contribution"
+  ],
+  "selection_rule": "Maximum lexicographic fitness; smaller seed used as deterministic tie-breaker.",
+  "experiment_count": 9,
+  "feasible_experiment_count": 9,
+  "generation_history_records": 549,
+  "combined_ga_runtime_seconds": 45.34846310003195,
+  "selected_solutions": {
+    "low": {
+      "instance": "low",
+      "seed": 42,
+      "chromosome": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "accepted_record_ids": [
+        "HB_065382",
+        "HB_108793",
+        "HB_108858",
+        "HB_065390",
+        "HB_080952",
+        "HB_105033",
+        "HB_108899",
+        "HB_108913",
+        "HB_108958",
+        "HB_109044",
+        "HB_087045",
+        "HB_108927",
+        "HB_108950",
+        "HB_108951",
+        "HB_109091",
+        "HB_109193",
+        "HB_065509",
+        "HB_085239",
+        "HB_109020",
+        "HB_109033",
+        "HB_109040",
+        "HB_109048",
+        "HB_109148",
+        "HB_109155",
+        "HB_109167",
+        "HB_065524",
+        "HB_065537",
+        "HB_065543",
+        "HB_065566",
+        "HB_081492",
+        "HB_109041",
+        "HB_109093",
+        "HB_109100",
+        "HB_109127",
+        "HB_109147",
+        "HB_109154",
+        "HB_109156",
+        "HB_109171",
+        "HB_109192",
+        "HB_109350",
+        "HB_065723",
+        "HB_109118",
+        "HB_109128",
+        "HB_109164",
+        "HB_109263",
+        "HB_109310",
+        "HB_109349",
+        "HB_109372",
+        "HB_065724",
+        "HB_065726",
+        "HB_065730",
+        "HB_065739",
+        "HB_109287",
+        "HB_109316",
+        "HB_109318",
+        "HB_109319",
+        "HB_109371",
+        "HB_100829",
+        "HB_109431",
+        "HB_109504",
+        "HB_065883",
+        "HB_065897",
+        "HB_109334",
+        "HB_109376",
+        "HB_109382",
+        "HB_109404",
+        "HB_109595",
+        "HB_065914",
+        "HB_065923",
+        "HB_109344",
+        "HB_109383",
+        "HB_109384",
+        "HB_109418",
+        "HB_109446",
+        "HB_109447",
+        "HB_109497",
+        "HB_109511",
+        "HB_109513",
+        "HB_109526",
+        "HB_109537",
+        "HB_109673",
+        "HB_065957",
+        "HB_081493",
+        "HB_109471",
+        "HB_109489",
+        "HB_109525",
+        "HB_109615",
+        "HB_109616",
+        "HB_109619",
+        "HB_109629",
+        "HB_109528",
+        "HB_109541",
+        "HB_109622",
+        "HB_109641",
+        "HB_109693",
+        "HB_109658",
+        "HB_109671",
+        "HB_109683",
+        "HB_109684",
+        "HB_109707"
+      ],
+      "rejected_record_ids": [],
+      "fitness": [
+        1.0,
+        -0.0,
+        13379.797125
+      ],
+      "metrics": {
+        "instance": "low",
+        "accepted": 100,
+        "rejected": 0,
+        "mean_showing": 77.67,
+        "mean_cancelled": 22.33,
+        "mean_accommodated": 77.67,
+        "mean_relocated": 0.0,
+        "mean_revenue": 17839.7295,
+        "mean_operating_cost": 4459.932375,
+        "mean_relocation_cost": 0.0,
+        "mean_profit": 13379.797125,
+        "profit_std": 885.8569852437444,
+        "relocation_events": 0,
+        "relocation_probability": 0.0,
+        "mean_candidate_room_nights": 181.935,
+        "mean_occupancy_rate": 0.892283882783883,
+        "feasible": true
+      },
+      "conservative_reference_metrics": {
+        "instance": "low",
+        "accepted": 100,
+        "rejected": 0,
+        "mean_showing": 77.67,
+        "mean_cancelled": 22.33,
+        "mean_accommodated": 77.67,
+        "mean_relocated": 0.0,
+        "mean_revenue": 17839.7295,
+        "mean_operating_cost": 4459.932375,
+        "mean_relocation_cost": 0.0,
+        "mean_profit": 13379.797125,
+        "profit_std": 885.8569852437444,
+        "relocation_events": 0,
+        "relocation_probability": 0.0,
+        "mean_candidate_room_nights": 181.935,
+        "mean_occupancy_rate": 0.892283882783883,
+        "feasible": true
+      },
+      "runtime_seconds": 9.899868899956346,
+      "unique_evaluations": 554,
+      "evaluation_requests": 3094,
+      "cache_hits": 2540,
+      "cache_hit_rate": 0.8209437621202327
+    },
+    "moderate": {
+      "instance": "moderate",
+      "seed": 42,
+      "chromosome": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "accepted_record_ids": [
+        "HB_065382",
+        "HB_108793",
+        "HB_108858",
+        "HB_065390",
+        "HB_080952",
+        "HB_105033",
+        "HB_108899",
+        "HB_108913",
+        "HB_108958",
+        "HB_109044",
+        "HB_087045",
+        "HB_108927",
+        "HB_108950",
+        "HB_108951",
+        "HB_109091",
+        "HB_109193",
+        "HB_065509",
+        "HB_085239",
+        "HB_109020",
+        "HB_109033",
+        "HB_109040",
+        "HB_109048",
+        "HB_109148",
+        "HB_109155",
+        "HB_109167",
+        "HB_065537",
+        "HB_065566",
+        "HB_081492",
+        "HB_109100",
+        "HB_109127",
+        "HB_109147",
+        "HB_109154",
+        "HB_109171",
+        "HB_109192",
+        "HB_109350",
+        "HB_065723",
+        "HB_109128",
+        "HB_109164",
+        "HB_109263",
+        "HB_109310",
+        "HB_109349",
+        "HB_109372",
+        "HB_065724",
+        "HB_065726",
+        "HB_065730",
+        "HB_065739",
+        "HB_109287",
+        "HB_109316",
+        "HB_109318",
+        "HB_109319",
+        "HB_109371",
+        "HB_100829",
+        "HB_109431",
+        "HB_109504",
+        "HB_065883",
+        "HB_065897",
+        "HB_109334",
+        "HB_109376",
+        "HB_109382",
+        "HB_109404",
+        "HB_109595",
+        "HB_065914",
+        "HB_065923",
+        "HB_109344",
+        "HB_109383",
+        "HB_109384",
+        "HB_109418",
+        "HB_109446",
+        "HB_109497",
+        "HB_109511",
+        "HB_109513",
+        "HB_109526",
+        "HB_109537",
+        "HB_109673",
+        "HB_081493",
+        "HB_109471",
+        "HB_109489",
+        "HB_109525",
+        "HB_109615",
+        "HB_109616",
+        "HB_109619",
+        "HB_109629",
+        "HB_109528",
+        "HB_109541",
+        "HB_109622",
+        "HB_109641",
+        "HB_109693",
+        "HB_109658",
+        "HB_109671",
+        "HB_109683",
+        "HB_109684",
+        "HB_109707"
+      ],
+      "rejected_record_ids": [
+        "HB_065524",
+        "HB_065543",
+        "HB_109041",
+        "HB_109093",
+        "HB_109156",
+        "HB_109118",
+        "HB_109447",
+        "HB_065957"
+      ],
+      "fitness": [
+        1.0,
+        -0.0,
+        12676.94325
+      ],
+      "metrics": {
+        "instance": "moderate",
+        "accepted": 92,
+        "rejected": 8,
+        "mean_showing": 71.74,
+        "mean_cancelled": 20.26,
+        "mean_accommodated": 71.705,
+        "mean_relocated": 0.035,
+        "mean_revenue": 16937.991,
+        "mean_operating_cost": 4234.49775,
+        "mean_relocation_cost": 26.55,
+        "mean_profit": 12676.94325,
+        "profit_std": 822.207871904237,
+        "relocation_events": 7,
+        "relocation_probability": 0.035,
+        "mean_candidate_room_nights": 173.32,
+        "mean_occupancy_rate": 0.9404102564102564,
+        "feasible": true
+      },
+      "conservative_reference_metrics": {
+        "instance": "moderate",
+        "accepted": 91,
+        "rejected": 9,
+        "mean_showing": 70.41,
+        "mean_cancelled": 20.59,
+        "mean_accommodated": 70.41,
+        "mean_relocated": 0.0,
+        "mean_revenue": 15443.907,
+        "mean_operating_cost": 3860.97675,
+        "mean_relocation_cost": 0.0,
+        "mean_profit": 11582.930250000001,
+        "profit_std": 822.339838217776,
+        "relocation_events": 0,
+        "relocation_probability": 0.0,
+        "mean_candidate_room_nights": 158.04,
+        "mean_occupancy_rate": 0.9348131868131868,
+        "feasible": true
+      },
+      "runtime_seconds": 8.105370600009337,
+      "unique_evaluations": 752,
+      "evaluation_requests": 3094,
+      "cache_hits": 2342,
+      "cache_hit_rate": 0.7569489334195216
+    },
+    "high": {
+      "instance": "high",
+      "seed": 42,
+      "chromosome": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "accepted_record_ids": [
+        "HB_065382",
+        "HB_108793",
+        "HB_108858",
+        "HB_065390",
+        "HB_080952",
+        "HB_105033",
+        "HB_108899",
+        "HB_108913",
+        "HB_108958",
+        "HB_109044",
+        "HB_087045",
+        "HB_108927",
+        "HB_108950",
+        "HB_108951",
+        "HB_109091",
+        "HB_109193",
+        "HB_065509",
+        "HB_085239",
+        "HB_109020",
+        "HB_109033",
+        "HB_109040",
+        "HB_109048",
+        "HB_109148",
+        "HB_109155",
+        "HB_109167",
+        "HB_065524",
+        "HB_065537",
+        "HB_065543",
+        "HB_065566",
+        "HB_109127",
+        "HB_109171",
+        "HB_109350",
+        "HB_065723",
+        "HB_109118",
+        "HB_109128",
+        "HB_109164",
+        "HB_109310",
+        "HB_065724",
+        "HB_065726",
+        "HB_065730",
+        "HB_065739",
+        "HB_109287",
+        "HB_109316",
+        "HB_109318",
+        "HB_109319",
+        "HB_109371",
+        "HB_100829",
+        "HB_109431",
+        "HB_109504",
+        "HB_065883",
+        "HB_065897",
+        "HB_109334",
+        "HB_109376",
+        "HB_109382",
+        "HB_109404",
+        "HB_109595",
+        "HB_065914",
+        "HB_065923",
+        "HB_109344",
+        "HB_109383",
+        "HB_109384",
+        "HB_109418",
+        "HB_109537",
+        "HB_109673",
+        "HB_065957",
+        "HB_081493",
+        "HB_109471",
+        "HB_109489",
+        "HB_109525",
+        "HB_109615",
+        "HB_109616",
+        "HB_109629",
+        "HB_109528",
+        "HB_109541",
+        "HB_109622",
+        "HB_109641",
+        "HB_109693",
+        "HB_109658",
+        "HB_109671",
+        "HB_109683",
+        "HB_109684",
+        "HB_109707"
+      ],
+      "rejected_record_ids": [
+        "HB_081492",
+        "HB_109041",
+        "HB_109093",
+        "HB_109100",
+        "HB_109147",
+        "HB_109154",
+        "HB_109156",
+        "HB_109192",
+        "HB_109263",
+        "HB_109349",
+        "HB_109372",
+        "HB_109446",
+        "HB_109447",
+        "HB_109497",
+        "HB_109511",
+        "HB_109513",
+        "HB_109526",
+        "HB_109619"
+      ],
+      "fitness": [
+        1.0,
+        -0.0,
+        10729.044
+      ],
+      "metrics": {
+        "instance": "high",
+        "accepted": 82,
+        "rejected": 18,
+        "mean_showing": 63.125,
+        "mean_cancelled": 18.875,
+        "mean_accommodated": 63.07,
+        "mean_relocated": 0.055,
+        "mean_revenue": 14351.412,
+        "mean_operating_cost": 3587.853,
+        "mean_relocation_cost": 34.515,
+        "mean_profit": 10729.044,
+        "profit_std": 848.8006158938085,
+        "relocation_events": 10,
+        "relocation_probability": 0.05,
+        "mean_candidate_room_nights": 146.79,
+        "mean_occupancy_rate": 0.9563333333333333,
+        "feasible": true
+      },
+      "conservative_reference_metrics": {
+        "instance": "high",
+        "accepted": 80,
+        "rejected": 20,
+        "mean_showing": 61.92,
+        "mean_cancelled": 18.08,
+        "mean_accommodated": 61.92,
+        "mean_relocated": 0.0,
+        "mean_revenue": 13532.982,
+        "mean_operating_cost": 3383.2455,
+        "mean_relocation_cost": 0.0,
+        "mean_profit": 10149.7365,
+        "profit_std": 804.1941529934138,
+        "relocation_events": 0,
+        "relocation_probability": 0.0,
+        "mean_candidate_room_nights": 137.79,
+        "mean_occupancy_rate": 0.9530366300366301,
+        "feasible": true
+      },
+      "runtime_seconds": 3.0736498000333086,
+      "unique_evaluations": 678,
+      "evaluation_requests": 3094,
+      "cache_hits": 2416,
+      "cache_hit_rate": 0.7808661926308985
+    }
+  },
+  "cross_seed_summary": [
+    {
+      "instance": "low",
+      "runs": 3,
+      "feasible_runs": 3,
+      "mean_accepted": 100.0,
+      "mean_profit": 13379.797125,
+      "std_profit": 0.0,
+      "min_profit": 13379.797125,
+      "max_profit": 13379.797125,
+      "mean_improvement_pct": 0.0,
+      "mean_relocation_probability": 0.0,
+      "max_relocation_probability": 0.0,
+      "mean_runtime_seconds": 7.134286866678546,
+      "mean_unique_evaluations": 552.0,
+      "mean_cache_hit_rate": 0.8203699655450939,
+      "mean_convergence_generation": 0.0,
+      "mean_final_diversity": 0.13888888888888887,
+      "profit_cv_pct": 0.0,
+      "feasible_run_rate": 1.0
+    },
+    {
+      "instance": "moderate",
+      "runs": 3,
+      "feasible_runs": 3,
+      "mean_accepted": 93.0,
+      "mean_profit": 12398.766875,
+      "std_profit": 241.18501721956844,
+      "min_profit": 12248.118374999998,
+      "max_profit": 12676.94325,
+      "mean_improvement_pct": 7.043438986434353,
+      "mean_relocation_probability": 0.03833333333333334,
+      "max_relocation_probability": 0.04,
+      "mean_runtime_seconds": 5.104484900017269,
+      "mean_unique_evaluations": 713.0,
+      "mean_cache_hit_rate": 0.7680184978696504,
+      "mean_convergence_generation": 31.333333333333332,
+      "mean_final_diversity": 0.15555555555555556,
+      "profit_cv_pct": 1.9452339063320636,
+      "feasible_run_rate": 1.0
+    },
+    {
+      "instance": "high",
+      "runs": 3,
+      "feasible_runs": 3,
+      "mean_accepted": 82.0,
+      "mean_profit": 10685.813375,
+      "std_profit": 51.639143231388594,
+      "min_profit": 10628.632124999998,
+      "max_profit": 10729.044,
+      "mean_improvement_pct": 5.28168268210705,
+      "mean_relocation_probability": 0.035,
+      "max_relocation_probability": 0.05,
+      "mean_runtime_seconds": 2.8773825999815017,
+      "mean_unique_evaluations": 703.0,
+      "mean_cache_hit_rate": 0.7712026903515573,
+      "mean_convergence_generation": 23.666666666666668,
+      "mean_final_diversity": 0.13888888888888887,
+      "profit_cv_pct": 0.48324953299484885,
+      "feasible_run_rate": 1.0
+    }
+  ],
+  "validation": {
+    "allocation_checks_passed": 52,
+    "financial_checks_passed": 79,
+    "ga_component_checks_passed": 39,
+    "preliminary_ga_checks_passed": 16,
+    "final_integrated_checks_passed": 382,
+    "reproducibility_checks_passed": 10,
+    "validation_checks_failed": 0,
+    "maximum_solution_replay_difference": 0.0,
+    "deterministic_reproduction_passed": true,
+    "protected_artifacts_unchanged": true,
+    "final_integrated_checks": [
+      {
+        "check": "Nine optimization experiments available",
+        "status": "PASS"
+      },
+      {
+        "check": "Nine consolidated result records available",
+        "status": "PASS"
+      },
+      {
+        "check": "Complete generation history available",
+        "status": "PASS"
+      },
+      {
+        "check": "All expected instance-seed combinations available",
+        "status": "PASS"
+      },
+      {
+        "check": "Optimization scenario dimensions preserved",
+        "status": "PASS"
+      },
+      {
+        "check": "Candidate ordering preserved",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: chromosome length",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: binary chromosome",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: accepted count",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: acceptance and rejection balance",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: replay accepted",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: replay rejected",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: replay mean_showing",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: replay mean_cancelled",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: replay mean_accommodated",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: replay mean_relocated",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: replay mean_revenue",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: replay mean_operating_cost",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: replay mean_relocation_cost",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: replay mean_profit",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: replay profit_std",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: replay relocation_events",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: replay relocation_probability",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: replay mean_candidate_room_nights",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: replay mean_occupancy_rate",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: financial objective consistency",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: non-negative operating costs",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: non-negative relocation costs",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: showing and cancellation balance",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: accommodation and relocation balance",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: physical occupancy bounds",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: relocation event probability",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: empirical risk constraint",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: feasibility replay",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: fitness consistency",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: complete generation sequence",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: feasible best solution maintained",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: non-decreasing best contribution",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: final history contribution",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: final history relocation probability",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: population diversity bounds",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: population feasibility bounds",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: cache accounting",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: cache hit rate",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: cumulative evaluation counts",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 42: conservative reference improvement",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: chromosome length",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: binary chromosome",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: accepted count",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: acceptance and rejection balance",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: replay accepted",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: replay rejected",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: replay mean_showing",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: replay mean_cancelled",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: replay mean_accommodated",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: replay mean_relocated",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: replay mean_revenue",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: replay mean_operating_cost",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: replay mean_relocation_cost",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: replay mean_profit",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: replay profit_std",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: replay relocation_events",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: replay relocation_probability",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: replay mean_candidate_room_nights",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: replay mean_occupancy_rate",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: financial objective consistency",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: non-negative operating costs",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: non-negative relocation costs",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: showing and cancellation balance",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: accommodation and relocation balance",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: physical occupancy bounds",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: relocation event probability",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: empirical risk constraint",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: feasibility replay",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: fitness consistency",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: complete generation sequence",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: feasible best solution maintained",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: non-decreasing best contribution",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: final history contribution",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: final history relocation probability",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: population diversity bounds",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: population feasibility bounds",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: cache accounting",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: cache hit rate",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: cumulative evaluation counts",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 43: conservative reference improvement",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: chromosome length",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: binary chromosome",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: accepted count",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: acceptance and rejection balance",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: replay accepted",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: replay rejected",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: replay mean_showing",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: replay mean_cancelled",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: replay mean_accommodated",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: replay mean_relocated",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: replay mean_revenue",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: replay mean_operating_cost",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: replay mean_relocation_cost",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: replay mean_profit",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: replay profit_std",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: replay relocation_events",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: replay relocation_probability",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: replay mean_candidate_room_nights",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: replay mean_occupancy_rate",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: financial objective consistency",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: non-negative operating costs",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: non-negative relocation costs",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: showing and cancellation balance",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: accommodation and relocation balance",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: physical occupancy bounds",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: relocation event probability",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: empirical risk constraint",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: feasibility replay",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: fitness consistency",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: complete generation sequence",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: feasible best solution maintained",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: non-decreasing best contribution",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: final history contribution",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: final history relocation probability",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: population diversity bounds",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: population feasibility bounds",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: cache accounting",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: cache hit rate",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: cumulative evaluation counts",
+        "status": "PASS"
+      },
+      {
+        "check": "low | seed 44: conservative reference improvement",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: chromosome length",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: binary chromosome",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: accepted count",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: acceptance and rejection balance",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: replay accepted",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: replay rejected",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: replay mean_showing",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: replay mean_cancelled",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: replay mean_accommodated",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: replay mean_relocated",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: replay mean_revenue",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: replay mean_operating_cost",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: replay mean_relocation_cost",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: replay mean_profit",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: replay profit_std",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: replay relocation_events",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: replay relocation_probability",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: replay mean_candidate_room_nights",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: replay mean_occupancy_rate",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: financial objective consistency",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: non-negative operating costs",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: non-negative relocation costs",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: showing and cancellation balance",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: accommodation and relocation balance",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: physical occupancy bounds",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: relocation event probability",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: empirical risk constraint",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: feasibility replay",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: fitness consistency",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: complete generation sequence",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: feasible best solution maintained",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: non-decreasing best contribution",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: final history contribution",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: final history relocation probability",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: population diversity bounds",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: population feasibility bounds",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: cache accounting",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: cache hit rate",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: cumulative evaluation counts",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 42: conservative reference improvement",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: chromosome length",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: binary chromosome",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: accepted count",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: acceptance and rejection balance",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: replay accepted",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: replay rejected",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: replay mean_showing",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: replay mean_cancelled",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: replay mean_accommodated",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: replay mean_relocated",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: replay mean_revenue",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: replay mean_operating_cost",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: replay mean_relocation_cost",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: replay mean_profit",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: replay profit_std",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: replay relocation_events",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: replay relocation_probability",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: replay mean_candidate_room_nights",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: replay mean_occupancy_rate",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: financial objective consistency",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: non-negative operating costs",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: non-negative relocation costs",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: showing and cancellation balance",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: accommodation and relocation balance",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: physical occupancy bounds",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: relocation event probability",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: empirical risk constraint",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: feasibility replay",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: fitness consistency",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: complete generation sequence",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: feasible best solution maintained",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: non-decreasing best contribution",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: final history contribution",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: final history relocation probability",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: population diversity bounds",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: population feasibility bounds",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: cache accounting",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: cache hit rate",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: cumulative evaluation counts",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 43: conservative reference improvement",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: chromosome length",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: binary chromosome",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: accepted count",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: acceptance and rejection balance",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: replay accepted",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: replay rejected",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: replay mean_showing",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: replay mean_cancelled",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: replay mean_accommodated",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: replay mean_relocated",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: replay mean_revenue",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: replay mean_operating_cost",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: replay mean_relocation_cost",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: replay mean_profit",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: replay profit_std",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: replay relocation_events",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: replay relocation_probability",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: replay mean_candidate_room_nights",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: replay mean_occupancy_rate",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: financial objective consistency",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: non-negative operating costs",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: non-negative relocation costs",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: showing and cancellation balance",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: accommodation and relocation balance",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: physical occupancy bounds",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: relocation event probability",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: empirical risk constraint",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: feasibility replay",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: fitness consistency",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: complete generation sequence",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: feasible best solution maintained",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: non-decreasing best contribution",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: final history contribution",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: final history relocation probability",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: population diversity bounds",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: population feasibility bounds",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: cache accounting",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: cache hit rate",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: cumulative evaluation counts",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate | seed 44: conservative reference improvement",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: chromosome length",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: binary chromosome",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: accepted count",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: acceptance and rejection balance",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: replay accepted",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: replay rejected",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: replay mean_showing",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: replay mean_cancelled",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: replay mean_accommodated",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: replay mean_relocated",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: replay mean_revenue",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: replay mean_operating_cost",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: replay mean_relocation_cost",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: replay mean_profit",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: replay profit_std",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: replay relocation_events",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: replay relocation_probability",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: replay mean_candidate_room_nights",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: replay mean_occupancy_rate",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: financial objective consistency",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: non-negative operating costs",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: non-negative relocation costs",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: showing and cancellation balance",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: accommodation and relocation balance",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: physical occupancy bounds",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: relocation event probability",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: empirical risk constraint",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: feasibility replay",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: fitness consistency",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: complete generation sequence",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: feasible best solution maintained",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: non-decreasing best contribution",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: final history contribution",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: final history relocation probability",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: population diversity bounds",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: population feasibility bounds",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: cache accounting",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: cache hit rate",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: cumulative evaluation counts",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 42: conservative reference improvement",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: chromosome length",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: binary chromosome",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: accepted count",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: acceptance and rejection balance",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: replay accepted",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: replay rejected",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: replay mean_showing",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: replay mean_cancelled",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: replay mean_accommodated",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: replay mean_relocated",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: replay mean_revenue",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: replay mean_operating_cost",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: replay mean_relocation_cost",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: replay mean_profit",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: replay profit_std",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: replay relocation_events",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: replay relocation_probability",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: replay mean_candidate_room_nights",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: replay mean_occupancy_rate",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: financial objective consistency",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: non-negative operating costs",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: non-negative relocation costs",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: showing and cancellation balance",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: accommodation and relocation balance",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: physical occupancy bounds",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: relocation event probability",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: empirical risk constraint",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: feasibility replay",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: fitness consistency",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: complete generation sequence",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: feasible best solution maintained",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: non-decreasing best contribution",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: final history contribution",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: final history relocation probability",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: population diversity bounds",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: population feasibility bounds",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: cache accounting",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: cache hit rate",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: cumulative evaluation counts",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 43: conservative reference improvement",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: chromosome length",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: binary chromosome",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: accepted count",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: acceptance and rejection balance",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: replay accepted",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: replay rejected",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: replay mean_showing",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: replay mean_cancelled",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: replay mean_accommodated",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: replay mean_relocated",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: replay mean_revenue",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: replay mean_operating_cost",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: replay mean_relocation_cost",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: replay mean_profit",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: replay profit_std",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: replay relocation_events",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: replay relocation_probability",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: replay mean_candidate_room_nights",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: replay mean_occupancy_rate",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: financial objective consistency",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: non-negative operating costs",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: non-negative relocation costs",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: showing and cancellation balance",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: accommodation and relocation balance",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: physical occupancy bounds",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: relocation event probability",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: empirical risk constraint",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: feasibility replay",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: fitness consistency",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: complete generation sequence",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: feasible best solution maintained",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: non-decreasing best contribution",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: final history contribution",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: final history relocation probability",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: population diversity bounds",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: population feasibility bounds",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: cache accounting",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: cache hit rate",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: cumulative evaluation counts",
+        "status": "PASS"
+      },
+      {
+        "check": "high | seed 44: conservative reference improvement",
+        "status": "PASS"
+      },
+      {
+        "check": "low: correct selected seed",
+        "status": "PASS"
+      },
+      {
+        "check": "low: correct selected chromosome",
+        "status": "PASS"
+      },
+      {
+        "check": "low: selected solution feasible",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate: correct selected seed",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate: correct selected chromosome",
+        "status": "PASS"
+      },
+      {
+        "check": "moderate: selected solution feasible",
+        "status": "PASS"
+      },
+      {
+        "check": "high: correct selected seed",
+        "status": "PASS"
+      },
+      {
+        "check": "high: correct selected chromosome",
+        "status": "PASS"
+      },
+      {
+        "check": "high: selected solution feasible",
+        "status": "PASS"
+      },
+      {
+        "check": "Protected artifact unchanged: hotel_environment_config.json",
+        "status": "PASS"
+      },
+      {
+        "check": "Protected artifact unchanged: optimization_candidates.csv",
+        "status": "PASS"
+      },
+      {
+        "check": "Protected artifact unchanged: optimization_instances.json",
+        "status": "PASS"
+      },
+      {
+        "check": "Protected artifact unchanged: scenario_simulation_config.json",
+        "status": "PASS"
+      },
+      {
+        "check": "Protected artifact unchanged: monte_carlo_scenarios.npz",
+        "status": "PASS"
+      },
+      {
+        "check": "Protected artifact unchanged: simulation_validation_summary.json",
+        "status": "PASS"
+      },
+      {
+        "check": "Original optimization scenario matrix preserved",
+        "status": "PASS"
+      }
+    ],
+    "reproducibility_checks": [
+      {
+        "check": "Identical final chromosome",
+        "status": "PASS"
+      },
+      {
+        "check": "Identical final fitness",
+        "status": "PASS"
+      },
+      {
+        "check": "Identical financial and operational metrics",
+        "status": "PASS"
+      },
+      {
+        "check": "Identical unique fitness evaluations",
+        "status": "PASS"
+      },
+      {
+        "check": "Identical total evaluation requests",
+        "status": "PASS"
+      },
+      {
+        "check": "Identical cache hits",
+        "status": "PASS"
+      },
+      {
+        "check": "Identical cache hit rate",
+        "status": "PASS"
+      },
+      {
+        "check": "Identical initial best contribution",
+        "status": "PASS"
+      },
+      {
+        "check": "Identical final best contribution",
+        "status": "PASS"
+      },
+      {
+        "check": "Identical complete generation history",
+        "status": "PASS"
+      }
+    ]
+  },
+  "protected_input_sha256": {
+    "environment": "836ff1f49a332c894e7b7eb32cb64a5a409854439636c51552606cccd95c9b86",
+    "candidates": "994102d96c95d25410ea9a5f669805694e45a31e04978b45716cf724c5cff1ab",
+    "instances": "873e3ad185f1118af7d56e2bbe54eb0bfd8a622576afc0cd6ecd7eee5f4d7852",
+    "simulation": "a18c9e749d70357c39ddd35050e26c4ca75c0ad3cf6e3ef16d38cb035c18cf9d",
+    "archive": "756abd066c67f56ac8754ddaff8d089e7101a3dd25fd558898980f8e596a4c4d",
+    "validation": "e37d007d47886fda6cedd75e36f228f55b816b9dfbfa9b617961553813bd3aad"
+  },
+  "protected_input_paths": {
+    "environment": "results/optimization/hotel_environment_config.json",
+    "candidates": "results/optimization/optimization_candidates.csv",
+    "instances": "results/optimization/optimization_instances.json",
+    "simulation": "results/optimization/scenario_simulation_config.json",
+    "archive": "results/optimization/monte_carlo_scenarios.npz",
+    "validation": "results/optimization/simulation_validation_summary.json"
+  },
+  "output_artifacts": {
+    "run_summary": {
+      "path": "results/optimization/ga_run_summary.csv",
+      "sha256": "55291231b2a03cc16f609d0561a2cf14d98e0a18bae169b56be07f8a131bd121",
+      "records": 9
+    },
+    "convergence": {
+      "path": "results/optimization/ga_convergence.csv",
+      "sha256": "231bbc8696521dee06e852d1934e792e7bb84d4f960e2acb68c9d0734d4b0ccc",
+      "records": 549
+    }
+  },
+  "software_versions": {
+    "python": "3.11.5",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "deap": "1.4.4",
+    "matplotlib": "3.11.2"
+  },
+  "limitations": [
+    "Optimization results are conditional on the simulated hotel environment.",
+    "The empirical relocation risk constraint is assessed using 200 optimization scenarios.",
+    "Independent scenario performance has not yet been evaluated.",
+    "Only three evolutionary random seeds are examined per capacity environment.",
+    "Declining population diversity indicates potential premature convergence.",
+    "Global optimality is not established for moderate and high pressure.",
+    "Hotel capacity, prices, costs and existing commitments are simulated assumptions.",
+    "The optimization represents one hypothetical static reservation batch."
+  ]
+}

@@ -321,3 +321,46 @@ The final integrated validation recorded 122 passed checks and zero failures.
 ### Limitations
 
 AI-generated implementation and documentation require student understanding, verification and justification. Simulation assumptions must not be presented as verified real-world hotel operating conditions.
+
+
+
+## Stage 10 — Genetic Algorithm Implementation
+
+**Date:** 24 December 2026
+
+**AI tool:** ChatGPT
+
+### Purpose of AI Assistance
+
+AI assistance was used to support:
+
+- Mathematical formulation of the reservation acceptance optimization problem.
+- Full-stay allocation implementation and validation.
+- Financial objective and risk-aware fitness design.
+- DEAP-based Genetic Algorithm implementation.
+- Evolutionary operators, population initialization, elitism and fitness caching.
+- Multi-instance experimental design and result analysis.
+- Convergence and comparative performance visualizations.
+- Integrated validation and deterministic reproducibility testing.
+- Artifact export and verification.
+- Notebook explanations, documentation and critical evaluation.
+
+### Student Implementation and Verification
+
+The student executed the notebook within the local project environment, reviewed the generated outputs and supplied the executed notebook for iterative review.
+
+The implementation was refined through successive validation checkpoints.
+
+All 621 recorded implementation checks passed, and the deterministic reproducibility experiment produced identical optimization results.
+
+AI-assisted explanations and interpretations were reviewed against the recorded experimental outputs.
+
+### Responsible Use and Limitations
+
+The reported findings are based on executed experimental outputs rather than assumed improvements.
+
+Optimization-stage results are distinguished from independent evaluation results.
+
+AI assistance does not establish global optimality, real-world profitability or a guaranteed assessment grade.
+
+The student remains responsible for understanding, verifying and explaining the submitted implementation and methodological decisions.

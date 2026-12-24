@@ -611,3 +611,34 @@ Remaining probability reliability and operational modelling issues will be addre
 | SIM16 | A single candidate window limits generalizability | Acknowledge the restricted experimental scope | Acknowledged |
 | SIM17 | Simulation artifacts may be modified unintentionally | Apply SHA-256 integrity checks and protected input verification | Validated |
 | SIM18 | Simulated risk threshold does not guarantee real-world service quality | Treat the 5% relocation threshold as an experimental policy | Acknowledged |
+
+
+
+
+
+## Stage 10 — Genetic Algorithm Methodological Issues
+
+| ID | Issue | Resolution or required action | Status |
+|---|---|---|---|
+| GA01 | Large combinatorial acceptance search space | Implemented a binary chromosome representing 100 reservation decisions. | Resolved |
+| GA02 | Multi-night capacity violations | Implemented full-stay allocation with physical capacity validation. | Resolved |
+| GA03 | Protection of existing commitments | Restricted candidate allocation to residual capacity. | Resolved |
+| GA04 | Financial and operational trade-offs | Implemented revenue, operating cost and relocation cost calculations. | Resolved |
+| GA05 | Risk constraint handling | Implemented feasibility-first lexicographic fitness with a 5% empirical risk threshold. | Resolved |
+| GA06 | Loss of best solutions during evolution | Implemented elitism and validated non-decreasing best feasible contribution. | Resolved |
+| GA07 | Redundant scenario-based evaluations | Implemented per-run chromosome fitness caching. | Resolved |
+| GA08 | Sensitivity to evolutionary randomness | Conducted three random-seed experiments per capacity environment. | Partially addressed |
+| GA09 | Reproducibility of evolutionary search | Reproduced the moderate-pressure seed-42 experiment with identical optimization outputs. | Resolved for tested configuration |
+| GA10 | Declining population diversity | Identified potential premature convergence; investigate search-budget sensitivity. | Open |
+| GA11 | Generation budget limitation | Moderate-pressure seed 44 improved at generation 59; investigate additional search effort. | Open |
+| GA12 | Finite scenario risk estimation | Evaluate frozen solutions using 2,000 reserved scenarios and uncertainty intervals. | Open |
+| GA13 | High-pressure solution at risk boundary | Selected solution has 5% empirical optimization risk; assess independent performance without retrospective reselection. | Open |
+| GA14 | Global optimality not established | Avoid unsupported optimality claims; consider exact comparison on a reduced problem. | Open |
+| GA15 | Limited baseline comparisons | Introduce stronger heuristic and optimization baselines during Stage 11. | Open |
+| GA16 | Individual ML contribution not isolated | Compare ML-supported optimization against historical probability and deterministic alternatives. | Open |
+| GA17 | Artifact and candidate ordering consistency | Verified selected chromosomes, reservation IDs, exported contents and protected input hashes. | Resolved |
+| GA18 | Limited operational generalizability | Acknowledge the hypothetical static reservation batch and simulated economic assumptions; investigate sensitivity. | Open |
+| GA19 | Optimization and evaluation separation | Preserved the 2,000 reserved evaluation scenarios without using them for Stage 10 solution selection. | Resolved for Stage 10 |
+| GA20 | Runtime variability | Excluded runtime from exact deterministic equality comparisons and acknowledged hardware and workload effects. | Documented |
+
+Open issues are retained for Stage 11 evaluation and final report discussion. They do not represent unresolved execution failures in the Stage 10 implementation.
